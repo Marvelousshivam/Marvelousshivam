@@ -55,7 +55,7 @@
     { "id": "portfolio", "label": "Portfolio",    "accent": "rose",     "url": "https://marvelousshivam-portfolio-tdfx-delta.vercel.app" },
     { "id": "ourtube",   "label": "OurTube",      "accent": "gold",     "url": "https://github.com/Marvelousshivam/OurTube" },
     { "id": "linkedin",  "label": "LinkedIn",     "accent": "lavender", "url": "https://www.linkedin.com/in/marvelousshivam" },
-    { "id": "email",     "label": "Email",        "accent": "mint",     "url": "mailto:Shivam@oryvi.space" },
+    { "id": "email",     "label": "Email",        "accent": "mint",     "url": "mailto:marvelousshivam1@gmail.com" },
     { "id": "discord",   "label": "Discord",      "accent": "lavender", "url": "https://discord.com/users/marvelous_shivam" },
     { "id": "telegram",  "label": "Telegram",     "accent": "rose",     "url": "https://t.me/marvelousshivam" }
   ]

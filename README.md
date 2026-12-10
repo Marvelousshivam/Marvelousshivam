@@ -12,13 +12,13 @@
   <a href="https://marvelousshivam-portfolio-tdfx-delta.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badges/dark/badge-portfolio.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/badges/light/badge-portfolio.svg" /><img src="./assets/badges/dark/badge-portfolio.svg" alt="Portfolio" height="30" /></picture></a>&nbsp;
   <a href="https://github.com/Marvelousshivam/OurTube"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badges/dark/badge-ourtube.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/badges/light/badge-ourtube.svg" /><img src="./assets/badges/dark/badge-ourtube.svg" alt="OurTube" height="30" /></picture></a>&nbsp;
   <a href="https://www.linkedin.com/in/marvelousshivam"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badges/dark/badge-linkedin.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/badges/light/badge-linkedin.svg" /><img src="./assets/badges/dark/badge-linkedin.svg" alt="LinkedIn" height="30" /></picture></a>&nbsp;
-  <a href="mailto:Shivam@oryvi.space"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badges/dark/badge-email.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/badges/light/badge-email.svg" /><img src="./assets/badges/dark/badge-email.svg" alt="Email" height="30" /></picture></a>&nbsp;
+  <a href="mailto:marvelousshivam1@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badges/dark/badge-email.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/badges/light/badge-email.svg" /><img src="./assets/badges/dark/badge-email.svg" alt="Email (marvelousshivam1@gmail.com)" height="30" /></picture></a>&nbsp;
   <a href="https://discord.com/users/marvelous_shivam"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badges/dark/badge-discord.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/badges/light/badge-discord.svg" /><img src="./assets/badges/dark/badge-discord.svg" alt="Discord (@marvelous_shivam)" height="30" /></picture></a>&nbsp;
   <a href="https://t.me/marvelousshivam"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badges/dark/badge-telegram.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/badges/light/badge-telegram.svg" /><img src="./assets/badges/dark/badge-telegram.svg" alt="Telegram (@marvelousshivam)" height="30" /></picture></a>
 </p>
 
 <p align="center">
-  <sub>Discord: <code>@marvelous_shivam</code> &nbsp;&bull;&nbsp; Telegram: <code>@marvelousshivam</code></sub>
+  <sub>Discord: <code>@marvelous_shivam</code> &nbsp;&bull;&nbsp; Telegram: <code>@marvelousshivam</code> &nbsp;&bull;&nbsp; Email: <a href="mailto:marvelousshivam1@gmail.com"><code>marvelousshivam1@gmail.com</code></a></sub>
 </p>
 
 <p align="center">
