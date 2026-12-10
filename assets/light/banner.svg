@@ -88,7 +88,7 @@
     <g class="hover-show">
       <rect x="0" y="0" width="330" height="28" rx="14" fill="#FBEFD6" stroke="#D6BCC7" stroke-width="1" />
       <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" stroke="#946200" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(10,6) scale(0.6250)" />
-      <text x="32" y="18" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" fill="#946200" letter-spacing="1.0">VIBECODING MODE  •  GAYA, INDIA</text>
+      <text x="32" y="18" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" fill="#946200" letter-spacing="1.0">VIBECODING MODE  •  PATNA, INDIA</text>
     </g>
     <animate attributeName="opacity" from="0" to="1" dur="0.45s" begin="0.1s" fill="freeze" />
   </g>

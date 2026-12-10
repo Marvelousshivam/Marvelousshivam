@@ -97,10 +97,12 @@ export function generateBanner(themeName = 'dark') {
   svg.push(`      ${iconPath('sparkle', 10, 6, 15, theme.rose)}`);
   svg.push(`      <text x="32" y="18" font-family="${FONT_MONO}" font-size="10.5" font-weight="700" fill="${theme.pillLightText}" letter-spacing="1.1">${xmlEscape(cfg.pillHeader)}</text>`);
   svg.push(`    </g>`);
+  const hoverText = `VIBECODING MODE  •  ${(cfg.location || 'India').toUpperCase()}`;
+  const hoverW = Math.max(330, Math.round(hoverText.length * 7.6 + 52));
   svg.push(`    <g class="hover-show">`);
-  svg.push(`      <rect x="0" y="0" width="330" height="28" rx="14" fill="${theme.goldContainer}" stroke="${theme.borderSoft}" stroke-width="1" />`);
+  svg.push(`      <rect x="0" y="0" width="${hoverW}" height="28" rx="14" fill="${theme.goldContainer}" stroke="${theme.borderSoft}" stroke-width="1" />`);
   svg.push(`      ${iconPath('zap', 10, 6, 15, theme.gold)}`);
-  svg.push(`      <text x="32" y="18" font-family="${FONT_MONO}" font-size="10.5" font-weight="700" fill="${theme.gold}" letter-spacing="1.0">VIBECODING MODE  •  GAYA, INDIA</text>`);
+  svg.push(`      <text x="32" y="18" font-family="${FONT_MONO}" font-size="10.5" font-weight="700" fill="${theme.gold}" letter-spacing="1.0">${xmlEscape(hoverText)}</text>`);
   svg.push(`    </g>`);
   svg.push(`    ${smilFade(0.1, 0.45)}`);
   svg.push(`  </g>`);
