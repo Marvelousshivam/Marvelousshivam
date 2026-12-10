@@ -1357,10 +1357,10 @@
     <animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="0.378s" fill="freeze" />
   </g>
   <g opacity="0">
-    <title>4 contributions on 2026-06-15</title>
-    <polygon points="378.0,198.2 388.0,202.6 388.0,231.6 378.0,227.2" fill="#EEB5C9" />
-    <polygon points="398.0,198.2 388.0,202.6 388.0,231.6 398.0,227.2" fill="#D994AD" />
-    <polygon points="388.0,193.8 398.0,198.2 388.0,202.6 378.0,198.2" fill="#F9D6E2" />
+    <title>2 contributions on 2026-06-15</title>
+    <polygon points="378.0,205.2 388.0,209.6 388.0,231.6 378.0,227.2" fill="#EEB5C9" />
+    <polygon points="398.0,205.2 388.0,209.6 388.0,231.6 398.0,227.2" fill="#D994AD" />
+    <polygon points="388.0,200.8 398.0,205.2 388.0,209.6 378.0,205.2" fill="#F9D6E2" />
     <animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="0.393s" fill="freeze" />
   </g>
   <g opacity="0">
@@ -1553,10 +1553,10 @@
     <animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="0.434s" fill="freeze" />
   </g>
   <g opacity="0">
-    <title>1 contributions on 2026-07-13</title>
-    <polygon points="418.0,226.8 428.0,231.2 428.0,249.2 418.0,244.8" fill="#EEB5C9" />
-    <polygon points="438.0,226.8 428.0,231.2 428.0,249.2 438.0,244.8" fill="#D994AD" />
-    <polygon points="428.0,222.4 438.0,226.8 428.0,231.2 418.0,226.8" fill="#F9D6E2" />
+    <title>No contributions on 2026-07-13</title>
+    <polygon points="418.0,241.8 428.0,246.2 428.0,249.2 418.0,244.8" fill="#EAD8DF" />
+    <polygon points="438.0,241.8 428.0,246.2 428.0,249.2 438.0,244.8" fill="#DEC8D1" />
+    <polygon points="428.0,237.4 438.0,241.8 428.0,246.2 418.0,241.8" fill="#F5E8ED" />
     <animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="0.449s" fill="freeze" />
   </g>
   <g opacity="0">
@@ -2190,10 +2190,10 @@
     <animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="0.616s" fill="freeze" />
   </g>
   <g opacity="0">
-    <title>1 contributions on 2026-10-12</title>
-    <polygon points="548.0,284.0 558.0,288.4 558.0,306.4 548.0,302.0" fill="#EEB5C9" />
-    <polygon points="568.0,284.0 558.0,288.4 558.0,306.4 568.0,302.0" fill="#D994AD" />
-    <polygon points="558.0,279.6 568.0,284.0 558.0,288.4 548.0,284.0" fill="#F9D6E2" />
+    <title>No contributions on 2026-10-12</title>
+    <polygon points="548.0,299.0 558.0,303.4 558.0,306.4 548.0,302.0" fill="#EAD8DF" />
+    <polygon points="568.0,299.0 558.0,303.4 558.0,306.4 568.0,302.0" fill="#DEC8D1" />
+    <polygon points="558.0,294.6 568.0,299.0 558.0,303.4 548.0,299.0" fill="#F5E8ED" />
     <animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="0.631s" fill="freeze" />
   </g>
   <g opacity="0">
@@ -2603,12 +2603,12 @@
     <animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="0.773s" fill="freeze" />
   </g>
   <g opacity="0">
-    <title>No contributions on 2026-12-10</title>
-    <polygon points="598.0,347.4 608.0,351.8 608.0,354.8 598.0,350.4" fill="#EAD8DF" />
-    <polygon points="618.0,347.4 608.0,351.8 608.0,354.8 618.0,350.4" fill="#DEC8D1" />
-    <polygon points="608.0,343.0 618.0,347.4 608.0,351.8 598.0,347.4" fill="#F5E8ED" />
+    <title>7 contributions on 2026-12-10</title>
+    <polygon points="598.0,314.4 608.0,318.8 608.0,354.8 598.0,350.4" fill="#DC7AA0" />
+    <polygon points="618.0,314.4 608.0,318.8 608.0,354.8 618.0,350.4" fill="#BA587F" />
+    <polygon points="608.0,310.0 618.0,314.4 608.0,318.8 598.0,314.4" fill="#F29FBD" />
     <animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="0.788s" fill="freeze" />
   </g>
-  <text x="24" y="380" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#5A444F">565 total contributions  •  Best Day: 31 (2026-08-14)</text>
+  <text x="24" y="380" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#5A444F">568 total contributions  •  Best Day: 31 (2026-08-14)</text>
   <text x="696" y="380" text-anchor="end" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#946200">M3 ISOMETRIC</text>
 </svg>

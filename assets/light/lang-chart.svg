@@ -34,9 +34,9 @@
   </circle>
   <rect x="164" y="60" width="450" height="24" rx="12" fill="#EFE2E7" stroke="#E6D0D9" stroke-width="1" />
   <rect x="164" y="60" width="0" height="24" rx="12" fill="#5E3FB8">
-    <animate attributeName="width" from="0" to="200" dur="0.85s" begin="0.10s" fill="freeze" calcMode="spline" keySplines="0.16 1 0.3 1" keyTimes="0;1" />
+    <animate attributeName="width" from="0" to="195.7" dur="0.85s" begin="0.10s" fill="freeze" calcMode="spline" keySplines="0.16 1 0.3 1" keyTimes="0;1" />
   </rect>
-  <text x="628" y="77" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" font-weight="700" fill="#5E3FB8" opacity="0">44.4%
+  <text x="628" y="77" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" font-weight="700" fill="#5E3FB8" opacity="0">43.5%
     <animate attributeName="opacity" from="0" to="1" dur="0.45s" begin="0.45s" fill="freeze" />
   </text>
   <text x="24" y="111" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#2B1822" opacity="0">JavaScript
@@ -47,9 +47,9 @@
   </circle>
   <rect x="164" y="95" width="450" height="24" rx="12" fill="#EFE2E7" stroke="#E6D0D9" stroke-width="1" />
   <rect x="164" y="95" width="0" height="24" rx="12" fill="#946200">
-    <animate attributeName="width" from="0" to="110" dur="0.85s" begin="0.19s" fill="freeze" calcMode="spline" keySplines="0.16 1 0.3 1" keyTimes="0;1" />
+    <animate attributeName="width" from="0" to="117.4" dur="0.85s" begin="0.19s" fill="freeze" calcMode="spline" keySplines="0.16 1 0.3 1" keyTimes="0;1" />
   </rect>
-  <text x="628" y="112" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" font-weight="700" fill="#946200" opacity="0">24.4%
+  <text x="628" y="112" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" font-weight="700" fill="#946200" opacity="0">26.1%
     <animate attributeName="opacity" from="0" to="1" dur="0.45s" begin="0.54s" fill="freeze" />
   </text>
   <text x="24" y="146" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#2B1822" opacity="0">Astro
@@ -60,9 +60,9 @@
   </circle>
   <rect x="164" y="130" width="450" height="24" rx="12" fill="#EFE2E7" stroke="#E6D0D9" stroke-width="1" />
   <rect x="164" y="130" width="0" height="24" rx="12" fill="#C94828">
-    <animate attributeName="width" from="0" to="50" dur="0.85s" begin="0.28s" fill="freeze" calcMode="spline" keySplines="0.16 1 0.3 1" keyTimes="0;1" />
+    <animate attributeName="width" from="0" to="48.9" dur="0.85s" begin="0.28s" fill="freeze" calcMode="spline" keySplines="0.16 1 0.3 1" keyTimes="0;1" />
   </rect>
-  <text x="628" y="147" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" font-weight="700" fill="#C94828" opacity="0">11.1%
+  <text x="628" y="147" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" font-weight="700" fill="#C94828" opacity="0">10.9%
     <animate attributeName="opacity" from="0" to="1" dur="0.45s" begin="0.63s" fill="freeze" />
   </text>
   <text x="24" y="181" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#2B1822" opacity="0">HTML
@@ -73,9 +73,9 @@
   </circle>
   <rect x="164" y="165" width="450" height="24" rx="12" fill="#EFE2E7" stroke="#E6D0D9" stroke-width="1" />
   <rect x="164" y="165" width="0" height="24" rx="12" fill="#BA3B2E">
-    <animate attributeName="width" from="0" to="40" dur="0.85s" begin="0.37s" fill="freeze" calcMode="spline" keySplines="0.16 1 0.3 1" keyTimes="0;1" />
+    <animate attributeName="width" from="0" to="39.1" dur="0.85s" begin="0.37s" fill="freeze" calcMode="spline" keySplines="0.16 1 0.3 1" keyTimes="0;1" />
   </rect>
-  <text x="628" y="182" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" font-weight="700" fill="#BA3B2E" opacity="0">8.9%
+  <text x="628" y="182" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" font-weight="700" fill="#BA3B2E" opacity="0">8.7%
     <animate attributeName="opacity" from="0" to="1" dur="0.45s" begin="0.72s" fill="freeze" />
   </text>
   <text x="24" y="216" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#2B1822" opacity="0">Kotlin
@@ -86,9 +86,9 @@
   </circle>
   <rect x="164" y="200" width="450" height="24" rx="12" fill="#EFE2E7" stroke="#E6D0D9" stroke-width="1" />
   <rect x="164" y="200" width="0" height="24" rx="12" fill="#B02A5B">
-    <animate attributeName="width" from="0" to="40" dur="0.85s" begin="0.46s" fill="freeze" calcMode="spline" keySplines="0.16 1 0.3 1" keyTimes="0;1" />
+    <animate attributeName="width" from="0" to="39.1" dur="0.85s" begin="0.46s" fill="freeze" calcMode="spline" keySplines="0.16 1 0.3 1" keyTimes="0;1" />
   </rect>
-  <text x="628" y="217" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" font-weight="700" fill="#B02A5B" opacity="0">8.9%
+  <text x="628" y="217" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" font-weight="700" fill="#B02A5B" opacity="0">8.7%
     <animate attributeName="opacity" from="0" to="1" dur="0.45s" begin="0.81s" fill="freeze" />
   </text>
   <text x="24" y="251" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#2B1822" opacity="0">Python
@@ -99,7 +99,7 @@
   </circle>
   <rect x="164" y="235" width="450" height="24" rx="12" fill="#EFE2E7" stroke="#E6D0D9" stroke-width="1" />
   <rect x="164" y="235" width="0" height="24" rx="12" fill="#0D7359">
-    <animate attributeName="width" from="0" to="10" dur="0.85s" begin="0.55s" fill="freeze" calcMode="spline" keySplines="0.16 1 0.3 1" keyTimes="0;1" />
+    <animate attributeName="width" from="0" to="9.8" dur="0.85s" begin="0.55s" fill="freeze" calcMode="spline" keySplines="0.16 1 0.3 1" keyTimes="0;1" />
   </rect>
   <text x="628" y="252" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" font-weight="700" fill="#0D7359" opacity="0">2.2%
     <animate attributeName="opacity" from="0" to="1" dur="0.45s" begin="0.90s" fill="freeze" />

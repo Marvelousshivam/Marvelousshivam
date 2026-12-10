@@ -1,11 +1,11 @@
 {
   "username": "Marvelousshivam",
-  "last_updated": "2026-12-10T14:19:50.111Z",
+  "last_updated": "2026-12-10T15:04:31.071Z",
   "user": {
     "name": "Shivam Raj",
     "followers": 3,
     "following": 1,
-    "public_repos": 32
+    "public_repos": 30
   },
   "owned_repos": [
     {
@@ -107,6 +107,20 @@
       "updated_at": "2026-07-09T16:01:34Z"
     },
     {
+      "fullName": "Marvelousshivam/Marvelousshivam",
+      "name": "Marvelousshivam",
+      "owner": "Marvelousshivam",
+      "description": "",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "html_url": "https://github.com/Marvelousshivam/Marvelousshivam",
+      "homepage": "",
+      "fork": false,
+      "collab": false,
+      "updated_at": "2026-12-10T14:39:57Z"
+    },
+    {
       "fullName": "Marvelousshivam/OnBoard-files",
       "name": "OnBoard-files",
       "owner": "Marvelousshivam",
@@ -119,20 +133,6 @@
       "fork": false,
       "collab": false,
       "updated_at": "2026-10-19T16:48:58Z"
-    },
-    {
-      "fullName": "Marvelousshivam/shivamrajuniverse616-crypto",
-      "name": "shivamrajuniverse616-crypto",
-      "owner": "Marvelousshivam",
-      "description": "",
-      "stars": 0,
-      "forks": 0,
-      "language": "Other",
-      "html_url": "https://github.com/Marvelousshivam/shivamrajuniverse616-crypto",
-      "homepage": "",
-      "fork": false,
-      "collab": false,
-      "updated_at": "2026-06-15T10:34:18Z"
     },
     {
       "fullName": "Marvelousshivam/cautious-guacamole",
