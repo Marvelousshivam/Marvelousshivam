@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 36" width="860" height="36">
+  <defs>
+    <linearGradient id="wave-gold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E9C16C" stop-opacity="0" />
+      <stop offset="25%" stop-color="#FFB1C8" stop-opacity="0.55" />
+      <stop offset="50%" stop-color="#E9C16C" stop-opacity="0.95" />
+      <stop offset="75%" stop-color="#D0BCFF" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#E9C16C" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="wave-sub" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFB1C8" stop-opacity="0" />
+      <stop offset="50%" stop-color="#FFB1C8" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#FFB1C8" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <path d="M 0 18 Q 107.5 4, 215 18 T 430 18 T 645 18 T 860 18" fill="none" stroke="url(#wave-sub)" stroke-width="1.5">
+    <animate attributeName="d" dur="6s" repeatCount="indefinite"
+      values="M 0 18 Q 107.5 4, 215 18 T 430 18 T 645 18 T 860 18;
+              M 0 18 Q 107.5 32, 215 18 T 430 18 T 645 18 T 860 18;
+              M 0 18 Q 107.5 4, 215 18 T 430 18 T 645 18 T 860 18" />
+  </path>
+  <path d="M 0 18 Q 107.5 30, 215 18 T 430 18 T 645 18 T 860 18" fill="none" stroke="url(#wave-gold)" stroke-width="2">
+    <animate attributeName="d" dur="6s" repeatCount="indefinite"
+      values="M 0 18 Q 107.5 30, 215 18 T 430 18 T 645 18 T 860 18;
+              M 0 18 Q 107.5 6, 215 18 T 430 18 T 645 18 T 860 18;
+              M 0 18 Q 107.5 30, 215 18 T 430 18 T 645 18 T 860 18" />
+  </path>
+  <rect x="424" y="12" width="12" height="12" rx="3.5" transform="rotate(45 430 18)" fill="#22171E" stroke="#E9C16C" stroke-width="1.8" />
+  <circle cx="310" cy="18" r="2.5" fill="#FFB1C8" opacity="0.85" />
+  <circle cx="550" cy="18" r="2.5" fill="#D0BCFF" opacity="0.85" />
+</svg>

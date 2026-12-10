@@ -1,0 +1,1530 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 205" width="860" height="205">
+  <defs>
+    <linearGradient id="m3-canvas" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF8F9" />
+      <stop offset="52%" stop-color="#FDF0F4" />
+      <stop offset="100%" stop-color="#F8F2EC" />
+    </linearGradient>
+    <radialGradient id="mist-rose" cx="15%" cy="20%" r="55%">
+      <stop offset="0%" stop-color="#B02A5B" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#FFF8F9" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="mist-gold" cx="88%" cy="80%" r="50%">
+      <stop offset="0%" stop-color="#946200" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#F8F2EC" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect x="1" y="1" width="858" height="203" rx="18" fill="url(#m3-canvas)" stroke="#E6D0D9" stroke-width="1.5" />
+  <rect x="1" y="1" width="858" height="203" rx="18" fill="url(#mist-rose)" />
+  <rect x="1" y="1" width="858" height="203" rx="18" fill="url(#mist-gold)" />
+  <rect x="1" y="1" width="858" height="38" rx="18" fill="#F8EBF0" />
+  <rect x="1" y="24" width="858" height="15" fill="#F8EBF0" />
+  <line x1="1" y1="39" x2="859" y2="39" stroke="#E6D0D9" stroke-width="1" />
+  <circle cx="22" cy="19" r="5" fill="#B02A5B" fill-opacity="0.9" />
+  <circle cx="40" cy="19" r="5" fill="#946200" fill-opacity="0.9" />
+  <circle cx="58" cy="19" r="5" fill="#0D7359" fill-opacity="0.9" />
+  <text x="80" y="23" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="600" fill="#5A444F">./contributions.sh --heatmap</text>
+  <rect x="726" y="9" width="118" height="20" rx="10" fill="#FFD8E4" stroke="#F2B5C8" stroke-width="1" />
+  <text x="785" y="22.5" text-anchor="middle" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" fill="#B02A5B">565 TOTAL</text>
+  <text x="46" y="58" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="600" fill="#7E6773">Dec</text>
+  <text x="102" y="58" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="600" fill="#7E6773">Jan</text>
+  <text x="158" y="58" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="600" fill="#7E6773">Feb</text>
+  <text x="214" y="58" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="600" fill="#7E6773">Mar</text>
+  <text x="284" y="58" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="600" fill="#7E6773">Apr</text>
+  <text x="340" y="58" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="600" fill="#7E6773">May</text>
+  <text x="410" y="58" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="600" fill="#7E6773">Jun</text>
+  <text x="466" y="58" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="600" fill="#7E6773">Jul</text>
+  <text x="522" y="58" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="600" fill="#7E6773">Aug</text>
+  <text x="592" y="58" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="600" fill="#7E6773">Sep</text>
+  <text x="648" y="58" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="600" fill="#7E6773">Oct</text>
+  <text x="704" y="58" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="600" fill="#7E6773">Nov</text>
+  <text x="774" y="58" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="600" fill="#7E6773">Dec</text>
+  <text x="16" y="89" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" fill="#7E6773">Mon</text>
+  <text x="16" y="117" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" fill="#7E6773">Wed</text>
+  <text x="16" y="145" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" fill="#7E6773">Fri</text>
+  <rect x="46" y="66" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2025-12-07</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.000s" fill="freeze" />
+  </rect>
+  <rect x="46" y="80" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2025-12-08</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.011s" fill="freeze" />
+  </rect>
+  <rect x="46" y="94" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2025-12-09</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.022s" fill="freeze" />
+  </rect>
+  <rect x="46" y="108" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2025-12-10</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.033s" fill="freeze" />
+  </rect>
+  <rect x="46" y="122" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2025-12-11</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.044s" fill="freeze" />
+  </rect>
+  <rect x="46" y="136" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2025-12-12</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.055s" fill="freeze" />
+  </rect>
+  <rect x="46" y="150" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2025-12-13</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.066s" fill="freeze" />
+  </rect>
+  <rect x="60" y="66" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2025-12-14</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.011s" fill="freeze" />
+  </rect>
+  <rect x="60" y="80" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2025-12-15</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.022s" fill="freeze" />
+  </rect>
+  <rect x="60" y="94" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2025-12-16</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.033s" fill="freeze" />
+  </rect>
+  <rect x="60" y="108" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2025-12-17</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.044s" fill="freeze" />
+  </rect>
+  <rect x="60" y="122" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2025-12-18</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.055s" fill="freeze" />
+  </rect>
+  <rect x="60" y="136" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2025-12-19</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.066s" fill="freeze" />
+  </rect>
+  <rect x="60" y="150" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2025-12-20</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.077s" fill="freeze" />
+  </rect>
+  <rect x="74" y="66" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2025-12-21</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.022s" fill="freeze" />
+  </rect>
+  <rect x="74" y="80" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2025-12-22</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.033s" fill="freeze" />
+  </rect>
+  <rect x="74" y="94" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>2 contributions on 2025-12-23</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.044s" fill="freeze" />
+  </rect>
+  <rect x="74" y="108" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2025-12-24</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.055s" fill="freeze" />
+  </rect>
+  <rect x="74" y="122" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2025-12-25</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.066s" fill="freeze" />
+  </rect>
+  <rect x="74" y="136" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>4 contributions on 2025-12-26</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.077s" fill="freeze" />
+  </rect>
+  <rect x="74" y="150" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>4 contributions on 2025-12-27</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.088s" fill="freeze" />
+  </rect>
+  <rect x="88" y="66" width="11" height="11" rx="3" fill="#C98300" opacity="0">
+    <title>13 contributions on 2025-12-28</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.033s" fill="freeze" />
+  </rect>
+  <rect x="88" y="80" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>1 contributions on 2025-12-29</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.044s" fill="freeze" />
+  </rect>
+  <rect x="88" y="94" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2025-12-30</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.055s" fill="freeze" />
+  </rect>
+  <rect x="88" y="108" width="11" height="11" rx="3" fill="#D95685" opacity="0">
+    <title>11 contributions on 2025-12-31</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.066s" fill="freeze" />
+  </rect>
+  <rect x="88" y="122" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>3 contributions on 2026-01-01</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.077s" fill="freeze" />
+  </rect>
+  <rect x="88" y="136" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-01-02</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.088s" fill="freeze" />
+  </rect>
+  <rect x="88" y="150" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-01-03</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.099s" fill="freeze" />
+  </rect>
+  <rect x="102" y="66" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-01-04</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.044s" fill="freeze" />
+  </rect>
+  <rect x="102" y="80" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-01-05</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.055s" fill="freeze" />
+  </rect>
+  <rect x="102" y="94" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-01-06</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.066s" fill="freeze" />
+  </rect>
+  <rect x="102" y="108" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-01-07</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.077s" fill="freeze" />
+  </rect>
+  <rect x="102" y="122" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-01-08</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.088s" fill="freeze" />
+  </rect>
+  <rect x="102" y="136" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-01-09</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.099s" fill="freeze" />
+  </rect>
+  <rect x="102" y="150" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-01-10</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.110s" fill="freeze" />
+  </rect>
+  <rect x="116" y="66" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-01-11</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.055s" fill="freeze" />
+  </rect>
+  <rect x="116" y="80" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-01-12</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.066s" fill="freeze" />
+  </rect>
+  <rect x="116" y="94" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-01-13</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.077s" fill="freeze" />
+  </rect>
+  <rect x="116" y="108" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-01-14</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.088s" fill="freeze" />
+  </rect>
+  <rect x="116" y="122" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-01-15</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.099s" fill="freeze" />
+  </rect>
+  <rect x="116" y="136" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-01-16</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.110s" fill="freeze" />
+  </rect>
+  <rect x="116" y="150" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-01-17</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.121s" fill="freeze" />
+  </rect>
+  <rect x="130" y="66" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-01-18</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.066s" fill="freeze" />
+  </rect>
+  <rect x="130" y="80" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-01-19</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.077s" fill="freeze" />
+  </rect>
+  <rect x="130" y="94" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-01-20</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.088s" fill="freeze" />
+  </rect>
+  <rect x="130" y="108" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-01-21</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.099s" fill="freeze" />
+  </rect>
+  <rect x="130" y="122" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-01-22</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.110s" fill="freeze" />
+  </rect>
+  <rect x="130" y="136" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-01-23</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.121s" fill="freeze" />
+  </rect>
+  <rect x="130" y="150" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-01-24</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.132s" fill="freeze" />
+  </rect>
+  <rect x="144" y="66" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-01-25</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.077s" fill="freeze" />
+  </rect>
+  <rect x="144" y="80" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-01-26</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.088s" fill="freeze" />
+  </rect>
+  <rect x="144" y="94" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-01-27</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.099s" fill="freeze" />
+  </rect>
+  <rect x="144" y="108" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-01-28</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.110s" fill="freeze" />
+  </rect>
+  <rect x="144" y="122" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-01-29</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.121s" fill="freeze" />
+  </rect>
+  <rect x="144" y="136" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-01-30</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.132s" fill="freeze" />
+  </rect>
+  <rect x="144" y="150" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-01-31</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.143s" fill="freeze" />
+  </rect>
+  <rect x="158" y="66" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-02-01</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.088s" fill="freeze" />
+  </rect>
+  <rect x="158" y="80" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-02-02</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.099s" fill="freeze" />
+  </rect>
+  <rect x="158" y="94" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-02-03</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.110s" fill="freeze" />
+  </rect>
+  <rect x="158" y="108" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-02-04</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.121s" fill="freeze" />
+  </rect>
+  <rect x="158" y="122" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-02-05</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.132s" fill="freeze" />
+  </rect>
+  <rect x="158" y="136" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-02-06</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.143s" fill="freeze" />
+  </rect>
+  <rect x="158" y="150" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-02-07</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.154s" fill="freeze" />
+  </rect>
+  <rect x="172" y="66" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-02-08</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.099s" fill="freeze" />
+  </rect>
+  <rect x="172" y="80" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-02-09</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.110s" fill="freeze" />
+  </rect>
+  <rect x="172" y="94" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-02-10</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.121s" fill="freeze" />
+  </rect>
+  <rect x="172" y="108" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-02-11</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.132s" fill="freeze" />
+  </rect>
+  <rect x="172" y="122" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-02-12</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.143s" fill="freeze" />
+  </rect>
+  <rect x="172" y="136" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-02-13</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.154s" fill="freeze" />
+  </rect>
+  <rect x="172" y="150" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-02-14</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.165s" fill="freeze" />
+  </rect>
+  <rect x="186" y="66" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-02-15</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.110s" fill="freeze" />
+  </rect>
+  <rect x="186" y="80" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-02-16</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.121s" fill="freeze" />
+  </rect>
+  <rect x="186" y="94" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-02-17</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.132s" fill="freeze" />
+  </rect>
+  <rect x="186" y="108" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-02-18</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.143s" fill="freeze" />
+  </rect>
+  <rect x="186" y="122" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-02-19</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.154s" fill="freeze" />
+  </rect>
+  <rect x="186" y="136" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-02-20</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.165s" fill="freeze" />
+  </rect>
+  <rect x="186" y="150" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-02-21</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.176s" fill="freeze" />
+  </rect>
+  <rect x="200" y="66" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-02-22</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.121s" fill="freeze" />
+  </rect>
+  <rect x="200" y="80" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-02-23</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.132s" fill="freeze" />
+  </rect>
+  <rect x="200" y="94" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-02-24</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.143s" fill="freeze" />
+  </rect>
+  <rect x="200" y="108" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-02-25</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.154s" fill="freeze" />
+  </rect>
+  <rect x="200" y="122" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-02-26</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.165s" fill="freeze" />
+  </rect>
+  <rect x="200" y="136" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-02-27</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.176s" fill="freeze" />
+  </rect>
+  <rect x="200" y="150" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-02-28</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.187s" fill="freeze" />
+  </rect>
+  <rect x="214" y="66" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-03-01</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.132s" fill="freeze" />
+  </rect>
+  <rect x="214" y="80" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-03-02</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.143s" fill="freeze" />
+  </rect>
+  <rect x="214" y="94" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-03-03</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.154s" fill="freeze" />
+  </rect>
+  <rect x="214" y="108" width="11" height="11" rx="3" fill="#EE92B2" opacity="0">
+    <title>8 contributions on 2026-03-04</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.165s" fill="freeze" />
+  </rect>
+  <rect x="214" y="122" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>1 contributions on 2026-03-05</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.176s" fill="freeze" />
+  </rect>
+  <rect x="214" y="136" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>1 contributions on 2026-03-06</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.187s" fill="freeze" />
+  </rect>
+  <rect x="214" y="150" width="11" height="11" rx="3" fill="#C98300" opacity="0">
+    <title>18 contributions on 2026-03-07</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.198s" fill="freeze" />
+  </rect>
+  <rect x="228" y="66" width="11" height="11" rx="3" fill="#EE92B2" opacity="0">
+    <title>8 contributions on 2026-03-08</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.143s" fill="freeze" />
+  </rect>
+  <rect x="228" y="80" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-03-09</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.154s" fill="freeze" />
+  </rect>
+  <rect x="228" y="94" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-03-10</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.165s" fill="freeze" />
+  </rect>
+  <rect x="228" y="108" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>2 contributions on 2026-03-11</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.176s" fill="freeze" />
+  </rect>
+  <rect x="228" y="122" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-03-12</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.187s" fill="freeze" />
+  </rect>
+  <rect x="228" y="136" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-03-13</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.198s" fill="freeze" />
+  </rect>
+  <rect x="228" y="150" width="11" height="11" rx="3" fill="#C98300" opacity="0">
+    <title>16 contributions on 2026-03-14</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.209s" fill="freeze" />
+  </rect>
+  <rect x="242" y="66" width="11" height="11" rx="3" fill="#C98300" opacity="0">
+    <title>15 contributions on 2026-03-15</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.154s" fill="freeze" />
+  </rect>
+  <rect x="242" y="80" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>2 contributions on 2026-03-16</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.165s" fill="freeze" />
+  </rect>
+  <rect x="242" y="94" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-03-17</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.176s" fill="freeze" />
+  </rect>
+  <rect x="242" y="108" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>2 contributions on 2026-03-18</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.187s" fill="freeze" />
+  </rect>
+  <rect x="242" y="122" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-03-19</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.198s" fill="freeze" />
+  </rect>
+  <rect x="242" y="136" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-03-20</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.209s" fill="freeze" />
+  </rect>
+  <rect x="242" y="150" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-03-21</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.220s" fill="freeze" />
+  </rect>
+  <rect x="256" y="66" width="11" height="11" rx="3" fill="#D95685" opacity="0">
+    <title>9 contributions on 2026-03-22</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.165s" fill="freeze" />
+  </rect>
+  <rect x="256" y="80" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-03-23</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.176s" fill="freeze" />
+  </rect>
+  <rect x="256" y="94" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-03-24</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.187s" fill="freeze" />
+  </rect>
+  <rect x="256" y="108" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-03-25</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.198s" fill="freeze" />
+  </rect>
+  <rect x="256" y="122" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>1 contributions on 2026-03-26</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.209s" fill="freeze" />
+  </rect>
+  <rect x="256" y="136" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-03-27</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.220s" fill="freeze" />
+  </rect>
+  <rect x="256" y="150" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-03-28</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.231s" fill="freeze" />
+  </rect>
+  <rect x="270" y="66" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>2 contributions on 2026-03-29</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.176s" fill="freeze" />
+  </rect>
+  <rect x="270" y="80" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-03-30</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.187s" fill="freeze" />
+  </rect>
+  <rect x="270" y="94" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-03-31</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.198s" fill="freeze" />
+  </rect>
+  <rect x="270" y="108" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-04-01</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.209s" fill="freeze" />
+  </rect>
+  <rect x="270" y="122" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>1 contributions on 2026-04-02</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.220s" fill="freeze" />
+  </rect>
+  <rect x="270" y="136" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-04-03</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.231s" fill="freeze" />
+  </rect>
+  <rect x="270" y="150" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-04-04</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.242s" fill="freeze" />
+  </rect>
+  <rect x="284" y="66" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-04-05</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.187s" fill="freeze" />
+  </rect>
+  <rect x="284" y="80" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-04-06</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.198s" fill="freeze" />
+  </rect>
+  <rect x="284" y="94" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-04-07</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.209s" fill="freeze" />
+  </rect>
+  <rect x="284" y="108" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-04-08</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.220s" fill="freeze" />
+  </rect>
+  <rect x="284" y="122" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-04-09</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.231s" fill="freeze" />
+  </rect>
+  <rect x="284" y="136" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-04-10</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.242s" fill="freeze" />
+  </rect>
+  <rect x="284" y="150" width="11" height="11" rx="3" fill="#EE92B2" opacity="0">
+    <title>7 contributions on 2026-04-11</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.253s" fill="freeze" />
+  </rect>
+  <rect x="298" y="66" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>4 contributions on 2026-04-12</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.198s" fill="freeze" />
+  </rect>
+  <rect x="298" y="80" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-04-13</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.209s" fill="freeze" />
+  </rect>
+  <rect x="298" y="94" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-04-14</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.220s" fill="freeze" />
+  </rect>
+  <rect x="298" y="108" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-04-15</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.231s" fill="freeze" />
+  </rect>
+  <rect x="298" y="122" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-04-16</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.242s" fill="freeze" />
+  </rect>
+  <rect x="298" y="136" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-04-17</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.253s" fill="freeze" />
+  </rect>
+  <rect x="298" y="150" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>1 contributions on 2026-04-18</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.264s" fill="freeze" />
+  </rect>
+  <rect x="312" y="66" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>2 contributions on 2026-04-19</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.209s" fill="freeze" />
+  </rect>
+  <rect x="312" y="80" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-04-20</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.220s" fill="freeze" />
+  </rect>
+  <rect x="312" y="94" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-04-21</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.231s" fill="freeze" />
+  </rect>
+  <rect x="312" y="108" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-04-22</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.242s" fill="freeze" />
+  </rect>
+  <rect x="312" y="122" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-04-23</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.253s" fill="freeze" />
+  </rect>
+  <rect x="312" y="136" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-04-24</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.264s" fill="freeze" />
+  </rect>
+  <rect x="312" y="150" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>1 contributions on 2026-04-25</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.275s" fill="freeze" />
+  </rect>
+  <rect x="326" y="66" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-04-26</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.220s" fill="freeze" />
+  </rect>
+  <rect x="326" y="80" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-04-27</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.231s" fill="freeze" />
+  </rect>
+  <rect x="326" y="94" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-04-28</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.242s" fill="freeze" />
+  </rect>
+  <rect x="326" y="108" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-04-29</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.253s" fill="freeze" />
+  </rect>
+  <rect x="326" y="122" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-04-30</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.264s" fill="freeze" />
+  </rect>
+  <rect x="326" y="136" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-05-01</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.275s" fill="freeze" />
+  </rect>
+  <rect x="326" y="150" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>3 contributions on 2026-05-02</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.286s" fill="freeze" />
+  </rect>
+  <rect x="340" y="66" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-05-03</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.231s" fill="freeze" />
+  </rect>
+  <rect x="340" y="80" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-05-04</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.242s" fill="freeze" />
+  </rect>
+  <rect x="340" y="94" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-05-05</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.253s" fill="freeze" />
+  </rect>
+  <rect x="340" y="108" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-05-06</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.264s" fill="freeze" />
+  </rect>
+  <rect x="340" y="122" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-05-07</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.275s" fill="freeze" />
+  </rect>
+  <rect x="340" y="136" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>3 contributions on 2026-05-08</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.286s" fill="freeze" />
+  </rect>
+  <rect x="340" y="150" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-05-09</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.297s" fill="freeze" />
+  </rect>
+  <rect x="354" y="66" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>2 contributions on 2026-05-10</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.242s" fill="freeze" />
+  </rect>
+  <rect x="354" y="80" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-05-11</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.253s" fill="freeze" />
+  </rect>
+  <rect x="354" y="94" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-05-12</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.264s" fill="freeze" />
+  </rect>
+  <rect x="354" y="108" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-05-13</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.275s" fill="freeze" />
+  </rect>
+  <rect x="354" y="122" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-05-14</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.286s" fill="freeze" />
+  </rect>
+  <rect x="354" y="136" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>1 contributions on 2026-05-15</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.297s" fill="freeze" />
+  </rect>
+  <rect x="354" y="150" width="11" height="11" rx="3" fill="#C98300" opacity="0">
+    <title>14 contributions on 2026-05-16</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.308s" fill="freeze" />
+  </rect>
+  <rect x="368" y="66" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>3 contributions on 2026-05-17</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.253s" fill="freeze" />
+  </rect>
+  <rect x="368" y="80" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>4 contributions on 2026-05-18</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.264s" fill="freeze" />
+  </rect>
+  <rect x="368" y="94" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>2 contributions on 2026-05-19</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.275s" fill="freeze" />
+  </rect>
+  <rect x="368" y="108" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>2 contributions on 2026-05-20</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.286s" fill="freeze" />
+  </rect>
+  <rect x="368" y="122" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-05-21</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.297s" fill="freeze" />
+  </rect>
+  <rect x="368" y="136" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-05-22</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.308s" fill="freeze" />
+  </rect>
+  <rect x="368" y="150" width="11" height="11" rx="3" fill="#C98300" opacity="0">
+    <title>16 contributions on 2026-05-23</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.319s" fill="freeze" />
+  </rect>
+  <rect x="382" y="66" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>1 contributions on 2026-05-24</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.264s" fill="freeze" />
+  </rect>
+  <rect x="382" y="80" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>1 contributions on 2026-05-25</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.275s" fill="freeze" />
+  </rect>
+  <rect x="382" y="94" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-05-26</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.286s" fill="freeze" />
+  </rect>
+  <rect x="382" y="108" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-05-27</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.297s" fill="freeze" />
+  </rect>
+  <rect x="382" y="122" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-05-28</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.308s" fill="freeze" />
+  </rect>
+  <rect x="382" y="136" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-05-29</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.319s" fill="freeze" />
+  </rect>
+  <rect x="382" y="150" width="11" height="11" rx="3" fill="#EE92B2" opacity="0">
+    <title>5 contributions on 2026-05-30</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.330s" fill="freeze" />
+  </rect>
+  <rect x="396" y="66" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>4 contributions on 2026-05-31</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.275s" fill="freeze" />
+  </rect>
+  <rect x="396" y="80" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>1 contributions on 2026-06-01</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.286s" fill="freeze" />
+  </rect>
+  <rect x="396" y="94" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-06-02</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.297s" fill="freeze" />
+  </rect>
+  <rect x="396" y="108" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>3 contributions on 2026-06-03</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.308s" fill="freeze" />
+  </rect>
+  <rect x="396" y="122" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-06-04</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.319s" fill="freeze" />
+  </rect>
+  <rect x="396" y="136" width="11" height="11" rx="3" fill="#D95685" opacity="0">
+    <title>11 contributions on 2026-06-05</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.330s" fill="freeze" />
+  </rect>
+  <rect x="396" y="150" width="11" height="11" rx="3" fill="#C98300" opacity="0">
+    <title>18 contributions on 2026-06-06</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.341s" fill="freeze" />
+  </rect>
+  <rect x="410" y="66" width="11" height="11" rx="3" fill="#EE92B2" opacity="0">
+    <title>7 contributions on 2026-06-07</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.286s" fill="freeze" />
+  </rect>
+  <rect x="410" y="80" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>2 contributions on 2026-06-08</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.297s" fill="freeze" />
+  </rect>
+  <rect x="410" y="94" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-06-09</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.308s" fill="freeze" />
+  </rect>
+  <rect x="410" y="108" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>1 contributions on 2026-06-10</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.319s" fill="freeze" />
+  </rect>
+  <rect x="410" y="122" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-06-11</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.330s" fill="freeze" />
+  </rect>
+  <rect x="410" y="136" width="11" height="11" rx="3" fill="#D95685" opacity="0">
+    <title>10 contributions on 2026-06-12</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.341s" fill="freeze" />
+  </rect>
+  <rect x="410" y="150" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>2 contributions on 2026-06-13</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.352s" fill="freeze" />
+  </rect>
+  <rect x="424" y="66" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>1 contributions on 2026-06-14</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.297s" fill="freeze" />
+  </rect>
+  <rect x="424" y="80" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>4 contributions on 2026-06-15</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.308s" fill="freeze" />
+  </rect>
+  <rect x="424" y="94" width="11" height="11" rx="3" fill="#EE92B2" opacity="0">
+    <title>6 contributions on 2026-06-16</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.319s" fill="freeze" />
+  </rect>
+  <rect x="424" y="108" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>3 contributions on 2026-06-17</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.330s" fill="freeze" />
+  </rect>
+  <rect x="424" y="122" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-06-18</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.341s" fill="freeze" />
+  </rect>
+  <rect x="424" y="136" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>3 contributions on 2026-06-19</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.352s" fill="freeze" />
+  </rect>
+  <rect x="424" y="150" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-06-20</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.363s" fill="freeze" />
+  </rect>
+  <rect x="438" y="66" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-06-21</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.308s" fill="freeze" />
+  </rect>
+  <rect x="438" y="80" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>3 contributions on 2026-06-22</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.319s" fill="freeze" />
+  </rect>
+  <rect x="438" y="94" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>1 contributions on 2026-06-23</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.330s" fill="freeze" />
+  </rect>
+  <rect x="438" y="108" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>4 contributions on 2026-06-24</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.341s" fill="freeze" />
+  </rect>
+  <rect x="438" y="122" width="11" height="11" rx="3" fill="#EE92B2" opacity="0">
+    <title>5 contributions on 2026-06-25</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.352s" fill="freeze" />
+  </rect>
+  <rect x="438" y="136" width="11" height="11" rx="3" fill="#C98300" opacity="0">
+    <title>13 contributions on 2026-06-26</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.363s" fill="freeze" />
+  </rect>
+  <rect x="438" y="150" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-06-27</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.374s" fill="freeze" />
+  </rect>
+  <rect x="452" y="66" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-06-28</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.319s" fill="freeze" />
+  </rect>
+  <rect x="452" y="80" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-06-29</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.330s" fill="freeze" />
+  </rect>
+  <rect x="452" y="94" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-06-30</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.341s" fill="freeze" />
+  </rect>
+  <rect x="452" y="108" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>1 contributions on 2026-07-01</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.352s" fill="freeze" />
+  </rect>
+  <rect x="452" y="122" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-07-02</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.363s" fill="freeze" />
+  </rect>
+  <rect x="452" y="136" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-07-03</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.374s" fill="freeze" />
+  </rect>
+  <rect x="452" y="150" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>1 contributions on 2026-07-04</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.385s" fill="freeze" />
+  </rect>
+  <rect x="466" y="66" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>1 contributions on 2026-07-05</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.330s" fill="freeze" />
+  </rect>
+  <rect x="466" y="80" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-07-06</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.341s" fill="freeze" />
+  </rect>
+  <rect x="466" y="94" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>1 contributions on 2026-07-07</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.352s" fill="freeze" />
+  </rect>
+  <rect x="466" y="108" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>3 contributions on 2026-07-08</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.363s" fill="freeze" />
+  </rect>
+  <rect x="466" y="122" width="11" height="11" rx="3" fill="#C98300" opacity="0">
+    <title>18 contributions on 2026-07-09</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.374s" fill="freeze" />
+  </rect>
+  <rect x="466" y="136" width="11" height="11" rx="3" fill="#EE92B2" opacity="0">
+    <title>8 contributions on 2026-07-10</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.385s" fill="freeze" />
+  </rect>
+  <rect x="466" y="150" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-07-11</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.396s" fill="freeze" />
+  </rect>
+  <rect x="480" y="66" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>1 contributions on 2026-07-12</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.341s" fill="freeze" />
+  </rect>
+  <rect x="480" y="80" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>1 contributions on 2026-07-13</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.352s" fill="freeze" />
+  </rect>
+  <rect x="480" y="94" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-07-14</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.363s" fill="freeze" />
+  </rect>
+  <rect x="480" y="108" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-07-15</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.374s" fill="freeze" />
+  </rect>
+  <rect x="480" y="122" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-07-16</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.385s" fill="freeze" />
+  </rect>
+  <rect x="480" y="136" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-07-17</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.396s" fill="freeze" />
+  </rect>
+  <rect x="480" y="150" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>1 contributions on 2026-07-18</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.407s" fill="freeze" />
+  </rect>
+  <rect x="494" y="66" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-07-19</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.352s" fill="freeze" />
+  </rect>
+  <rect x="494" y="80" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>1 contributions on 2026-07-20</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.363s" fill="freeze" />
+  </rect>
+  <rect x="494" y="94" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-07-21</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.374s" fill="freeze" />
+  </rect>
+  <rect x="494" y="108" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-07-22</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.385s" fill="freeze" />
+  </rect>
+  <rect x="494" y="122" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-07-23</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.396s" fill="freeze" />
+  </rect>
+  <rect x="494" y="136" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-07-24</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.407s" fill="freeze" />
+  </rect>
+  <rect x="494" y="150" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>1 contributions on 2026-07-25</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.418s" fill="freeze" />
+  </rect>
+  <rect x="508" y="66" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>1 contributions on 2026-07-26</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.363s" fill="freeze" />
+  </rect>
+  <rect x="508" y="80" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-07-27</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.374s" fill="freeze" />
+  </rect>
+  <rect x="508" y="94" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-07-28</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.385s" fill="freeze" />
+  </rect>
+  <rect x="508" y="108" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>2 contributions on 2026-07-29</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.396s" fill="freeze" />
+  </rect>
+  <rect x="508" y="122" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>1 contributions on 2026-07-30</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.407s" fill="freeze" />
+  </rect>
+  <rect x="508" y="136" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-07-31</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.418s" fill="freeze" />
+  </rect>
+  <rect x="508" y="150" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-08-01</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.429s" fill="freeze" />
+  </rect>
+  <rect x="522" y="66" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-08-02</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.374s" fill="freeze" />
+  </rect>
+  <rect x="522" y="80" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-08-03</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.385s" fill="freeze" />
+  </rect>
+  <rect x="522" y="94" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-08-04</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.396s" fill="freeze" />
+  </rect>
+  <rect x="522" y="108" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-08-05</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.407s" fill="freeze" />
+  </rect>
+  <rect x="522" y="122" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>1 contributions on 2026-08-06</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.418s" fill="freeze" />
+  </rect>
+  <rect x="522" y="136" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-08-07</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.429s" fill="freeze" />
+  </rect>
+  <rect x="522" y="150" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-08-08</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.440s" fill="freeze" />
+  </rect>
+  <rect x="536" y="66" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-08-09</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.385s" fill="freeze" />
+  </rect>
+  <rect x="536" y="80" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-08-10</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.396s" fill="freeze" />
+  </rect>
+  <rect x="536" y="94" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-08-11</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.407s" fill="freeze" />
+  </rect>
+  <rect x="536" y="108" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-08-12</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.418s" fill="freeze" />
+  </rect>
+  <rect x="536" y="122" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-08-13</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.429s" fill="freeze" />
+  </rect>
+  <rect x="536" y="136" width="11" height="11" rx="3" fill="#C98300" opacity="0">
+    <title>31 contributions on 2026-08-14</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.440s" fill="freeze" />
+  </rect>
+  <rect x="536" y="150" width="11" height="11" rx="3" fill="#EE92B2" opacity="0">
+    <title>7 contributions on 2026-08-15</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.451s" fill="freeze" />
+  </rect>
+  <rect x="550" y="66" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-08-16</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.396s" fill="freeze" />
+  </rect>
+  <rect x="550" y="80" width="11" height="11" rx="3" fill="#EE92B2" opacity="0">
+    <title>8 contributions on 2026-08-17</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.407s" fill="freeze" />
+  </rect>
+  <rect x="550" y="94" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>1 contributions on 2026-08-18</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.418s" fill="freeze" />
+  </rect>
+  <rect x="550" y="108" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>1 contributions on 2026-08-19</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.429s" fill="freeze" />
+  </rect>
+  <rect x="550" y="122" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>3 contributions on 2026-08-20</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.440s" fill="freeze" />
+  </rect>
+  <rect x="550" y="136" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-08-21</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.451s" fill="freeze" />
+  </rect>
+  <rect x="550" y="150" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-08-22</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.462s" fill="freeze" />
+  </rect>
+  <rect x="564" y="66" width="11" height="11" rx="3" fill="#C98300" opacity="0">
+    <title>17 contributions on 2026-08-23</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.407s" fill="freeze" />
+  </rect>
+  <rect x="564" y="80" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-08-24</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.418s" fill="freeze" />
+  </rect>
+  <rect x="564" y="94" width="11" height="11" rx="3" fill="#D95685" opacity="0">
+    <title>9 contributions on 2026-08-25</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.429s" fill="freeze" />
+  </rect>
+  <rect x="564" y="108" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-08-26</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.440s" fill="freeze" />
+  </rect>
+  <rect x="564" y="122" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-08-27</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.451s" fill="freeze" />
+  </rect>
+  <rect x="564" y="136" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-08-28</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.462s" fill="freeze" />
+  </rect>
+  <rect x="564" y="150" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-08-29</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.473s" fill="freeze" />
+  </rect>
+  <rect x="578" y="66" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-08-30</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.418s" fill="freeze" />
+  </rect>
+  <rect x="578" y="80" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-08-31</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.429s" fill="freeze" />
+  </rect>
+  <rect x="578" y="94" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-09-01</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.440s" fill="freeze" />
+  </rect>
+  <rect x="578" y="108" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>1 contributions on 2026-09-02</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.451s" fill="freeze" />
+  </rect>
+  <rect x="578" y="122" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-09-03</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.462s" fill="freeze" />
+  </rect>
+  <rect x="578" y="136" width="11" height="11" rx="3" fill="#EE92B2" opacity="0">
+    <title>7 contributions on 2026-09-04</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.473s" fill="freeze" />
+  </rect>
+  <rect x="578" y="150" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-09-05</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.484s" fill="freeze" />
+  </rect>
+  <rect x="592" y="66" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-09-06</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.429s" fill="freeze" />
+  </rect>
+  <rect x="592" y="80" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-09-07</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.440s" fill="freeze" />
+  </rect>
+  <rect x="592" y="94" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-09-08</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.451s" fill="freeze" />
+  </rect>
+  <rect x="592" y="108" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-09-09</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.462s" fill="freeze" />
+  </rect>
+  <rect x="592" y="122" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-09-10</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.473s" fill="freeze" />
+  </rect>
+  <rect x="592" y="136" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-09-11</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.484s" fill="freeze" />
+  </rect>
+  <rect x="592" y="150" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-09-12</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.495s" fill="freeze" />
+  </rect>
+  <rect x="606" y="66" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-09-13</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.440s" fill="freeze" />
+  </rect>
+  <rect x="606" y="80" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-09-14</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.451s" fill="freeze" />
+  </rect>
+  <rect x="606" y="94" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>2 contributions on 2026-09-15</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.462s" fill="freeze" />
+  </rect>
+  <rect x="606" y="108" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-09-16</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.473s" fill="freeze" />
+  </rect>
+  <rect x="606" y="122" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-09-17</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.484s" fill="freeze" />
+  </rect>
+  <rect x="606" y="136" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-09-18</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.495s" fill="freeze" />
+  </rect>
+  <rect x="606" y="150" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-09-19</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.506s" fill="freeze" />
+  </rect>
+  <rect x="620" y="66" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-09-20</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.451s" fill="freeze" />
+  </rect>
+  <rect x="620" y="80" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-09-21</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.462s" fill="freeze" />
+  </rect>
+  <rect x="620" y="94" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-09-22</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.473s" fill="freeze" />
+  </rect>
+  <rect x="620" y="108" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-09-23</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.484s" fill="freeze" />
+  </rect>
+  <rect x="620" y="122" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>4 contributions on 2026-09-24</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.495s" fill="freeze" />
+  </rect>
+  <rect x="620" y="136" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-09-25</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.506s" fill="freeze" />
+  </rect>
+  <rect x="620" y="150" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>3 contributions on 2026-09-26</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.517s" fill="freeze" />
+  </rect>
+  <rect x="634" y="66" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-09-27</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.462s" fill="freeze" />
+  </rect>
+  <rect x="634" y="80" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-09-28</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.473s" fill="freeze" />
+  </rect>
+  <rect x="634" y="94" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>4 contributions on 2026-09-29</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.484s" fill="freeze" />
+  </rect>
+  <rect x="634" y="108" width="11" height="11" rx="3" fill="#EE92B2" opacity="0">
+    <title>5 contributions on 2026-09-30</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.495s" fill="freeze" />
+  </rect>
+  <rect x="634" y="122" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>2 contributions on 2026-10-01</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.506s" fill="freeze" />
+  </rect>
+  <rect x="634" y="136" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-10-02</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.517s" fill="freeze" />
+  </rect>
+  <rect x="634" y="150" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-10-03</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.528s" fill="freeze" />
+  </rect>
+  <rect x="648" y="66" width="11" height="11" rx="3" fill="#EE92B2" opacity="0">
+    <title>7 contributions on 2026-10-04</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.473s" fill="freeze" />
+  </rect>
+  <rect x="648" y="80" width="11" height="11" rx="3" fill="#EE92B2" opacity="0">
+    <title>8 contributions on 2026-10-05</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.484s" fill="freeze" />
+  </rect>
+  <rect x="648" y="94" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>2 contributions on 2026-10-06</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.495s" fill="freeze" />
+  </rect>
+  <rect x="648" y="108" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-10-07</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.506s" fill="freeze" />
+  </rect>
+  <rect x="648" y="122" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>1 contributions on 2026-10-08</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.517s" fill="freeze" />
+  </rect>
+  <rect x="648" y="136" width="11" height="11" rx="3" fill="#D95685" opacity="0">
+    <title>12 contributions on 2026-10-09</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.528s" fill="freeze" />
+  </rect>
+  <rect x="648" y="150" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>2 contributions on 2026-10-10</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.539s" fill="freeze" />
+  </rect>
+  <rect x="662" y="66" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>2 contributions on 2026-10-11</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.484s" fill="freeze" />
+  </rect>
+  <rect x="662" y="80" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>1 contributions on 2026-10-12</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.495s" fill="freeze" />
+  </rect>
+  <rect x="662" y="94" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-10-13</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.506s" fill="freeze" />
+  </rect>
+  <rect x="662" y="108" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>4 contributions on 2026-10-14</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.517s" fill="freeze" />
+  </rect>
+  <rect x="662" y="122" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-10-15</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.528s" fill="freeze" />
+  </rect>
+  <rect x="662" y="136" width="11" height="11" rx="3" fill="#EE92B2" opacity="0">
+    <title>6 contributions on 2026-10-16</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.539s" fill="freeze" />
+  </rect>
+  <rect x="662" y="150" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>1 contributions on 2026-10-17</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.550s" fill="freeze" />
+  </rect>
+  <rect x="676" y="66" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-10-18</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.495s" fill="freeze" />
+  </rect>
+  <rect x="676" y="80" width="11" height="11" rx="3" fill="#D95685" opacity="0">
+    <title>12 contributions on 2026-10-19</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.506s" fill="freeze" />
+  </rect>
+  <rect x="676" y="94" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>3 contributions on 2026-10-20</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.517s" fill="freeze" />
+  </rect>
+  <rect x="676" y="108" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-10-21</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.528s" fill="freeze" />
+  </rect>
+  <rect x="676" y="122" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>4 contributions on 2026-10-22</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.539s" fill="freeze" />
+  </rect>
+  <rect x="676" y="136" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-10-23</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.550s" fill="freeze" />
+  </rect>
+  <rect x="676" y="150" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-10-24</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.561s" fill="freeze" />
+  </rect>
+  <rect x="690" y="66" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-10-25</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.506s" fill="freeze" />
+  </rect>
+  <rect x="690" y="80" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-10-26</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.517s" fill="freeze" />
+  </rect>
+  <rect x="690" y="94" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-10-27</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.528s" fill="freeze" />
+  </rect>
+  <rect x="690" y="108" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-10-28</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.539s" fill="freeze" />
+  </rect>
+  <rect x="690" y="122" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-10-29</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.550s" fill="freeze" />
+  </rect>
+  <rect x="690" y="136" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-10-30</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.561s" fill="freeze" />
+  </rect>
+  <rect x="690" y="150" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>1 contributions on 2026-10-31</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.572s" fill="freeze" />
+  </rect>
+  <rect x="704" y="66" width="11" height="11" rx="3" fill="#EE92B2" opacity="0">
+    <title>8 contributions on 2026-11-01</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.517s" fill="freeze" />
+  </rect>
+  <rect x="704" y="80" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-11-02</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.528s" fill="freeze" />
+  </rect>
+  <rect x="704" y="94" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-11-03</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.539s" fill="freeze" />
+  </rect>
+  <rect x="704" y="108" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-11-04</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.550s" fill="freeze" />
+  </rect>
+  <rect x="704" y="122" width="11" height="11" rx="3" fill="#D95685" opacity="0">
+    <title>12 contributions on 2026-11-05</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.561s" fill="freeze" />
+  </rect>
+  <rect x="704" y="136" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>3 contributions on 2026-11-06</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.572s" fill="freeze" />
+  </rect>
+  <rect x="704" y="150" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>2 contributions on 2026-11-07</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.583s" fill="freeze" />
+  </rect>
+  <rect x="718" y="66" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>3 contributions on 2026-11-08</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.528s" fill="freeze" />
+  </rect>
+  <rect x="718" y="80" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-11-09</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.539s" fill="freeze" />
+  </rect>
+  <rect x="718" y="94" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-11-10</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.550s" fill="freeze" />
+  </rect>
+  <rect x="718" y="108" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>1 contributions on 2026-11-11</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.561s" fill="freeze" />
+  </rect>
+  <rect x="718" y="122" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-11-12</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.572s" fill="freeze" />
+  </rect>
+  <rect x="718" y="136" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-11-13</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.583s" fill="freeze" />
+  </rect>
+  <rect x="718" y="150" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-11-14</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.594s" fill="freeze" />
+  </rect>
+  <rect x="732" y="66" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-11-15</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.539s" fill="freeze" />
+  </rect>
+  <rect x="732" y="80" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-11-16</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.550s" fill="freeze" />
+  </rect>
+  <rect x="732" y="94" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-11-17</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.561s" fill="freeze" />
+  </rect>
+  <rect x="732" y="108" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-11-18</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.572s" fill="freeze" />
+  </rect>
+  <rect x="732" y="122" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-11-19</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.583s" fill="freeze" />
+  </rect>
+  <rect x="732" y="136" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-11-20</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.594s" fill="freeze" />
+  </rect>
+  <rect x="732" y="150" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-11-21</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.605s" fill="freeze" />
+  </rect>
+  <rect x="746" y="66" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-11-22</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.550s" fill="freeze" />
+  </rect>
+  <rect x="746" y="80" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-11-23</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.561s" fill="freeze" />
+  </rect>
+  <rect x="746" y="94" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-11-24</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.572s" fill="freeze" />
+  </rect>
+  <rect x="746" y="108" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-11-25</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.583s" fill="freeze" />
+  </rect>
+  <rect x="746" y="122" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-11-26</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.594s" fill="freeze" />
+  </rect>
+  <rect x="746" y="136" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-11-27</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.605s" fill="freeze" />
+  </rect>
+  <rect x="746" y="150" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-11-28</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.616s" fill="freeze" />
+  </rect>
+  <rect x="760" y="66" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-11-29</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.561s" fill="freeze" />
+  </rect>
+  <rect x="760" y="80" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-11-30</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.572s" fill="freeze" />
+  </rect>
+  <rect x="760" y="94" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-12-01</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.583s" fill="freeze" />
+  </rect>
+  <rect x="760" y="108" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>2 contributions on 2026-12-02</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.594s" fill="freeze" />
+  </rect>
+  <rect x="760" y="122" width="11" height="11" rx="3" fill="#D95685" opacity="0">
+    <title>10 contributions on 2026-12-03</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.605s" fill="freeze" />
+  </rect>
+  <rect x="760" y="136" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>3 contributions on 2026-12-04</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.616s" fill="freeze" />
+  </rect>
+  <rect x="760" y="150" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>3 contributions on 2026-12-05</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.627s" fill="freeze" />
+  </rect>
+  <rect x="774" y="66" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>3 contributions on 2026-12-06</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.572s" fill="freeze" />
+  </rect>
+  <rect x="774" y="80" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>1 contributions on 2026-12-07</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.583s" fill="freeze" />
+  </rect>
+  <rect x="774" y="94" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-12-08</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.594s" fill="freeze" />
+  </rect>
+  <rect x="774" y="108" width="11" height="11" rx="3" fill="#F7C6D7" opacity="0">
+    <title>2 contributions on 2026-12-09</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.605s" fill="freeze" />
+  </rect>
+  <rect x="774" y="122" width="11" height="11" rx="3" fill="#EFE2E7" opacity="0">
+    <title>No contributions on 2026-12-10</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.616s" fill="freeze" />
+  </rect>
+  <text x="20" y="189" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#5A444F">565 contributions in the last year  •  Current Streak: 1d  •  Longest: 6d</text>
+  <text x="680" y="189" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#7E6773">Less</text>
+  <rect x="710" y="179" width="11" height="11" rx="3" fill="#EFE2E7" />
+  <rect x="724" y="179" width="11" height="11" rx="3" fill="#F7C6D7" />
+  <rect x="738" y="179" width="11" height="11" rx="3" fill="#EE92B2" />
+  <rect x="752" y="179" width="11" height="11" rx="3" fill="#D95685" />
+  <rect x="766" y="179" width="11" height="11" rx="3" fill="#B02A5B" />
+  <rect x="780" y="179" width="11" height="11" rx="3" fill="#C98300" />
+  <text x="798" y="189" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#7E6773">More</text>
+</svg>

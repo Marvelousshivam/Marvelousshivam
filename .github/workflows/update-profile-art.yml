@@ -1,0 +1,45 @@
+name: Update profile art
+
+"on":
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  update-art:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Fetch live GitHub contributions, repos, & events
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          node scripts/fetch-contributions.mjs
+          node scripts/fetch-repo-stats.mjs
+          node scripts/fetch-activity.mjs
+
+      - name: Render dual-theme Material 3 Expressive SVGs & activity feed
+        run: |
+          node scripts/build-all.mjs
+          node scripts/update-readme-activity.mjs
+
+      - name: Generate 3D Isometric Contribution Skyline
+        uses: yoshi389111/github-profile-3d-contrib@v0.8.1
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit updated profile data, SVGs, and README
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "chore: refresh dual-theme profile art and stats [skip ci]"
+          file_pattern: "data/*.json assets/**/*.svg profile-3d-contrib/*.svg README.md"

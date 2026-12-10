@@ -1,0 +1,61 @@
+{
+  "username": "Marvelousshivam",
+  "displayName": "Shivam Raj",
+  "firstName": "Shivam",
+  "lastName": "Raj",
+  "initials": "SR",
+  "tagline": "Full-Stack Web & Android Developer  •  Material 3 Expressive  •  Agentic Builder",
+  "pillHeader": "MATERIAL 3 EXPRESSIVE  •  WEB + ANDROID",
+  "matrixSubtitle": "WEB  ·  ANDROID  ·  MATERIAL 3  ·  AGENTIC",
+  "neofetch": [
+    { "icon": "terminal", "key": "marvelousshivam", "value": "~ % neofetch", "keyColor": "mint", "valColor": "mint" },
+    { "icon": "user",     "key": "Name",            "value": "Shivam Raj", "keyColor": "rose", "valColor": "text" },
+    { "icon": "globe",    "key": "Location",        "value": "Gaya, India", "keyColor": "rose", "valColor": "text" },
+    { "icon": "cpu",      "key": "OS",              "value": "Windows 11 / Linux", "keyColor": "rose", "valColor": "text" },
+    { "icon": "terminal", "key": "Shell",           "value": "pwsh + zsh", "keyColor": "rose", "valColor": "text" },
+    { "icon": "code",     "key": "Editors",         "value": "VS Code · Android Studio", "keyColor": "rose", "valColor": "text" },
+    { "icon": "code",     "key": "",                "value": "Antigravity IDE", "keyColor": "rose", "valColor": "muted" },
+    { "icon": "layers",   "key": "AI",              "value": "Claude · Gemini · Vibecoding", "keyColor": "rose", "valColor": "lavender" },
+    { "spacer": true },
+    { "icon": "zap",      "key": "Building",        "value": "OurTube (M3 YouTube Client)", "keyColor": "gold", "valColor": "gold" },
+    { "icon": "globe",    "key": "Collabs",         "value": "Screen-X · Mind-Mint · Whats-Wrap", "keyColor": "lavender", "valColor": "lavender" },
+    { "icon": "code",     "key": "Stack",           "value": "TS · React · Next · Kotlin · Python", "keyColor": "lavender", "valColor": "lavender" },
+    { "icon": "layers",   "key": "Focus",           "value": "M3 Expressive + WebGL2 + Android", "keyColor": "lavender", "valColor": "lavender" },
+    { "spacer": true },
+    { "icon": "arrow",    "key": "marvelousshivam", "value": "github ~ % _", "keyColor": "mint", "valColor": "mint" }
+  ],
+  "skills": [
+    { "label": "TypeScript",   "accent": "lavender", "icon": "ts" },
+    { "label": "React 19",     "accent": "mint",     "icon": "react" },
+    { "label": "Next.js",      "accent": "rose",     "icon": "nextjs" },
+    { "label": "Vite",         "accent": "gold",     "icon": "zap" },
+    { "label": "Astro",        "accent": "rose",     "icon": "sparkle" },
+    { "label": "Kotlin",       "accent": "lavender", "icon": "kotlin" },
+    { "label": "Jetpack",      "accent": "mint",     "icon": "layers" },
+    { "label": "Android",      "accent": "mint",     "icon": "android" },
+    { "label": "Python",       "accent": "gold",     "icon": "python" },
+    { "label": "Tailwind CSS", "accent": "mint",     "icon": "wind" },
+    { "label": "WebGL2 GLSL",  "accent": "lavender", "icon": "shader" },
+    { "label": "Material 3",   "accent": "rose",     "icon": "palette" },
+    { "label": "Firebase",     "accent": "gold",     "icon": "flame" },
+    { "label": "Supabase",     "accent": "mint",     "icon": "database" },
+    { "label": "Vercel",       "accent": "rose",     "icon": "triangle" },
+    { "label": "Git + Linux",  "accent": "gold",     "icon": "git" }
+  ],
+  "featuredRepos": [
+    { "fullName": "Marvelousshivam/OurTube",                   "collab": false, "fallbackDesc": "Material 3 Expressive YouTube Music & Cinema web client with WebGL2 shaders and 15-source lyrics." },
+    { "fullName": "Marvelousshivam/Netphlixx",                 "collab": false, "fallbackDesc": "Custom movie streaming web platform paired with a dynamic stream extractor backend." },
+    { "fullName": "Marvelousshivam/Marvelousshivam-portfolio", "collab": false, "fallbackDesc": "macOS-inspired interactive Next.js portfolio featuring JioSaavn player, terminal, and app store." },
+    { "fullName": "gtxPrime/screen-x",                         "collab": true,  "fallbackDesc": "Open-source high-performance Android screen recorder built with Kotlin and Jetpack Compose." },
+    { "fullName": "gtxPrime/Mind-Mint",                        "collab": true,  "fallbackDesc": "Android anti-doomscrolling focus app with gamified crystal rewards, Room DB, and Jetpack Compose." },
+    { "fullName": "gtxPrime/whats-wrap",                       "collab": true,  "fallbackDesc": "Interactive Spotify-Wrapped style analytics and visualization tool for WhatsApp chat exports." }
+  ],
+  "socials": [
+    { "id": "portfolio", "label": "Portfolio",    "accent": "rose",     "url": "https://marvelousshivam-portfolio-tdfx-delta.vercel.app" },
+    { "id": "ourtube",   "label": "OurTube",      "accent": "gold",     "url": "https://github.com/Marvelousshivam/OurTube" },
+    { "id": "linkedin",  "label": "LinkedIn",     "accent": "lavender", "url": "https://www.linkedin.com/in/marvelousshivam" },
+    { "id": "email",     "label": "Email",        "accent": "mint",     "url": "mailto:Shivam@oryvi.space" },
+    { "id": "discord",   "label": "Discord",      "accent": "lavender", "url": "https://discord.com/users/marvelousshivam" },
+    { "id": "telegram",  "label": "Telegram",     "accent": "rose",     "url": "https://t.me/marvelousshivam" }
+  ]
+}

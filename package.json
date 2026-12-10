@@ -1,0 +1,15 @@
+{
+  "name": "marvelousshivam-profile",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Self-updating dual-theme Material 3 Expressive + Terminal GitHub profile for @Marvelousshivam",
+  "scripts": {
+    "fetch:contrib": "node scripts/fetch-contributions.mjs",
+    "fetch:repos": "node scripts/fetch-repo-stats.mjs",
+    "fetch:activity": "node scripts/fetch-activity.mjs",
+    "fetch": "npm run fetch:contrib && npm run fetch:repos && npm run fetch:activity",
+    "build": "node scripts/build-all.mjs && node scripts/update-readme-activity.mjs",
+    "refresh": "npm run fetch && npm run build"
+  }
+}

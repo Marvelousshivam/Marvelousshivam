@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 228" width="860" height="228">
+  <defs>
+    <linearGradient id="m3-canvas" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF8F9" />
+      <stop offset="52%" stop-color="#FDF0F4" />
+      <stop offset="100%" stop-color="#F8F2EC" />
+    </linearGradient>
+    <radialGradient id="mist-rose" cx="15%" cy="20%" r="55%">
+      <stop offset="0%" stop-color="#B02A5B" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#FFF8F9" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="mist-gold" cx="88%" cy="80%" r="50%">
+      <stop offset="0%" stop-color="#946200" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#F8F2EC" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect x="1" y="1" width="858" height="226" rx="18" fill="url(#m3-canvas)" stroke="#E6D0D9" stroke-width="1.5" />
+  <rect x="1" y="1" width="858" height="226" rx="18" fill="url(#mist-rose)" />
+  <rect x="1" y="1" width="858" height="226" rx="18" fill="url(#mist-gold)" />
+  <rect x="1" y="1" width="858" height="38" rx="18" fill="#F8EBF0" />
+  <rect x="1" y="24" width="858" height="15" fill="#F8EBF0" />
+  <line x1="1" y1="39" x2="859" y2="39" stroke="#E6D0D9" stroke-width="1" />
+  <circle cx="22" cy="19" r="5" fill="#B02A5B" fill-opacity="0.9" />
+  <circle cx="40" cy="19" r="5" fill="#946200" fill-opacity="0.9" />
+  <circle cx="58" cy="19" r="5" fill="#0D7359" fill-opacity="0.9" />
+  <text x="80" y="23" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="600" fill="#5A444F">git log --velocity --horizon-wave</text>
+  <rect x="715" y="9" width="129" height="20" rx="10" fill="#FFD8E4" stroke="#F2B5C8" stroke-width="1" />
+  <text x="779.5" y="22.5" text-anchor="middle" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" fill="#B02A5B">PEAK: Jun (98)</text>
+  <defs>
+    <linearGradient id="vel-stroke" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5E3FB8" />
+      <stop offset="50%" stop-color="#B02A5B" />
+      <stop offset="100%" stop-color="#946200" />
+    </linearGradient>
+    <linearGradient id="vel-area" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#B02A5B" stop-opacity="0.34" />
+      <stop offset="100%" stop-color="#B02A5B" stop-opacity="0.02" />
+    </linearGradient>
+  </defs>
+  <line x1="56" y1="192.0" x2="824" y2="192.0" stroke="#E6D0D9" stroke-dasharray="4 4" stroke-width="1" />
+  <text x="46" y="195.5" text-anchor="end" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#7E6773">0</text>
+  <line x1="56" y1="130.0" x2="824" y2="130.0" stroke="#E6D0D9" stroke-dasharray="4 4" stroke-width="1" />
+  <text x="46" y="133.5" text-anchor="end" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#7E6773">49</text>
+  <line x1="56" y1="68.0" x2="824" y2="68.0" stroke="#E6D0D9" stroke-dasharray="4 4" stroke-width="1" />
+  <text x="46" y="71.5" text-anchor="end" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#7E6773">98</text>
+  <path d="M 56.00 188.20 C 67.64 188.84, 102.55 192.00, 125.82 192.00 C 149.09 174.71, 172.36 87.82, 195.64 84.45 C 218.91 81.07, 242.18 166.69, 265.45 171.76 C 288.73 176.82, 312.00 132.11, 335.27 114.82 C 358.55 97.52, 381.82 68.00, 405.09 68.00 C 428.36 72.01, 451.64 134.64, 474.91 138.86 C 498.18 143.07, 521.45 89.93, 544.73 93.31 C 568.00 96.68, 591.27 156.99, 614.55 159.10 C 637.82 161.21, 661.09 106.59, 684.36 105.96 C 707.64 105.33, 730.91 146.03, 754.18 155.31 C 777.45 164.59, 812.36 160.58, 824.00 161.63 L 824.00 192 L 56.00 192 Z" fill="url(#vel-area)" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.7s" begin="0.2s" fill="freeze" />
+  </path>
+  <path d="M 56.00 188.20 C 67.64 188.84, 102.55 192.00, 125.82 192.00 C 149.09 174.71, 172.36 87.82, 195.64 84.45 C 218.91 81.07, 242.18 166.69, 265.45 171.76 C 288.73 176.82, 312.00 132.11, 335.27 114.82 C 358.55 97.52, 381.82 68.00, 405.09 68.00 C 428.36 72.01, 451.64 134.64, 474.91 138.86 C 498.18 143.07, 521.45 89.93, 544.73 93.31 C 568.00 96.68, 591.27 156.99, 614.55 159.10 C 637.82 161.21, 661.09 106.59, 684.36 105.96 C 707.64 105.33, 730.91 146.03, 754.18 155.31 C 777.45 164.59, 812.36 160.58, 824.00 161.63" fill="none" stroke="url(#vel-stroke)" stroke-width="3" stroke-linecap="round" stroke-dasharray="1400" stroke-dashoffset="1400">
+    <animate attributeName="stroke-dashoffset" from="1400" to="0" dur="1.2s" begin="0.1s" fill="freeze" calcMode="spline" keySplines="0.16 1 0.3 1" keyTimes="0;1" />
+  </path>
+  <circle cx="56.0" cy="188.2" r="3.8" fill="#B02A5B" stroke="#FFFFFF" stroke-width="1.5" opacity="0">
+    <title>Jan: 3 contributions</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.25s" fill="freeze" />
+  </circle>
+  <text x="56.0" y="210" text-anchor="middle" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#7E6773">Jan</text>
+  <circle cx="125.8" cy="192.0" r="3.8" fill="#B02A5B" stroke="#FFFFFF" stroke-width="1.5" opacity="0">
+    <title>Feb: 0 contributions</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.31s" fill="freeze" />
+  </circle>
+  <text x="125.8" y="210" text-anchor="middle" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#7E6773">Feb</text>
+  <circle cx="195.6" cy="84.4" r="3.8" fill="#B02A5B" stroke="#FFFFFF" stroke-width="1.5" opacity="0">
+    <title>Mar: 85 contributions</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.37s" fill="freeze" />
+  </circle>
+  <text x="195.6" y="210" text-anchor="middle" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#7E6773">Mar</text>
+  <circle cx="265.5" cy="171.8" r="3.8" fill="#B02A5B" stroke="#FFFFFF" stroke-width="1.5" opacity="0">
+    <title>Apr: 16 contributions</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.43s" fill="freeze" />
+  </circle>
+  <text x="265.5" y="210" text-anchor="middle" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#7E6773">Apr</text>
+  <circle cx="335.3" cy="114.8" r="3.8" fill="#B02A5B" stroke="#FFFFFF" stroke-width="1.5" opacity="0">
+    <title>May: 61 contributions</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.49s" fill="freeze" />
+  </circle>
+  <text x="335.3" y="210" text-anchor="middle" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#7E6773">May</text>
+  <circle cx="405.1" cy="68.0" r="5.5" fill="#946200" stroke="#FFFFFF" stroke-width="1.5" opacity="0">
+    <title>Jun: 98 contributions</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.55s" fill="freeze" />
+  </circle>
+  <text x="405.1" y="57.0" text-anchor="middle" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" fill="#946200" opacity="0">98
+    <animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="0.55s" fill="freeze" />
+  </text>
+  <text x="405.1" y="210" text-anchor="middle" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#2B1822">Jun</text>
+  <circle cx="474.9" cy="138.9" r="3.8" fill="#B02A5B" stroke="#FFFFFF" stroke-width="1.5" opacity="0">
+    <title>Jul: 42 contributions</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.61s" fill="freeze" />
+  </circle>
+  <text x="474.9" y="210" text-anchor="middle" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#7E6773">Jul</text>
+  <circle cx="544.7" cy="93.3" r="3.8" fill="#B02A5B" stroke="#FFFFFF" stroke-width="1.5" opacity="0">
+    <title>Aug: 78 contributions</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.67s" fill="freeze" />
+  </circle>
+  <text x="544.7" y="210" text-anchor="middle" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#7E6773">Aug</text>
+  <circle cx="614.5" cy="159.1" r="3.8" fill="#B02A5B" stroke="#FFFFFF" stroke-width="1.5" opacity="0">
+    <title>Sep: 26 contributions</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.73s" fill="freeze" />
+  </circle>
+  <text x="614.5" y="210" text-anchor="middle" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#7E6773">Sep</text>
+  <circle cx="684.4" cy="106.0" r="3.8" fill="#B02A5B" stroke="#FFFFFF" stroke-width="1.5" opacity="0">
+    <title>Oct: 68 contributions</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.79s" fill="freeze" />
+  </circle>
+  <text x="684.4" y="210" text-anchor="middle" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#7E6773">Oct</text>
+  <circle cx="754.2" cy="155.3" r="3.8" fill="#B02A5B" stroke="#FFFFFF" stroke-width="1.5" opacity="0">
+    <title>Nov: 29 contributions</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.85s" fill="freeze" />
+  </circle>
+  <text x="754.2" y="210" text-anchor="middle" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#7E6773">Nov</text>
+  <circle cx="824.0" cy="161.6" r="3.8" fill="#B02A5B" stroke="#FFFFFF" stroke-width="1.5" opacity="0">
+    <title>Dec: 24 contributions</title>
+    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.91s" fill="freeze" />
+  </circle>
+  <text x="824.0" y="210" text-anchor="middle" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#7E6773">Dec</text>
+</svg>
