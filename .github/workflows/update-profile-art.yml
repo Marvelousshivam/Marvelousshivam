@@ -33,13 +33,8 @@ jobs:
           node scripts/build-all.mjs
           node scripts/update-readme-activity.mjs
 
-      - name: Generate 3D Isometric Contribution Skyline
-        uses: yoshi389111/github-profile-3d-contrib@v0.9.3
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
       - name: Commit updated profile data, SVGs, and README
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "chore: refresh dual-theme profile art and stats [skip ci]"
-          file_pattern: "data/*.json assets/**/*.svg profile-3d-contrib/*.svg README.md"
+          file_pattern: "data/*.json assets/**/*.svg README.md"

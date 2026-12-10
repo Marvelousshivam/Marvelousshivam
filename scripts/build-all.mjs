@@ -10,6 +10,7 @@ import { generateLangChart } from './generators/make-lang-chart.mjs';
 import { generateMatrix } from './generators/make-matrix.mjs';
 import { generatePlayerDeck } from './generators/make-player-deck.mjs';
 import { generateSkills } from './generators/make-skills.mjs';
+import { generateSkyline3d } from './generators/make-skyline-3d.mjs';
 import { generateStatsCard } from './generators/make-stats-card.mjs';
 import { generateVelocityChart } from './generators/make-velocity-chart.mjs';
 import { generateHeatmap } from './generators/render-heatmap.mjs';
@@ -29,6 +30,7 @@ const tasks = [
   ['matrix-rain', generateMatrix],
   ['contrib-heatmap', generateHeatmap],
   ['commit-invaders', generateInvaders],
+  ['skyline-3d', generateSkyline3d],
   ['repo-showcase', generateRepoShowcase],
 ];
 

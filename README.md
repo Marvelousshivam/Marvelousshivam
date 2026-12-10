@@ -152,9 +152,9 @@
   <summary><code>$ ./3d_skyline.sh</code> — 3D Skyline</summary>
   <br />
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green.svg" />
-    <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="720" alt="3D Isometric Contribution Skyline" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/skyline-3d.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/light/skyline-3d.svg" />
+    <img src="./assets/dark/skyline-3d.svg" width="720" alt="3D Isometric Contribution Skyline" />
   </picture>
 </details>
 
