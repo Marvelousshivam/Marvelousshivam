@@ -39,7 +39,7 @@ export function generateVelocityChart(themeName = 'dark') {
 
   const monthlyMap = new Map();
   for (const d of days) {
-    const key = d.date.slice(0, 7); // YYYY-MM
+    const key = d.date.slice(0, 7);
     monthlyMap.set(key, (monthlyMap.get(key) || 0) + (d.count || 0));
   }
 
@@ -58,12 +58,12 @@ export function generateVelocityChart(themeName = 'dark') {
   const maxCount = Math.max(10, ...months.map((m) => m.count));
   const peak = months.reduce((best, cur) => (cur.count > best.count ? cur : best), months[0]);
 
-  const W = 860;
-  const H = 228;
-  const chartL = 56;
-  const chartR = W - 36;
-  const chartT = 68;
-  const chartB = H - 36;
+  const W = 720;
+  const H = 232;
+  const chartL = 52;
+  const chartR = W - 28;
+  const chartT = 70;
+  const chartB = H - 38;
   const chartW = chartR - chartL;
   const chartH = chartB - chartT;
 
@@ -82,7 +82,7 @@ export function generateVelocityChart(themeName = 'dark') {
     renderTerminalHeader(
       W,
       H,
-      'git log --velocity --horizon-wave',
+      'git log --velocity --horizon',
       { rightBadge: `PEAK: ${peak.label} (${peak.count})` },
       theme
     )
@@ -99,40 +99,37 @@ export function generateVelocityChart(themeName = 'dark') {
   svg.push(`    </linearGradient>`);
   svg.push(`  </defs>`);
 
-  // Horizontal dashed gridlines & Y ticks
   [0, 0.5, 1].forEach((frac) => {
     const gy = chartB - frac * chartH;
     const val = Math.round(frac * maxCount);
     svg.push(`  <line x1="${chartL}" y1="${gy.toFixed(1)}" x2="${chartR}" y2="${gy.toFixed(1)}" stroke="${theme.border}" stroke-dasharray="4 4" stroke-width="1" />`);
-    svg.push(`  <text x="${chartL - 10}" y="${(gy + 3.5).toFixed(1)}" text-anchor="end" font-family="${FONT_MONO}" font-size="9.5" fill="${theme.muted}">${val}</text>`);
+    svg.push(`  <text x="${chartL - 10}" y="${(gy + 4).toFixed(1)}" text-anchor="end" font-family="${FONT_MONO}" font-size="11" fill="${theme.muted}">${val}</text>`);
   });
 
-  // Area fill + spline curve
   svg.push(`  <path d="${areaPath}" fill="url(#vel-area)" opacity="0">`);
   svg.push(`    ${smilFade(0.2, 0.7)}`);
   svg.push(`  </path>`);
-  svg.push(`  <path d="${linePath}" fill="none" stroke="url(#vel-stroke)" stroke-width="3" stroke-linecap="round" stroke-dasharray="1400" stroke-dashoffset="1400">`);
+  svg.push(`  <path d="${linePath}" fill="none" stroke="url(#vel-stroke)" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="1400" stroke-dashoffset="1400">`);
   svg.push(`    <animate attributeName="stroke-dashoffset" from="1400" to="0" dur="1.2s" begin="0.1s" fill="freeze" calcMode="spline" keySplines="0.16 1 0.3 1" keyTimes="0;1" />`);
   svg.push(`  </path>`);
 
-  // Data nodes & month labels
   pts.forEach((p, idx) => {
     const isPeak = p.ym === peak.ym;
     const delay = (0.25 + idx * 0.06).toFixed(2);
     const dotCol = isPeak ? theme.gold : theme.rose;
 
-    svg.push(`  <circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="${isPeak ? 5.5 : 3.8}" fill="${dotCol}" stroke="${theme.surface}" stroke-width="1.5" opacity="0">`);
+    svg.push(`  <circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="${isPeak ? 6 : 4}" fill="${dotCol}" stroke="${theme.surface}" stroke-width="1.5" opacity="0">`);
     svg.push(`    <title>${xmlEscape(`${p.label}: ${p.count} contributions`)}</title>`);
     svg.push(`    ${smilFade(delay, 0.35)}`);
     svg.push(`  </circle>`);
 
     if (isPeak) {
-      svg.push(`  <text x="${p.x.toFixed(1)}" y="${(p.y - 11).toFixed(1)}" text-anchor="middle" font-family="${FONT_MONO}" font-size="10" font-weight="700" fill="${theme.gold}" opacity="0">${p.count}`);
+      svg.push(`  <text x="${p.x.toFixed(1)}" y="${(p.y - 12).toFixed(1)}" text-anchor="middle" font-family="${FONT_MONO}" font-size="11.5" font-weight="700" fill="${theme.gold}" opacity="0">${p.count}`);
       svg.push(`    ${smilFade(delay, 0.4)}`);
       svg.push(`  </text>`);
     }
 
-    svg.push(`  <text x="${p.x.toFixed(1)}" y="${chartB + 18}" text-anchor="middle" font-family="${FONT_SANS}" font-size="10.5" font-weight="${isPeak ? 700 : 500}" fill="${isPeak ? theme.text : theme.muted}">${xmlEscape(p.label)}</text>`);
+    svg.push(`  <text x="${p.x.toFixed(1)}" y="${chartB + 20}" text-anchor="middle" font-family="${FONT_SANS}" font-size="11.5" font-weight="${isPeak ? 700 : 600}" fill="${isPeak ? theme.text : theme.muted}">${xmlEscape(p.label)}</text>`);
   });
 
   svg.push(`</svg>`);

@@ -14,13 +14,13 @@ export function generateSkills(themeName = 'dark') {
   const cfg = loadProfileConfig();
   const skills = cfg.skills || [];
 
-  const W = 860;
-  const cols = 4;
-  const badgeW = 192;
-  const badgeH = 46;
+  const W = 720;
+  const cols = 3;
+  const badgeW = 214;
+  const badgeH = 48;
   const gapX = 16;
   const gapY = 14;
-  const padX = 22;
+  const padX = 23;
   const padTop = 58;
   const rows = Math.ceil(skills.length / cols);
   const H = padTop + rows * (badgeH + gapY) + 16;
@@ -34,15 +34,15 @@ export function generateSkills(themeName = 'dark') {
     const row = Math.floor(i / cols);
     const x = padX + col * (badgeW + gapX);
     const y = padTop + row * (badgeH + gapY);
-    const delay = (0.05 + i * 0.045).toFixed(2);
+    const delay = (0.05 + i * 0.04).toFixed(2);
     const accent = resolveColor(skill.accent, theme);
 
     svg.push(`  <g opacity="0">`);
-    svg.push(`    <rect x="${x}" y="${y}" width="${badgeW}" height="${badgeH}" rx="14" fill="${theme.surfaceAlt}" stroke="${accent}" stroke-opacity="0.32" stroke-width="1" />`);
+    svg.push(`    <rect x="${x}" y="${y}" width="${badgeW}" height="${badgeH}" rx="14" fill="${theme.surfaceAlt}" stroke="${accent}" stroke-opacity="0.34" stroke-width="1" />`);
     svg.push(`    <rect x="${x + 1}" y="${y + 11}" width="3.5" height="${badgeH - 22}" rx="1.75" fill="${accent}" fill-opacity="0.9" />`);
-    svg.push(`    <circle cx="${x + 25}" cy="${y + 23}" r="12" fill="${accent}" fill-opacity="0.14" />`);
-    svg.push(`    ${iconPath(skill.icon, x + 17.5, y + 15.5, 15, accent)}`);
-    svg.push(`    <text x="${x + 46}" y="${y + 27.5}" font-family="${FONT_SANS}" font-size="13" font-weight="600" fill="${theme.text}">${xmlEscape(skill.label)}</text>`);
+    svg.push(`    <circle cx="${x + 28}" cy="${y + 24}" r="13" fill="${accent}" fill-opacity="0.14" />`);
+    svg.push(`    ${iconPath(skill.icon, x + 20, y + 16, 16, accent)}`);
+    svg.push(`    <text x="${x + 50}" y="${y + 29}" font-family="${FONT_SANS}" font-size="14" font-weight="700" fill="${theme.text}">${xmlEscape(skill.label)}</text>`);
     svg.push(`    ${smilFade(delay, 0.4)}`);
     svg.push(`  </g>`);
   });

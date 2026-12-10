@@ -27,9 +27,8 @@
   ],
   "skills": [
     { "label": "TypeScript",   "accent": "lavender", "icon": "ts" },
-    { "label": "React 19",     "accent": "mint",     "icon": "react" },
+    { "label": "React / Vite", "accent": "mint",     "icon": "react" },
     { "label": "Next.js",      "accent": "rose",     "icon": "nextjs" },
-    { "label": "Vite",         "accent": "gold",     "icon": "zap" },
     { "label": "Astro",        "accent": "rose",     "icon": "sparkle" },
     { "label": "Kotlin",       "accent": "lavender", "icon": "kotlin" },
     { "label": "Jetpack",      "accent": "mint",     "icon": "layers" },

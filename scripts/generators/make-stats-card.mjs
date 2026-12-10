@@ -22,12 +22,15 @@ export function generateStatsCard(themeName = 'dark') {
   const streak = contrib.current_streak ?? 0;
   const longest = contrib.longest_streak ?? 0;
 
-  const W = 860;
-  const H = 186;
-  const bw = Math.floor((W - 36 - 5 * 10) / 6);
+  const W = 720;
+  const H = 280;
+  const cols = 3;
+  const bw = 216;
   const bh = 96;
-  const by = 58;
-  const bxStart = 18;
+  const gapX = 16;
+  const gapY = 14;
+  const bxStart = 20;
+  const byStart = 58;
 
   const blocks = [
     { icon: 'star',   label: 'Total Stars',    val: `${totalStars}`,                    color: theme.gold,     delay: '0.10' },
@@ -43,13 +46,16 @@ export function generateStatsCard(themeName = 'dark') {
   svg.push(renderTerminalHeader(W, H, `gh api stats --user=${cfg.username.toLowerCase()}`, { rightBadge: 'LIVE DATA' }, theme));
 
   blocks.forEach((b, i) => {
-    const bx = bxStart + i * (bw + 10);
+    const col = i % cols;
+    const row = Math.floor(i / cols);
+    const bx = bxStart + col * (bw + gapX);
+    const by = byStart + row * (bh + gapY);
     svg.push(`  <g opacity="0">`);
     svg.push(`    <rect x="${bx}" y="${by}" width="${bw}" height="${bh}" rx="16" fill="${theme.surfaceAlt}" stroke="${theme.borderSoft}" stroke-width="1" />`);
-    svg.push(`    <rect x="${bx + 14}" y="${by + 1}" width="${bw - 28}" height="3" rx="1.5" fill="${b.color}" fill-opacity="0.88" />`);
-    svg.push(`    ${iconPath(b.icon, bx + 14, by + 15, 15, b.color)}`);
-    svg.push(`    <text x="${bx + bw / 2}" y="${by + 60}" text-anchor="middle" font-family="${FONT_SANS}" font-size="25" font-weight="800" fill="${theme.text}">${xmlEscape(b.val)}</text>`);
-    svg.push(`    <text x="${bx + bw / 2}" y="${by + 80}" text-anchor="middle" font-family="${FONT_SANS}" font-size="11" font-weight="600" fill="${theme.muted}">${xmlEscape(b.label)}</text>`);
+    svg.push(`    <rect x="${bx + 18}" y="${by + 1}" width="${bw - 36}" height="3" rx="1.5" fill="${b.color}" fill-opacity="0.88" />`);
+    svg.push(`    ${iconPath(b.icon, bx + 18, by + 16, 17, b.color)}`);
+    svg.push(`    <text x="${bx + bw / 2}" y="${by + 58}" text-anchor="middle" font-family="${FONT_SANS}" font-size="28" font-weight="800" fill="${theme.text}">${xmlEscape(b.val)}</text>`);
+    svg.push(`    <text x="${bx + bw / 2}" y="${by + 80}" text-anchor="middle" font-family="${FONT_SANS}" font-size="12.5" font-weight="600" fill="${theme.muted}">${xmlEscape(b.label)}</text>`);
     svg.push(`    ${smilFade(b.delay, 0.45)}`);
     svg.push(`  </g>`);
   });

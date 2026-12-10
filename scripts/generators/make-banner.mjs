@@ -24,30 +24,29 @@ export function generateBanner(themeName = 'dark') {
   const totalRepos = repoStats.user?.public_repos ?? owned.length;
   const totalContrib = contrib.total_contributions ?? 0;
 
-  const W = 860;
-  const H = 245;
+  const W = 720;
+  const H = 238;
 
   const particles = [
-    [62, 30, 1.4, theme.rose, 3.6],
-    [145, 58, 1.8, theme.gold, 4.4],
-    [248, 26, 1.2, theme.lavender, 3.9],
-    [358, 46, 1.6, theme.mint, 4.8],
-    [475, 22, 1.3, theme.rose, 4.1],
-    [588, 42, 1.5, theme.gold, 3.5],
-    [672, 28, 1.2, theme.lavender, 4.5],
-    [88, 198, 1.4, theme.mint, 4.2],
-    [225, 214, 1.6, theme.rose, 3.8],
-    [390, 218, 1.2, theme.gold, 4.7],
-    [548, 206, 1.5, theme.lavender, 4.0],
-    [795, 36, 1.4, theme.gold, 3.7],
-    [822, 204, 1.6, theme.rose, 4.3],
+    [52, 28, 1.4, theme.rose, 3.6],
+    [130, 56, 1.8, theme.gold, 4.4],
+    [224, 24, 1.2, theme.lavender, 3.9],
+    [328, 46, 1.6, theme.mint, 4.8],
+    [435, 22, 1.3, theme.rose, 4.1],
+    [522, 42, 1.5, theme.gold, 3.5],
+    [76, 198, 1.4, theme.mint, 4.2],
+    [200, 212, 1.6, theme.rose, 3.8],
+    [352, 214, 1.2, theme.gold, 4.7],
+    [495, 206, 1.5, theme.lavender, 4.0],
+    [682, 36, 1.4, theme.gold, 3.7],
+    [694, 202, 1.6, theme.rose, 4.3],
   ];
 
-  const cx = 735;
-  const cy = 122;
-  const outerScallop = polarFourierPath(cx, cy, 76, { a1: 0.085, a2: 0.02, lobes: 12 });
-  const innerBurst = polarFourierPath(cx, cy, 58, { a1: 0.11, a2: 0.03, lobes: 8 });
-  const eqHeights = [10, 18, 24, 14, 28, 20, 12, 26, 16, 22, 14, 19];
+  const cx = 614;
+  const cy = 120;
+  const outerScallop = polarFourierPath(cx, cy, 70, { a1: 0.085, a2: 0.02, lobes: 12 });
+  const innerBurst = polarFourierPath(cx, cy, 54, { a1: 0.11, a2: 0.03, lobes: 8 });
+  const eqHeights = [10, 18, 24, 14, 26, 20, 12, 24, 16];
 
   const svg = [];
   svg.push(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}">`);
@@ -72,14 +71,14 @@ export function generateBanner(themeName = 'dark') {
   svg.push(`    </linearGradient>`);
   svg.push(`  </defs>`);
 
-  svg.push(`  <rect x="1.5" y="1.5" width="${W - 3}" height="${H - 3}" rx="28" fill="url(#banner-bg)" stroke="${theme.border}" stroke-width="1.5" />`);
-  svg.push(`  <rect x="1.5" y="1.5" width="${W - 3}" height="${H - 3}" rx="28" fill="url(#banner-rose)" />`);
-  svg.push(`  <rect x="1.5" y="1.5" width="${W - 3}" height="${H - 3}" rx="28" fill="url(#banner-gold)" />`);
+  svg.push(`  <rect x="1.5" y="1.5" width="${W - 3}" height="${H - 3}" rx="26" fill="url(#banner-bg)" stroke="${theme.border}" stroke-width="1.5" />`);
+  svg.push(`  <rect x="1.5" y="1.5" width="${W - 3}" height="${H - 3}" rx="26" fill="url(#banner-rose)" />`);
+  svg.push(`  <rect x="1.5" y="1.5" width="${W - 3}" height="${H - 3}" rx="26" fill="url(#banner-gold)" />`);
 
   for (let gy = 30; gy < H; gy += 42) {
-    svg.push(`  <line x1="560" y1="${gy}" x2="${W - 18}" y2="${gy}" stroke="${theme.border}" stroke-opacity="0.45" stroke-width="0.6" />`);
+    svg.push(`  <line x1="470" y1="${gy}" x2="${W - 18}" y2="${gy}" stroke="${theme.border}" stroke-opacity="0.45" stroke-width="0.6" />`);
   }
-  for (let gx = 580; gx < W; gx += 42) {
+  for (let gx = 490; gx < W; gx += 42) {
     svg.push(`  <line x1="${gx}" y1="18" x2="${gx}" y2="${H - 18}" stroke="${theme.border}" stroke-opacity="0.45" stroke-width="0.6" />`);
   }
 
@@ -90,15 +89,15 @@ export function generateBanner(themeName = 'dark') {
     svg.push(`  </circle>`);
   });
 
-  // Top M3 pill badge with :hover easter egg
-  svg.push(`  <g transform="translate(42, 26)" opacity="0">`);
+  // Top M3 pill badge
+  svg.push(`  <g transform="translate(34, 24)" opacity="0">`);
   svg.push(`    <g class="hover-hide">`);
   svg.push(`      <rect x="0" y="0" width="302" height="28" rx="14" fill="${theme.roseContainer}" stroke="${theme.roseBorder}" stroke-width="1" />`);
   svg.push(`      ${iconPath('sparkle', 10, 6, 15, theme.rose)}`);
-  svg.push(`      <text x="32" y="18" font-family="${FONT_MONO}" font-size="10.5" font-weight="700" fill="${theme.pillLightText}" letter-spacing="1.1">${xmlEscape(cfg.pillHeader)}</text>`);
+  svg.push(`      <text x="32" y="18" font-family="${FONT_MONO}" font-size="10.5" font-weight="700" fill="${theme.pillLightText}" letter-spacing="1.0">${xmlEscape(cfg.pillHeader)}</text>`);
   svg.push(`    </g>`);
   const hoverText = `VIBECODING MODE  •  ${(cfg.location || 'India').toUpperCase()}`;
-  const hoverW = Math.max(330, Math.round(hoverText.length * 7.6 + 52));
+  const hoverW = Math.max(320, Math.round(hoverText.length * 7.6 + 52));
   svg.push(`    <g class="hover-show">`);
   svg.push(`      <rect x="0" y="0" width="${hoverW}" height="28" rx="14" fill="${theme.goldContainer}" stroke="${theme.borderSoft}" stroke-width="1" />`);
   svg.push(`      ${iconPath('zap', 10, 6, 15, theme.gold)}`);
@@ -108,36 +107,36 @@ export function generateBanner(themeName = 'dark') {
   svg.push(`  </g>`);
 
   // Editorial Name
-  svg.push(`  <text x="42" y="106" font-family="${FONT_SANS}" font-size="48" font-weight="800" fill="${theme.text}" letter-spacing="-1.2" opacity="0">${xmlEscape(cfg.firstName)} <tspan font-family="${FONT_SERIF}" font-size="44" font-style="italic" font-weight="600" letter-spacing="0" fill="${theme.gold}">${xmlEscape(cfg.lastName)}</tspan>`);
+  svg.push(`  <text x="34" y="102" font-family="${FONT_SANS}" font-size="48" font-weight="800" fill="${theme.text}" letter-spacing="-1.2" opacity="0">${xmlEscape(cfg.firstName)} <tspan font-family="${FONT_SERIF}" font-size="44" font-style="italic" font-weight="600" letter-spacing="0" fill="${theme.gold}">${xmlEscape(cfg.lastName)}</tspan>`);
   svg.push(`    ${smilFade(0.25, 0.6)}`);
-  svg.push(`    <animate attributeName="x" from="34" to="42" dur="0.6s" begin="0.25s" fill="freeze" />`);
+  svg.push(`    <animate attributeName="x" from="26" to="34" dur="0.6s" begin="0.25s" fill="freeze" />`);
   svg.push(`  </text>`);
 
-  svg.push(`  <text x="44" y="136" font-family="${FONT_SANS}" font-size="13.5" font-weight="500" fill="${theme.subtext}" opacity="0">${xmlEscape(cfg.tagline)}`);
+  svg.push(`  <text x="36" y="134" font-family="${FONT_SANS}" font-size="13.5" font-weight="500" fill="${theme.subtext}" opacity="0">Full-Stack Web &amp; Android  •  Material 3  •  Agentic`);
   svg.push(`    ${smilFade(0.55, 0.6)}`);
   svg.push(`  </text>`);
 
   const pills = [
-    { label: `${totalStars} Stars`, bg: 'url(#rose-pill)', textCol: theme.pillDarkText, stroke: 'none', icon: 'star', w: 108, x: 42 },
-    { label: `${totalRepos} Repos`, bg: theme.surfacePill, textCol: theme.gold, stroke: theme.borderSoft, icon: 'folder', w: 112, x: 162 },
-    { label: `${totalContrib.toLocaleString()} Contribs`, bg: theme.lavenderContainer, textCol: theme.lavender, stroke: theme.lavenderBorder, icon: 'chart', w: 138, x: 286 },
+    { label: `${totalStars} Stars`, bg: 'url(#rose-pill)', textCol: theme.pillDarkText, stroke: 'none', icon: 'star', w: 102, x: 34 },
+    { label: `${totalRepos} Repos`, bg: theme.surfacePill, textCol: theme.gold, stroke: theme.borderSoft, icon: 'folder', w: 106, x: 146 },
+    { label: `${totalContrib.toLocaleString()} Contribs`, bg: theme.lavenderContainer, textCol: theme.lavender, stroke: theme.lavenderBorder, icon: 'chart', w: 134, x: 262 },
   ];
 
   pills.forEach((p, idx) => {
     const delay = (0.75 + idx * 0.1).toFixed(2);
     svg.push(`  <g opacity="0">`);
-    svg.push(`    <rect x="${p.x}" y="164" width="${p.w}" height="34" rx="17" fill="${p.bg}" stroke="${p.stroke}" stroke-width="1" />`);
-    svg.push(`    ${iconPath(p.icon, p.x + 12, 173, 14, p.textCol)}`);
-    svg.push(`    <text x="${p.x + 32}" y="185" font-family="${FONT_SANS}" font-size="12" font-weight="700" fill="${p.textCol}">${xmlEscape(p.label)}</text>`);
+    svg.push(`    <rect x="${p.x}" y="164" width="${p.w}" height="36" rx="18" fill="${p.bg}" stroke="${p.stroke}" stroke-width="1" />`);
+    svg.push(`    ${iconPath(p.icon, p.x + 11, 174, 14, p.textCol)}`);
+    svg.push(`    <text x="${p.x + 30}" y="186.5" font-family="${FONT_SANS}" font-size="12.5" font-weight="700" fill="${p.textCol}">${xmlEscape(p.label)}</text>`);
     svg.push(`    ${smilFade(delay, 0.45)}`);
     svg.push(`  </g>`);
   });
 
   // Mini sonic equalizer
-  svg.push(`  <g transform="translate(446, 162)" opacity="0">`);
-  svg.push(`    <rect x="0" y="0" width="150" height="38" rx="19" fill="${theme.surface}" stroke="${theme.border}" stroke-width="1" />`);
+  svg.push(`  <g transform="translate(408, 163)" opacity="0">`);
+  svg.push(`    <rect x="0" y="0" width="114" height="38" rx="19" fill="${theme.surface}" stroke="${theme.border}" stroke-width="1" />`);
   eqHeights.forEach((h, i) => {
-    const bx = 16 + i * 10;
+    const bx = 14 + i * 10;
     const minH = Math.max(6, Math.round(h * 0.45));
     const yBase = 19 - h / 2;
     const yMin = 19 - minH / 2;
@@ -163,10 +162,10 @@ export function generateBanner(themeName = 'dark') {
   svg.push(`      <animateTransform attributeName="transform" type="rotate" from="360 ${cx} ${cy}" to="0 ${cx} ${cy}" dur="58s" repeatCount="indefinite" />`);
   svg.push(`    </g>`);
   if (avatarUri) {
-    svg.push(renderClippedAvatar({ clipId: 'banner-avatar', cx, cy, r: 42, dataUri: avatarUri, borderColor: theme.rose, borderWidth: 1.8 }));
+    svg.push(renderClippedAvatar({ clipId: 'banner-avatar', cx, cy, r: 40, dataUri: avatarUri, borderColor: theme.rose, borderWidth: 1.8 }));
   } else {
-    svg.push(`    <circle cx="${cx}" cy="${cy}" r="38" fill="${theme.bgMid}" stroke="${theme.borderSoft}" stroke-width="1.5" />`);
-    svg.push(`    <text x="${cx}" y="${cy + 11}" text-anchor="middle" font-family="${FONT_SERIF}" font-style="italic" font-size="32" font-weight="700" fill="${theme.rose}">${xmlEscape(cfg.initials)}</text>`);
+    svg.push(`    <circle cx="${cx}" cy="${cy}" r="36" fill="${theme.bgMid}" stroke="${theme.borderSoft}" stroke-width="1.5" />`);
+    svg.push(`    <text x="${cx}" y="${cy + 11}" text-anchor="middle" font-family="${FONT_SERIF}" font-style="italic" font-size="30" font-weight="700" fill="${theme.rose}">${xmlEscape(cfg.initials)}</text>`);
   }
   svg.push(`    ${smilFade(0.45, 0.7)}`);
   svg.push(`  </g>`);

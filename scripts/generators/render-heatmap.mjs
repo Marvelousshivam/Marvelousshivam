@@ -36,15 +36,15 @@ export function generateHeatmap(themeName = 'dark') {
   }
 
   const numCols = Math.max(1, columns.length);
-  const padLeft = 46;
-  const padRight = 22;
+  const padLeft = 44;
+  const padRight = 18;
   const padTop = 66;
   const padBottom = 44;
-  const W = 860;
+  const W = 720;
   const availW = W - padLeft - padRight;
   const cellStep = Math.floor(availW / numCols);
-  const rectGap = 3;
-  const rectSize = Math.max(8, cellStep - rectGap);
+  const rectGap = 2;
+  const rectSize = Math.max(7, cellStep - rectGap);
   const gridH = 7 * (rectSize + rectGap) - rectGap;
   const H = padTop + gridH + padBottom;
 
@@ -61,7 +61,7 @@ export function generateHeatmap(themeName = 'dark') {
     const mName = MONTHS[d.getUTCMonth()];
     if (mName !== lastMonth && cIdx - lastLabelCol >= 3) {
       const xPos = padLeft + cIdx * (rectSize + rectGap);
-      svg.push(`  <text x="${xPos}" y="${padTop - 8}" font-family="${FONT_MONO}" font-size="9.5" font-weight="600" fill="${theme.muted}">${mName}</text>`);
+      svg.push(`  <text x="${xPos}" y="${padTop - 8}" font-family="${FONT_MONO}" font-size="10.5" font-weight="600" fill="${theme.muted}">${mName}</text>`);
       lastMonth = mName;
       lastLabelCol = cIdx;
     }
@@ -72,8 +72,8 @@ export function generateHeatmap(themeName = 'dark') {
     ['Wed', 3],
     ['Fri', 5],
   ].forEach(([label, rowIdx]) => {
-    const yPos = padTop + rowIdx * (rectSize + rectGap) + rectSize - 2;
-    svg.push(`  <text x="16" y="${yPos}" font-family="${FONT_MONO}" font-size="9" fill="${theme.muted}">${label}</text>`);
+    const yPos = padTop + rowIdx * (rectSize + rectGap) + rectSize - 1;
+    svg.push(`  <text x="14" y="${yPos}" font-family="${FONT_MONO}" font-size="9.5" fill="${theme.muted}">${label}</text>`);
   });
 
   columns.forEach((c, cIdx) => {
@@ -87,25 +87,25 @@ export function generateHeatmap(themeName = 'dark') {
       const delay = ((cIdx + rIdx) * 0.011).toFixed(3);
       const title = count > 0 ? `${count} contributions on ${day.date}` : `No contributions on ${day.date}`;
 
-      svg.push(`  <rect x="${xPos}" y="${yPos}" width="${rectSize}" height="${rectSize}" rx="3" fill="${color}" opacity="0">`);
+      svg.push(`  <rect x="${xPos}" y="${yPos}" width="${rectSize}" height="${rectSize}" rx="2.5" fill="${color}" opacity="0">`);
       svg.push(`    <title>${xmlEscape(title)}</title>`);
       svg.push(`    ${smilFade(delay, 0.25)}`);
       svg.push(`  </rect>`);
     });
   });
 
-  const footerY = H - 16;
-  const summary = `${(data.total_contributions || 0).toLocaleString()} contributions in the last year  •  Current Streak: ${data.current_streak || 0}d  •  Longest: ${data.longest_streak || 0}d`;
-  svg.push(`  <text x="20" y="${footerY}" font-family="${FONT_SANS}" font-size="11" font-weight="600" fill="${theme.subtext}">${xmlEscape(summary)}</text>`);
+  const footerY = H - 15;
+  const summary = `${(data.total_contributions || 0).toLocaleString()} contribs  •  Streak: ${data.current_streak || 0}d  •  Best: ${data.longest_streak || 0}d`;
+  svg.push(`  <text x="18" y="${footerY}" font-family="${FONT_SANS}" font-size="12" font-weight="600" fill="${theme.subtext}">${xmlEscape(summary)}</text>`);
 
-  const legendX = W - padRight - heatPalette.length * (rectSize + rectGap) - 74;
-  svg.push(`  <text x="${legendX}" y="${footerY}" font-family="${FONT_MONO}" font-size="9.5" fill="${theme.muted}">Less</text>`);
+  const legendX = W - padRight - heatPalette.length * (rectSize + rectGap) - 78;
+  svg.push(`  <text x="${legendX}" y="${footerY}" font-family="${FONT_MONO}" font-size="10.5" fill="${theme.muted}">Less</text>`);
   heatPalette.forEach((color, idx) => {
-    const lx = legendX + 30 + idx * (rectSize + rectGap);
-    svg.push(`  <rect x="${lx}" y="${footerY - rectSize + 1}" width="${rectSize}" height="${rectSize}" rx="3" fill="${color}" />`);
+    const lx = legendX + 32 + idx * (rectSize + rectGap);
+    svg.push(`  <rect x="${lx}" y="${footerY - rectSize + 1}" width="${rectSize}" height="${rectSize}" rx="2.5" fill="${color}" />`);
   });
-  const moreX = legendX + 34 + heatPalette.length * (rectSize + rectGap);
-  svg.push(`  <text x="${moreX}" y="${footerY}" font-family="${FONT_MONO}" font-size="9.5" fill="${theme.muted}">More</text>`);
+  const moreX = legendX + 36 + heatPalette.length * (rectSize + rectGap);
+  svg.push(`  <text x="${moreX}" y="${footerY}" font-family="${FONT_MONO}" font-size="10.5" fill="${theme.muted}">More</text>`);
 
   svg.push(`</svg>`);
   writeText(`assets/${themeName}/contrib-heatmap.svg`, svg.join('\n') + '\n');

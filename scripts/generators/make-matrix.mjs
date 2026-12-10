@@ -31,14 +31,14 @@ export function generateMatrix(themeName = 'dark') {
       seen.add(clean);
       repoNames.push(clean);
     }
-    if (repoNames.length >= 10) break;
+    if (repoNames.length >= 9) break;
   }
   if (repoNames.length === 0) {
     repoNames.push('OURTUBE', 'NETPHLIXX', 'SCREEN-X', 'MIND-MINT', 'ORION', 'ONBOARD');
   }
 
-  const W = 860;
-  const H = 240;
+  const W = 720;
+  const H = 220;
   const charW = 10;
   const charH = 14;
   const numCols = Math.floor(W / charW);
@@ -110,14 +110,14 @@ export function generateMatrix(themeName = 'dark') {
   svg.push(`  <rect width="${W}" height="${H}" rx="20" fill="url(#mx-fade-bot)" />`);
 
   const label = cfg.username.toUpperCase();
-  const boxW = 420;
+  const boxW = 410;
   const boxH = 74;
   const boxX = (W - boxW) / 2;
   const boxY = (H - boxH) / 2;
 
   svg.push(`  <rect x="${boxX}" y="${boxY}" width="${boxW}" height="${boxH}" rx="22" fill="${theme.bgMid}" fill-opacity="0.92" stroke="${theme.borderSoft}" stroke-width="1.2" />`);
-  svg.push(`  <text x="${W / 2}" y="${boxY + 38}" text-anchor="middle" font-family="${FONT_SANS}" font-size="27" font-weight="800" letter-spacing="4" fill="${theme.rose}">${xmlEscape(label)}</text>`);
-  svg.push(`  <text x="${W / 2}" y="${boxY + 58}" text-anchor="middle" font-family="${FONT_MONO}" font-size="10.5" font-weight="600" letter-spacing="1.6" fill="${theme.gold}">${xmlEscape(cfg.matrixSubtitle)}</text>`);
+  svg.push(`  <text x="${W / 2}" y="${boxY + 38}" text-anchor="middle" font-family="${FONT_SANS}" font-size="27" font-weight="800" letter-spacing="3.5" fill="${theme.rose}">${xmlEscape(label)}</text>`);
+  svg.push(`  <text x="${W / 2}" y="${boxY + 58}" text-anchor="middle" font-family="${FONT_MONO}" font-size="11" font-weight="600" letter-spacing="1.4" fill="${theme.gold}">${xmlEscape(cfg.matrixSubtitle)}</text>`);
   svg.push(`  <rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="20" fill="none" stroke="${theme.border}" stroke-width="1.5" />`);
 
   svg.push(`</svg>`);

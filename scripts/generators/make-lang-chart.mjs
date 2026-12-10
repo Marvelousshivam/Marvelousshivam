@@ -26,18 +26,18 @@ export function generateLangChart(themeName = 'dark') {
   const top = [...counts.entries()].sort((a, b) => b[1] - a[1]).slice(0, 6);
   const total = top.reduce((acc, [, v]) => acc + v, 0) || 1;
 
-  const W = 860;
-  const barH = 22;
-  const barMaxW = 550;
-  const labelX = 28;
-  const barX = 195;
-  const rowGap = 33;
+  const W = 720;
+  const barH = 24;
+  const barMaxW = 450;
+  const labelX = 24;
+  const barX = 164;
+  const rowGap = 35;
   const chartTop = 58;
   const H = chartTop + Math.max(1, top.length) * rowGap + 18;
 
   const svg = [];
   svg.push(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}">`);
-  svg.push(renderTerminalHeader(W, H, 'git log --language-breakdown --weighted', { rightBadge: `TOP ${top.length}` }, theme));
+  svg.push(renderTerminalHeader(W, H, 'git log --language-breakdown', { rightBadge: `TOP ${top.length}` }, theme));
 
   top.forEach(([lang, score], i) => {
     const pct = score / total;
@@ -46,11 +46,11 @@ export function generateLangChart(themeName = 'dark') {
     const y = chartTop + i * rowGap;
     const delay = (0.1 + i * 0.09).toFixed(2);
 
-    svg.push(`  <text x="${labelX}" y="${y + 16}" font-family="${FONT_SANS}" font-size="13" font-weight="600" fill="${theme.text}" opacity="0">${xmlEscape(lang)}`);
+    svg.push(`  <text x="${labelX}" y="${y + 18}" font-family="${FONT_SANS}" font-size="14" font-weight="700" fill="${theme.text}" opacity="0">${xmlEscape(lang)}`);
     svg.push(`    ${smilFade(delay, 0.35)}`);
     svg.push(`  </text>`);
 
-    svg.push(`  <circle cx="${barX - 16}" cy="${y + 12}" r="4.5" fill="${color}" opacity="0">`);
+    svg.push(`  <circle cx="${barX - 15}" cy="${y + 13}" r="5" fill="${color}" opacity="0">`);
     svg.push(`    ${smilFade(delay, 0.35)}`);
     svg.push(`  </circle>`);
 
@@ -59,7 +59,7 @@ export function generateLangChart(themeName = 'dark') {
     svg.push(`    <animate attributeName="width" from="0" to="${filledW}" dur="0.85s" begin="${delay}s" fill="freeze" calcMode="spline" keySplines="0.16 1 0.3 1" keyTimes="0;1" />`);
     svg.push(`  </rect>`);
 
-    svg.push(`  <text x="${barX + barMaxW + 14}" y="${y + 17}" font-family="${FONT_MONO}" font-size="12" font-weight="700" fill="${color}" opacity="0">${(pct * 100).toFixed(1)}%`);
+    svg.push(`  <text x="${barX + barMaxW + 14}" y="${y + 19}" font-family="${FONT_MONO}" font-size="13" font-weight="700" fill="${color}" opacity="0">${(pct * 100).toFixed(1)}%`);
     svg.push(`    ${smilFade((Number(delay) + 0.35).toFixed(2), 0.45)}`);
     svg.push(`  </text>`);
   });

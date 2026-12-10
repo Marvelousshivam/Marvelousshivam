@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 524" width="860" height="524">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 664" width="720" height="664">
   <defs>
     <linearGradient id="m3-canvas" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#FFF8F9" />
@@ -14,123 +14,112 @@
       <stop offset="100%" stop-color="#F8F2EC" stop-opacity="0" />
     </radialGradient>
   </defs>
-  <rect x="1" y="1" width="858" height="522" rx="18" fill="url(#m3-canvas)" stroke="#E6D0D9" stroke-width="1.5" />
-  <rect x="1" y="1" width="858" height="522" rx="18" fill="url(#mist-rose)" />
-  <rect x="1" y="1" width="858" height="522" rx="18" fill="url(#mist-gold)" />
-  <rect x="1" y="1" width="858" height="38" rx="18" fill="#F8EBF0" />
-  <rect x="1" y="24" width="858" height="15" fill="#F8EBF0" />
-  <line x1="1" y1="39" x2="859" y2="39" stroke="#E6D0D9" stroke-width="1" />
+  <rect x="1" y="1" width="718" height="662" rx="18" fill="url(#m3-canvas)" stroke="#E6D0D9" stroke-width="1.5" />
+  <rect x="1" y="1" width="718" height="662" rx="18" fill="url(#mist-rose)" />
+  <rect x="1" y="1" width="718" height="662" rx="18" fill="url(#mist-gold)" />
+  <rect x="1" y="1" width="718" height="38" rx="18" fill="#F8EBF0" />
+  <rect x="1" y="24" width="718" height="15" fill="#F8EBF0" />
+  <line x1="1" y1="39" x2="719" y2="39" stroke="#E6D0D9" stroke-width="1" />
   <circle cx="22" cy="19" r="5" fill="#B02A5B" fill-opacity="0.9" />
   <circle cx="40" cy="19" r="5" fill="#946200" fill-opacity="0.9" />
   <circle cx="58" cy="19" r="5" fill="#0D7359" fill-opacity="0.9" />
   <text x="80" y="23" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="600" fill="#5A444F">./showcase_projects.sh --featured</text>
-  <rect x="726" y="9" width="118" height="20" rx="10" fill="#FFD8E4" stroke="#F2B5C8" stroke-width="1" />
-  <text x="785" y="22.5" text-anchor="middle" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" fill="#B02A5B">TOP 6</text>
+  <rect x="586" y="9" width="118" height="20" rx="10" fill="#FFD8E4" stroke="#F2B5C8" stroke-width="1" />
+  <text x="645" y="22.5" text-anchor="middle" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" fill="#B02A5B">TOP 6</text>
   <g opacity="0">
-    <rect x="22" y="58" width="398" height="136" rx="16" fill="#FFFFFF" stroke="#D6BCC7" stroke-width="1" />
-    <rect x="36" y="59" width="370" height="2.5" rx="1.25" fill="#5E3FB8" fill-opacity="0.88" />
-    <path d="M2 6a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6z" stroke="#5E3FB8" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(38,74) scale(0.6250)" />
-    <text x="60" y="86" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#2B1822">OurTube</text>
-    <rect x="344" y="72" width="60" height="20" rx="10" fill="#FFD8E4" stroke="#F2B5C8" stroke-width="1" />
-    <text x="374" y="85.5" text-anchor="middle" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" font-weight="700" fill="#B02A5B">AUTHOR</text>
-    <text x="38" y="112" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8" fill="#5A444F">Material 3 Expressive YouTube Music &amp; Cinema web</text>
-    <text x="38" y="130" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8" fill="#5A444F">client with WebGL2 shaders and 15-source lyrics.</text>
-    <line x1="38" y1="158" x2="404" y2="158" stroke="#E6D0D9" stroke-width="1" />
-    <circle cx="44" cy="176" r="4.5" fill="#5E3FB8" />
-    <text x="56" y="180" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#5A444F">TypeScript</text>
-    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" stroke="#946200" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(302,169) scale(0.5417)" />
-    <text x="319" y="180" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#946200">10</text>
-    <path d="M6 3a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm6 18a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm6-18a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM6 9v3a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V9" stroke="#7E6773" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(354,169) scale(0.5417)" />
-    <text x="371" y="180" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#7E6773">1</text>
-    <animate attributeName="opacity" from="0" to="1" dur="0.45s" begin="0.08s" fill="freeze" />
+    <rect x="22" y="56" width="676" height="88" rx="15" fill="#FFFFFF" stroke="#D6BCC7" stroke-width="1" />
+    <rect x="23" y="70" width="3.5" height="60" rx="1.75" fill="#5E3FB8" fill-opacity="0.9" />
+    <path d="M2 6a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6z" stroke="#5E3FB8" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(40,71) scale(0.6667)" />
+    <text x="64" y="84" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="800" fill="#2B1822">OurTube</text>
+    <rect x="616" y="69" width="66" height="22" rx="11" fill="#FFD8E4" stroke="#F2B5C8" stroke-width="1" />
+    <text x="649" y="83.5" text-anchor="middle" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" fill="#B02A5B">AUTHOR</text>
+    <text x="40" y="107" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#5A444F">Material 3 Expressive YouTube Music &amp; Cinema web client with WebGL2...</text>
+    <circle cx="45" cy="127" r="4.5" fill="#5E3FB8" />
+    <text x="57" y="131" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#5A444F">TypeScript</text>
+    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" stroke="#946200" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(572,120) scale(0.5833)" />
+    <text x="590" y="131" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="700" fill="#946200">10</text>
+    <path d="M6 3a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm6 18a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm6-18a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM6 9v3a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V9" stroke="#7E6773" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(630,120) scale(0.5833)" />
+    <text x="648" y="131" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="600" fill="#7E6773">1</text>
+    <animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="0.06s" fill="freeze" />
   </g>
   <g opacity="0">
-    <rect x="440" y="58" width="398" height="136" rx="16" fill="#FFFFFF" stroke="#D6BCC7" stroke-width="1" />
-    <rect x="454" y="59" width="370" height="2.5" rx="1.25" fill="#946200" fill-opacity="0.88" />
-    <path d="M2 6a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6z" stroke="#946200" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(456,74) scale(0.6250)" />
-    <text x="478" y="86" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#2B1822">Netphlixx</text>
-    <rect x="762" y="72" width="60" height="20" rx="10" fill="#FFD8E4" stroke="#F2B5C8" stroke-width="1" />
-    <text x="792" y="85.5" text-anchor="middle" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" font-weight="700" fill="#B02A5B">AUTHOR</text>
-    <text x="456" y="112" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8" fill="#5A444F">Custom movie streaming web platform paired with a</text>
-    <text x="456" y="130" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8" fill="#5A444F">dynamic stream extractor backend.</text>
-    <line x1="456" y1="158" x2="822" y2="158" stroke="#E6D0D9" stroke-width="1" />
-    <circle cx="462" cy="176" r="4.5" fill="#946200" />
-    <text x="474" y="180" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#5A444F">JavaScript</text>
-    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" stroke="#946200" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(720,169) scale(0.5417)" />
-    <text x="737" y="180" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#946200">4</text>
-    <path d="M6 3a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm6 18a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm6-18a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM6 9v3a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V9" stroke="#7E6773" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(772,169) scale(0.5417)" />
-    <text x="789" y="180" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#7E6773">1</text>
-    <animate attributeName="opacity" from="0" to="1" dur="0.45s" begin="0.17s" fill="freeze" />
+    <rect x="22" y="156" width="676" height="88" rx="15" fill="#FFFFFF" stroke="#D6BCC7" stroke-width="1" />
+    <rect x="23" y="170" width="3.5" height="60" rx="1.75" fill="#946200" fill-opacity="0.9" />
+    <path d="M2 6a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6z" stroke="#946200" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(40,171) scale(0.6667)" />
+    <text x="64" y="184" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="800" fill="#2B1822">Netphlixx</text>
+    <rect x="616" y="169" width="66" height="22" rx="11" fill="#FFD8E4" stroke="#F2B5C8" stroke-width="1" />
+    <text x="649" y="183.5" text-anchor="middle" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" fill="#B02A5B">AUTHOR</text>
+    <text x="40" y="207" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#5A444F">Custom movie streaming web platform paired with a dynamic stream extractor...</text>
+    <circle cx="45" cy="227" r="4.5" fill="#946200" />
+    <text x="57" y="231" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#5A444F">JavaScript</text>
+    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" stroke="#946200" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(572,220) scale(0.5833)" />
+    <text x="590" y="231" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="700" fill="#946200">4</text>
+    <path d="M6 3a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm6 18a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm6-18a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM6 9v3a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V9" stroke="#7E6773" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(630,220) scale(0.5833)" />
+    <text x="648" y="231" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="600" fill="#7E6773">1</text>
+    <animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="0.14s" fill="freeze" />
   </g>
   <g opacity="0">
-    <rect x="22" y="212" width="398" height="136" rx="16" fill="#FFFFFF" stroke="#D6BCC7" stroke-width="1" />
-    <rect x="36" y="213" width="370" height="2.5" rx="1.25" fill="#5E3FB8" fill-opacity="0.88" />
-    <path d="M2 6a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6z" stroke="#5E3FB8" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(38,228) scale(0.6250)" />
-    <text x="60" y="240" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#2B1822">Marvelousshivam-portfolio</text>
-    <rect x="344" y="226" width="60" height="20" rx="10" fill="#FFD8E4" stroke="#F2B5C8" stroke-width="1" />
-    <text x="374" y="239.5" text-anchor="middle" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" font-weight="700" fill="#B02A5B">AUTHOR</text>
-    <text x="38" y="266" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8" fill="#5A444F">macOS-inspired interactive Next.js portfolio</text>
-    <text x="38" y="284" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8" fill="#5A444F">featuring JioSaavn player, terminal, and app store.</text>
-    <line x1="38" y1="312" x2="404" y2="312" stroke="#E6D0D9" stroke-width="1" />
-    <circle cx="44" cy="330" r="4.5" fill="#5E3FB8" />
-    <text x="56" y="334" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#5A444F">TypeScript</text>
-    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" stroke="#946200" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(302,323) scale(0.5417)" />
-    <text x="319" y="334" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#946200">1</text>
-    <path d="M6 3a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm6 18a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm6-18a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM6 9v3a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V9" stroke="#7E6773" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(354,323) scale(0.5417)" />
-    <text x="371" y="334" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#7E6773">0</text>
-    <animate attributeName="opacity" from="0" to="1" dur="0.45s" begin="0.26s" fill="freeze" />
+    <rect x="22" y="256" width="676" height="88" rx="15" fill="#FFFFFF" stroke="#D6BCC7" stroke-width="1" />
+    <rect x="23" y="270" width="3.5" height="60" rx="1.75" fill="#5E3FB8" fill-opacity="0.9" />
+    <path d="M2 6a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6z" stroke="#5E3FB8" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(40,271) scale(0.6667)" />
+    <text x="64" y="284" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="800" fill="#2B1822">Marvelousshivam-portfolio</text>
+    <rect x="616" y="269" width="66" height="22" rx="11" fill="#FFD8E4" stroke="#F2B5C8" stroke-width="1" />
+    <text x="649" y="283.5" text-anchor="middle" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" fill="#B02A5B">AUTHOR</text>
+    <text x="40" y="307" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#5A444F">macOS-inspired interactive Next.js portfolio featuring JioSaavn player,...</text>
+    <circle cx="45" cy="327" r="4.5" fill="#5E3FB8" />
+    <text x="57" y="331" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#5A444F">TypeScript</text>
+    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" stroke="#946200" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(572,320) scale(0.5833)" />
+    <text x="590" y="331" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="700" fill="#946200">1</text>
+    <path d="M6 3a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm6 18a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm6-18a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM6 9v3a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V9" stroke="#7E6773" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(630,320) scale(0.5833)" />
+    <text x="648" y="331" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="600" fill="#7E6773">0</text>
+    <animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="0.22s" fill="freeze" />
   </g>
   <g opacity="0">
-    <rect x="440" y="212" width="398" height="136" rx="16" fill="#FFFFFF" stroke="#D6BCC7" stroke-width="1" />
-    <rect x="454" y="213" width="370" height="2.5" rx="1.25" fill="#B02A5B" fill-opacity="0.88" />
-    <path d="M2 6a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6z" stroke="#B02A5B" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(456,228) scale(0.6250)" />
-    <text x="478" y="240" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#2B1822">screen-x</text>
-    <rect x="762" y="226" width="60" height="20" rx="10" fill="#EDE7FF" stroke="#CFC0F5" stroke-width="1" />
-    <text x="792" y="239.5" text-anchor="middle" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" font-weight="700" fill="#5E3FB8">COLLAB</text>
-    <text x="456" y="266" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8" fill="#5A444F">Just an open source screen recorder</text>
-    <line x1="456" y1="312" x2="822" y2="312" stroke="#E6D0D9" stroke-width="1" />
-    <circle cx="462" cy="330" r="4.5" fill="#B02A5B" />
-    <text x="474" y="334" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#5A444F">Kotlin</text>
-    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" stroke="#946200" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(720,323) scale(0.5417)" />
-    <text x="737" y="334" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#946200">74</text>
-    <path d="M6 3a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm6 18a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm6-18a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM6 9v3a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V9" stroke="#7E6773" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(772,323) scale(0.5417)" />
-    <text x="789" y="334" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#7E6773">5</text>
-    <animate attributeName="opacity" from="0" to="1" dur="0.45s" begin="0.35s" fill="freeze" />
+    <rect x="22" y="356" width="676" height="88" rx="15" fill="#FFFFFF" stroke="#D6BCC7" stroke-width="1" />
+    <rect x="23" y="370" width="3.5" height="60" rx="1.75" fill="#B02A5B" fill-opacity="0.9" />
+    <path d="M2 6a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6z" stroke="#B02A5B" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(40,371) scale(0.6667)" />
+    <text x="64" y="384" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="800" fill="#2B1822">screen-x</text>
+    <rect x="616" y="369" width="66" height="22" rx="11" fill="#EDE7FF" stroke="#CFC0F5" stroke-width="1" />
+    <text x="649" y="383.5" text-anchor="middle" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" fill="#5E3FB8">COLLAB</text>
+    <text x="40" y="407" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#5A444F">Just an open source screen recorder</text>
+    <circle cx="45" cy="427" r="4.5" fill="#B02A5B" />
+    <text x="57" y="431" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#5A444F">Kotlin</text>
+    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" stroke="#946200" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(572,420) scale(0.5833)" />
+    <text x="590" y="431" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="700" fill="#946200">74</text>
+    <path d="M6 3a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm6 18a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm6-18a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM6 9v3a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V9" stroke="#7E6773" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(630,420) scale(0.5833)" />
+    <text x="648" y="431" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="600" fill="#7E6773">5</text>
+    <animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="0.30s" fill="freeze" />
   </g>
   <g opacity="0">
-    <rect x="22" y="366" width="398" height="136" rx="16" fill="#FFFFFF" stroke="#D6BCC7" stroke-width="1" />
-    <rect x="36" y="367" width="370" height="2.5" rx="1.25" fill="#B8541D" fill-opacity="0.88" />
-    <path d="M2 6a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6z" stroke="#B8541D" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(38,382) scale(0.6250)" />
-    <text x="60" y="394" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#2B1822">Mind-Mint</text>
-    <rect x="344" y="380" width="60" height="20" rx="10" fill="#EDE7FF" stroke="#CFC0F5" stroke-width="1" />
-    <text x="374" y="393.5" text-anchor="middle" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" font-weight="700" fill="#5E3FB8">COLLAB</text>
-    <text x="38" y="420" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8" fill="#5A444F">An Android productivity app that helps you break free</text>
-    <text x="38" y="438" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8" fill="#5A444F">from doomscrolling. Features immersive focus...</text>
-    <line x1="38" y1="466" x2="404" y2="466" stroke="#E6D0D9" stroke-width="1" />
-    <circle cx="44" cy="484" r="4.5" fill="#B8541D" />
-    <text x="56" y="488" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#5A444F">Java</text>
-    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" stroke="#946200" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(302,477) scale(0.5417)" />
-    <text x="319" y="488" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#946200">71</text>
-    <path d="M6 3a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm6 18a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm6-18a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM6 9v3a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V9" stroke="#7E6773" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(354,477) scale(0.5417)" />
-    <text x="371" y="488" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#7E6773">13</text>
-    <animate attributeName="opacity" from="0" to="1" dur="0.45s" begin="0.44s" fill="freeze" />
+    <rect x="22" y="456" width="676" height="88" rx="15" fill="#FFFFFF" stroke="#D6BCC7" stroke-width="1" />
+    <rect x="23" y="470" width="3.5" height="60" rx="1.75" fill="#B8541D" fill-opacity="0.9" />
+    <path d="M2 6a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6z" stroke="#B8541D" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(40,471) scale(0.6667)" />
+    <text x="64" y="484" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="800" fill="#2B1822">Mind-Mint</text>
+    <rect x="616" y="469" width="66" height="22" rx="11" fill="#EDE7FF" stroke="#CFC0F5" stroke-width="1" />
+    <text x="649" y="483.5" text-anchor="middle" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" fill="#5E3FB8">COLLAB</text>
+    <text x="40" y="507" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#5A444F">An Android productivity app that helps you break free from doomscrolling....</text>
+    <circle cx="45" cy="527" r="4.5" fill="#B8541D" />
+    <text x="57" y="531" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#5A444F">Java</text>
+    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" stroke="#946200" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(572,520) scale(0.5833)" />
+    <text x="590" y="531" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="700" fill="#946200">71</text>
+    <path d="M6 3a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm6 18a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm6-18a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM6 9v3a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V9" stroke="#7E6773" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(630,520) scale(0.5833)" />
+    <text x="648" y="531" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="600" fill="#7E6773">13</text>
+    <animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="0.38s" fill="freeze" />
   </g>
   <g opacity="0">
-    <rect x="440" y="366" width="398" height="136" rx="16" fill="#FFFFFF" stroke="#D6BCC7" stroke-width="1" />
-    <rect x="454" y="367" width="370" height="2.5" rx="1.25" fill="#946200" fill-opacity="0.88" />
-    <path d="M2 6a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6z" stroke="#946200" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(456,382) scale(0.6250)" />
-    <text x="478" y="394" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#2B1822">whats-wrap</text>
-    <rect x="762" y="380" width="60" height="20" rx="10" fill="#EDE7FF" stroke="#CFC0F5" stroke-width="1" />
-    <text x="792" y="393.5" text-anchor="middle" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" font-weight="700" fill="#5E3FB8">COLLAB</text>
-    <text x="456" y="420" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8" fill="#5A444F">A simple tool to check your WhatsApp Wrap with your</text>
-    <text x="456" y="438" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8" fill="#5A444F">loved ones</text>
-    <line x1="456" y1="466" x2="822" y2="466" stroke="#E6D0D9" stroke-width="1" />
-    <circle cx="462" cy="484" r="4.5" fill="#946200" />
-    <text x="474" y="488" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#5A444F">JavaScript</text>
-    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" stroke="#946200" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(720,477) scale(0.5417)" />
-    <text x="737" y="488" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#946200">20</text>
-    <path d="M6 3a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm6 18a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm6-18a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM6 9v3a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V9" stroke="#7E6773" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(772,477) scale(0.5417)" />
-    <text x="789" y="488" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#7E6773">1</text>
-    <animate attributeName="opacity" from="0" to="1" dur="0.45s" begin="0.53s" fill="freeze" />
+    <rect x="22" y="556" width="676" height="88" rx="15" fill="#FFFFFF" stroke="#D6BCC7" stroke-width="1" />
+    <rect x="23" y="570" width="3.5" height="60" rx="1.75" fill="#946200" fill-opacity="0.9" />
+    <path d="M2 6a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6z" stroke="#946200" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(40,571) scale(0.6667)" />
+    <text x="64" y="584" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="800" fill="#2B1822">whats-wrap</text>
+    <rect x="616" y="569" width="66" height="22" rx="11" fill="#EDE7FF" stroke="#CFC0F5" stroke-width="1" />
+    <text x="649" y="583.5" text-anchor="middle" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" fill="#5E3FB8">COLLAB</text>
+    <text x="40" y="607" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#5A444F">A simple tool to check your WhatsApp Wrap with your loved ones</text>
+    <circle cx="45" cy="627" r="4.5" fill="#946200" />
+    <text x="57" y="631" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#5A444F">JavaScript</text>
+    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" stroke="#946200" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(572,620) scale(0.5833)" />
+    <text x="590" y="631" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="700" fill="#946200">20</text>
+    <path d="M6 3a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm6 18a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm6-18a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM6 9v3a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V9" stroke="#7E6773" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(630,620) scale(0.5833)" />
+    <text x="648" y="631" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="600" fill="#7E6773">1</text>
+    <animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="0.46s" fill="freeze" />
   </g>
 </svg>

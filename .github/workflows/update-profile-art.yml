@@ -2,7 +2,7 @@ name: Update profile art
 
 "on":
   schedule:
-    - cron: "17 6 * * *"
+    - cron: "17 */3 * * *"
   workflow_dispatch: {}
   push:
     branches: [main]
@@ -34,7 +34,7 @@ jobs:
           node scripts/update-readme-activity.mjs
 
       - name: Generate 3D Isometric Contribution Skyline
-        uses: yoshi389111/github-profile-3d-contrib@v0.8.1
+        uses: yoshi389111/github-profile-3d-contrib@v0.9.3
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 

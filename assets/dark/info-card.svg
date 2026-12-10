@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 490" width="490" height="490">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 460" width="440" height="460">
   <style>
     .hover-hide { opacity: 1; transition: opacity 0.25s ease; }
     .hover-show { opacity: 0; transition: opacity 0.25s ease; }
@@ -20,205 +20,205 @@
       <stop offset="100%" stop-color="#1E1814" stop-opacity="0" />
     </radialGradient>
   </defs>
-  <rect x="1" y="1" width="488" height="488" rx="18" fill="url(#m3-canvas)" stroke="#3D2E37" stroke-width="1.5" />
-  <rect x="1" y="1" width="488" height="488" rx="18" fill="url(#mist-rose)" />
-  <rect x="1" y="1" width="488" height="488" rx="18" fill="url(#mist-gold)" />
-  <rect x="1" y="1" width="488" height="38" rx="18" fill="#281E25" />
-  <rect x="1" y="24" width="488" height="15" fill="#281E25" />
-  <line x1="1" y1="39" x2="489" y2="39" stroke="#3D2E37" stroke-width="1" />
+  <rect x="1" y="1" width="438" height="458" rx="18" fill="url(#m3-canvas)" stroke="#3D2E37" stroke-width="1.5" />
+  <rect x="1" y="1" width="438" height="458" rx="18" fill="url(#mist-rose)" />
+  <rect x="1" y="1" width="438" height="458" rx="18" fill="url(#mist-gold)" />
+  <rect x="1" y="1" width="438" height="38" rx="18" fill="#281E25" />
+  <rect x="1" y="24" width="438" height="15" fill="#281E25" />
+  <line x1="1" y1="39" x2="439" y2="39" stroke="#3D2E37" stroke-width="1" />
   <circle cx="22" cy="19" r="5" fill="#FFB1C8" fill-opacity="0.9" />
   <circle cx="40" cy="19" r="5" fill="#E9C16C" fill-opacity="0.9" />
   <circle cx="58" cy="19" r="5" fill="#96F2D7" fill-opacity="0.9" />
-  <text x="80" y="23" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="600" fill="#C9B8C0">marvelousshivam@term: ~</text>
+  <text x="80" y="23" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="600" fill="#C9B8C0">marvelousshivam@term</text>
   <g class="hover-hide">
-    <rect x="356" y="9" width="118" height="20" rx="10" fill="#462234" stroke="#6E3752" stroke-width="1" />
-    <text x="415" y="22.5" text-anchor="middle" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" fill="#FFB1C8">NEOFETCH</text>
+    <rect x="306" y="9" width="118" height="20" rx="10" fill="#462234" stroke="#6E3752" stroke-width="1" />
+    <text x="365" y="22.5" text-anchor="middle" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" fill="#FFB1C8">NEOFETCH</text>
   </g>
   <g class="hover-show">
-    <rect x="356" y="9" width="118" height="20" rx="10" fill="#33291F" stroke="#4D3944" stroke-width="1" />
-    <text x="415" y="22.5" text-anchor="middle" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" fill="#E9C16C">UPTIME: 24/7</text>
+    <rect x="306" y="9" width="118" height="20" rx="10" fill="#33291F" stroke="#4D3944" stroke-width="1" />
+    <text x="365" y="22.5" text-anchor="middle" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" fill="#E9C16C">UPTIME: 24/7</text>
   </g>
   <g opacity="0">
-    <path d="M4 17l6-6-6-6M12 19h8" stroke="#96F2D7" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(24,61) scale(0.5625)" />
+    <path d="M4 17l6-6-6-6M12 19h8" stroke="#96F2D7" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(20,57) scale(0.5625)" />
     <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.08s" fill="freeze" />
   </g>
-  <text x="46" y="72" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700" fill="#96F2D7" opacity="0">marvelousshivam
+  <text x="40" y="68" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700" fill="#96F2D7" opacity="0">marvelousshivam
     <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.08s" fill="freeze" />
   </text>
-  <text x="172" y="72" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#96F2D7" opacity="0">~ % neofetch
+  <text x="162" y="68" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#96F2D7" opacity="0">~ % neofetch
     <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.08s" fill="freeze" />
   </text>
   <g opacity="0">
-    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2M12 3a4 4 0 1 0 0 8 4 4 0 0 0 0-8z" stroke="#FFB1C8" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(24,90) scale(0.5625)" />
-    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.14s" fill="freeze" />
+    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2M12 3a4 4 0 1 0 0 8 4 4 0 0 0 0-8z" stroke="#FFB1C8" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(20,84) scale(0.5625)" />
+    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.13s" fill="freeze" />
   </g>
-  <text x="46" y="101" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#FFB1C8" opacity="0">Name
-    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.14s" fill="freeze" />
+  <text x="40" y="95" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#FFB1C8" opacity="0">Name
+    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.13s" fill="freeze" />
   </text>
-  <text x="128" y="101" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#4D3944" opacity="0">:
-    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.14s" fill="freeze" />
+  <text x="116" y="95" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#4D3944" opacity="0">:
+    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.13s" fill="freeze" />
   </text>
-  <text x="142" y="101" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#F9EEF2" opacity="0">Shivam Raj
-    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.14s" fill="freeze" />
+  <text x="129" y="95" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#F9EEF2" opacity="0">Shivam Raj
+    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.13s" fill="freeze" />
   </text>
   <g opacity="0">
-    <path d="M2 12a10 10 0 1 0 20 0A10 10 0 0 0 2 12zM12 2a14.5 14.5 0 0 1 0 20A14.5 14.5 0 0 1 12 2zM2 12h20" stroke="#FFB1C8" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(24,119) scale(0.5625)" />
-    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.19s" fill="freeze" />
+    <path d="M2 12a10 10 0 1 0 20 0A10 10 0 0 0 2 12zM12 2a14.5 14.5 0 0 1 0 20A14.5 14.5 0 0 1 12 2zM2 12h20" stroke="#FFB1C8" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(20,111) scale(0.5625)" />
+    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.18s" fill="freeze" />
   </g>
-  <text x="46" y="130" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#FFB1C8" opacity="0">Location
-    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.19s" fill="freeze" />
+  <text x="40" y="122" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#FFB1C8" opacity="0">Location
+    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.18s" fill="freeze" />
   </text>
-  <text x="128" y="130" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#4D3944" opacity="0">:
-    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.19s" fill="freeze" />
+  <text x="116" y="122" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#4D3944" opacity="0">:
+    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.18s" fill="freeze" />
   </text>
-  <text x="142" y="130" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#F9EEF2" opacity="0">Patna, India
-    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.19s" fill="freeze" />
+  <text x="129" y="122" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#F9EEF2" opacity="0">Patna, India
+    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.18s" fill="freeze" />
   </text>
   <g opacity="0">
-    <path d="M9 3H5a2 2 0 0 0-2 2v4m6-6h10a2 2 0 0 1 2 2v4M9 3v18m0 0h10a2 2 0 0 0 2-2V9M9 21H5a2 2 0 0 1-2-2V9m0 0h18" stroke="#FFB1C8" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(24,148) scale(0.5625)" />
-    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.24s" fill="freeze" />
+    <path d="M9 3H5a2 2 0 0 0-2 2v4m6-6h10a2 2 0 0 1 2 2v4M9 3v18m0 0h10a2 2 0 0 0 2-2V9M9 21H5a2 2 0 0 1-2-2V9m0 0h18" stroke="#FFB1C8" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(20,138) scale(0.5625)" />
+    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.23s" fill="freeze" />
   </g>
-  <text x="46" y="159" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#FFB1C8" opacity="0">OS
-    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.24s" fill="freeze" />
+  <text x="40" y="149" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#FFB1C8" opacity="0">OS
+    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.23s" fill="freeze" />
   </text>
-  <text x="128" y="159" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#4D3944" opacity="0">:
-    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.24s" fill="freeze" />
+  <text x="116" y="149" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#4D3944" opacity="0">:
+    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.23s" fill="freeze" />
   </text>
-  <text x="142" y="159" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#F9EEF2" opacity="0">Windows 11 / Linux
-    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.24s" fill="freeze" />
+  <text x="129" y="149" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#F9EEF2" opacity="0">Windows 11 / Linux
+    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.23s" fill="freeze" />
   </text>
   <g opacity="0">
-    <path d="M4 17l6-6-6-6M12 19h8" stroke="#FFB1C8" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(24,177) scale(0.5625)" />
-    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.30s" fill="freeze" />
+    <path d="M4 17l6-6-6-6M12 19h8" stroke="#FFB1C8" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(20,165) scale(0.5625)" />
+    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.28s" fill="freeze" />
   </g>
-  <text x="46" y="188" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#FFB1C8" opacity="0">Shell
-    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.30s" fill="freeze" />
+  <text x="40" y="176" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#FFB1C8" opacity="0">Shell
+    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.28s" fill="freeze" />
   </text>
-  <text x="128" y="188" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#4D3944" opacity="0">:
-    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.30s" fill="freeze" />
+  <text x="116" y="176" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#4D3944" opacity="0">:
+    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.28s" fill="freeze" />
   </text>
-  <text x="142" y="188" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#F9EEF2" opacity="0">pwsh + zsh
-    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.30s" fill="freeze" />
+  <text x="129" y="176" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#F9EEF2" opacity="0">pwsh + zsh
+    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.28s" fill="freeze" />
   </text>
   <g opacity="0">
-    <path d="M16 18l6-6-6-6M8 6l-6 6 6 6" stroke="#FFB1C8" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(24,206) scale(0.5625)" />
-    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.36s" fill="freeze" />
+    <path d="M16 18l6-6-6-6M8 6l-6 6 6 6" stroke="#FFB1C8" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(20,192) scale(0.5625)" />
+    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.33s" fill="freeze" />
   </g>
-  <text x="46" y="217" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#FFB1C8" opacity="0">Editors
-    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.36s" fill="freeze" />
+  <text x="40" y="203" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#FFB1C8" opacity="0">Editors
+    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.33s" fill="freeze" />
   </text>
-  <text x="128" y="217" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#4D3944" opacity="0">:
-    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.36s" fill="freeze" />
+  <text x="116" y="203" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#4D3944" opacity="0">:
+    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.33s" fill="freeze" />
   </text>
-  <text x="142" y="217" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#F9EEF2" opacity="0">VS Code · Android Studio
-    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.36s" fill="freeze" />
+  <text x="129" y="203" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#F9EEF2" opacity="0">VS Code · Android Studio
+    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.33s" fill="freeze" />
   </text>
   <g opacity="0">
-    <path d="M16 18l6-6-6-6M8 6l-6 6 6 6" stroke="#FFB1C8" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(24,235) scale(0.5625)" />
-    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.41s" fill="freeze" />
+    <path d="M16 18l6-6-6-6M8 6l-6 6 6 6" stroke="#FFB1C8" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(20,219) scale(0.5625)" />
+    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.38s" fill="freeze" />
   </g>
-  <text x="142" y="246" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#A6959E" opacity="0">Antigravity IDE
-    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.41s" fill="freeze" />
+  <text x="129" y="230" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#A6959E" opacity="0">Antigravity IDE
+    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.38s" fill="freeze" />
   </text>
   <g opacity="0">
-    <path d="M12 2l10 6.5-10 6.5L2 8.5zM2 15.5l10 6.5 10-6.5M2 11l10 6.5L22 11" stroke="#FFB1C8" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(24,264) scale(0.5625)" />
-    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.47s" fill="freeze" />
+    <path d="M12 2l10 6.5-10 6.5L2 8.5zM2 15.5l10 6.5 10-6.5M2 11l10 6.5L22 11" stroke="#FFB1C8" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(20,246) scale(0.5625)" />
+    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.43s" fill="freeze" />
   </g>
-  <text x="46" y="275" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#FFB1C8" opacity="0">AI
-    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.47s" fill="freeze" />
+  <text x="40" y="257" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#FFB1C8" opacity="0">AI
+    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.43s" fill="freeze" />
   </text>
-  <text x="128" y="275" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#4D3944" opacity="0">:
-    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.47s" fill="freeze" />
+  <text x="116" y="257" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#4D3944" opacity="0">:
+    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.43s" fill="freeze" />
   </text>
-  <text x="142" y="275" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#D0BCFF" opacity="0">Claude · Gemini · Vibecoding
-    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.47s" fill="freeze" />
+  <text x="129" y="257" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#D0BCFF" opacity="0">Claude · Gemini · Vibecoding
+    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.43s" fill="freeze" />
   </text>
   <g opacity="0">
-    <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" stroke="#E9C16C" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(24,305) scale(0.5625)" />
-    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.52s" fill="freeze" />
+    <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" stroke="#E9C16C" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(20,284) scale(0.5625)" />
+    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.48s" fill="freeze" />
   </g>
-  <text x="46" y="316" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#E9C16C" opacity="0">Building
-    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.52s" fill="freeze" />
+  <text x="40" y="295" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#E9C16C" opacity="0">Building
+    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.48s" fill="freeze" />
   </text>
-  <text x="128" y="316" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#4D3944" opacity="0">:
-    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.52s" fill="freeze" />
+  <text x="116" y="295" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#4D3944" opacity="0">:
+    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.48s" fill="freeze" />
   </text>
-  <text x="142" y="316" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#E9C16C" opacity="0">OurTube (M3 YouTube Client)
-    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.52s" fill="freeze" />
+  <text x="129" y="295" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#E9C16C" opacity="0">OurTube (M3 YouTube Client)
+    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.48s" fill="freeze" />
   </text>
   <g opacity="0">
-    <path d="M2 12a10 10 0 1 0 20 0A10 10 0 0 0 2 12zM12 2a14.5 14.5 0 0 1 0 20A14.5 14.5 0 0 1 12 2zM2 12h20" stroke="#D0BCFF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(24,334) scale(0.5625)" />
-    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.57s" fill="freeze" />
+    <path d="M2 12a10 10 0 1 0 20 0A10 10 0 0 0 2 12zM12 2a14.5 14.5 0 0 1 0 20A14.5 14.5 0 0 1 12 2zM2 12h20" stroke="#D0BCFF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(20,311) scale(0.5625)" />
+    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.53s" fill="freeze" />
   </g>
-  <text x="46" y="345" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#D0BCFF" opacity="0">Collabs
-    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.57s" fill="freeze" />
+  <text x="40" y="322" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#D0BCFF" opacity="0">Collabs
+    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.53s" fill="freeze" />
   </text>
-  <text x="128" y="345" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#4D3944" opacity="0">:
-    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.57s" fill="freeze" />
+  <text x="116" y="322" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#4D3944" opacity="0">:
+    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.53s" fill="freeze" />
   </text>
-  <text x="142" y="345" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#D0BCFF" opacity="0">Screen-X · Mind-Mint · Whats-Wrap
-    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.57s" fill="freeze" />
+  <text x="129" y="322" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#D0BCFF" opacity="0">Screen-X · Mind-Mint · Whats-Wrap
+    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.53s" fill="freeze" />
   </text>
   <g opacity="0">
-    <path d="M16 18l6-6-6-6M8 6l-6 6 6 6" stroke="#D0BCFF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(24,363) scale(0.5625)" />
+    <path d="M16 18l6-6-6-6M8 6l-6 6 6 6" stroke="#D0BCFF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(20,338) scale(0.5625)" />
+    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.58s" fill="freeze" />
+  </g>
+  <text x="40" y="349" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#D0BCFF" opacity="0">Stack
+    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.58s" fill="freeze" />
+  </text>
+  <text x="116" y="349" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#4D3944" opacity="0">:
+    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.58s" fill="freeze" />
+  </text>
+  <text x="129" y="349" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#D0BCFF" opacity="0">TS · React · Next · Kotlin · Python
+    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.58s" fill="freeze" />
+  </text>
+  <g opacity="0">
+    <path d="M12 2l10 6.5-10 6.5L2 8.5zM2 15.5l10 6.5 10-6.5M2 11l10 6.5L22 11" stroke="#D0BCFF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(20,365) scale(0.5625)" />
     <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.63s" fill="freeze" />
   </g>
-  <text x="46" y="374" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#D0BCFF" opacity="0">Stack
+  <text x="40" y="376" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#D0BCFF" opacity="0">Focus
     <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.63s" fill="freeze" />
   </text>
-  <text x="128" y="374" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#4D3944" opacity="0">:
+  <text x="116" y="376" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#4D3944" opacity="0">:
     <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.63s" fill="freeze" />
   </text>
-  <text x="142" y="374" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#D0BCFF" opacity="0">TS · React · Next · Kotlin · Python
+  <text x="129" y="376" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#D0BCFF" opacity="0">M3 Expressive + WebGL2 + Android
     <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.63s" fill="freeze" />
   </text>
   <g opacity="0">
-    <path d="M12 2l10 6.5-10 6.5L2 8.5zM2 15.5l10 6.5 10-6.5M2 11l10 6.5L22 11" stroke="#D0BCFF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(24,392) scale(0.5625)" />
+    <path d="M5 12h14M12 5l7 7-7 7" stroke="#96F2D7" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(20,403) scale(0.5625)" />
     <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.68s" fill="freeze" />
   </g>
-  <text x="46" y="403" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#D0BCFF" opacity="0">Focus
+  <text x="40" y="414" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700" fill="#96F2D7" opacity="0">marvelousshivam
     <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.68s" fill="freeze" />
   </text>
-  <text x="128" y="403" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#4D3944" opacity="0">:
+  <text x="162" y="414" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#96F2D7" opacity="0">github ~ % _
     <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.68s" fill="freeze" />
-  </text>
-  <text x="142" y="403" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#D0BCFF" opacity="0">M3 Expressive + WebGL2 + Android
-    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.68s" fill="freeze" />
-  </text>
-  <g opacity="0">
-    <path d="M5 12h14M12 5l7 7-7 7" stroke="#96F2D7" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(24,433) scale(0.5625)" />
-    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.74s" fill="freeze" />
-  </g>
-  <text x="46" y="444" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700" fill="#96F2D7" opacity="0">marvelousshivam
-    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.74s" fill="freeze" />
-  </text>
-  <text x="172" y="444" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#96F2D7" opacity="0">github ~ % _
-    <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.74s" fill="freeze" />
   </text>
   <g opacity="0">
     <g>
-      <path d="M 468.60 112.00 C 468.60 113.38, 466.46 114.86, 465.20 116.13 C 463.94 117.39, 461.94 118.41, 461.04 119.59 C 460.13 120.77, 460.10 121.97, 459.77 123.19 C 459.44 124.42, 458.87 125.47, 459.06 126.95 C 459.26 128.42, 460.48 130.30, 460.94 132.02 C 461.40 133.75, 462.51 136.11, 461.82 137.30 C 461.13 138.49, 458.54 138.71, 456.81 139.18 C 455.09 139.64, 452.85 139.52, 451.48 140.09 C 450.10 140.66, 449.47 141.68, 448.58 142.58 C 447.68 143.47, 446.66 144.10, 446.09 145.48 C 445.52 146.85, 445.64 149.09, 445.18 150.81 C 444.71 152.54, 444.49 155.13, 443.30 155.82 C 442.11 156.51, 439.75 155.40, 438.02 154.94 C 436.30 154.48, 434.42 153.26, 432.95 153.06 C 431.47 152.87, 430.42 153.44, 429.19 153.77 C 427.97 154.10, 426.77 154.13, 425.59 155.04 C 424.41 155.94, 423.39 157.94, 422.13 159.20 C 420.86 160.46, 419.38 162.60, 418.00 162.60 C 416.62 162.60, 415.14 160.46, 413.87 159.20 C 412.61 157.94, 411.59 155.94, 410.41 155.04 C 409.23 154.13, 408.03 154.10, 406.81 153.77 C 405.58 153.44, 404.53 152.87, 403.05 153.06 C 401.58 153.26, 399.70 154.48, 397.98 154.94 C 396.25 155.40, 393.89 156.51, 392.70 155.82 C 391.51 155.13, 391.29 152.54, 390.82 150.81 C 390.36 149.09, 390.48 146.85, 389.91 145.48 C 389.34 144.10, 388.32 143.47, 387.42 142.58 C 386.53 141.68, 385.90 140.66, 384.52 140.09 C 383.15 139.52, 380.91 139.64, 379.19 139.18 C 377.46 138.71, 374.87 138.49, 374.18 137.30 C 373.49 136.11, 374.60 133.75, 375.06 132.02 C 375.52 130.30, 376.74 128.42, 376.94 126.95 C 377.13 125.47, 376.56 124.42, 376.23 123.19 C 375.90 121.97, 375.87 120.77, 374.96 119.59 C 374.06 118.41, 372.06 117.39, 370.80 116.13 C 369.54 114.86, 367.40 113.38, 367.40 112.00 C 367.40 110.62, 369.54 109.14, 370.80 107.87 C 372.06 106.61, 374.06 105.59, 374.96 104.41 C 375.87 103.23, 375.90 102.03, 376.23 100.81 C 376.56 99.58, 377.13 98.53, 376.94 97.05 C 376.74 95.58, 375.52 93.70, 375.06 91.98 C 374.60 90.25, 373.49 87.89, 374.18 86.70 C 374.87 85.51, 377.46 85.29, 379.19 84.82 C 380.91 84.36, 383.15 84.48, 384.52 83.91 C 385.90 83.34, 386.53 82.32, 387.42 81.42 C 388.32 80.53, 389.34 79.90, 389.91 78.52 C 390.48 77.15, 390.36 74.91, 390.82 73.19 C 391.29 71.46, 391.51 68.87, 392.70 68.18 C 393.89 67.49, 396.25 68.60, 397.98 69.06 C 399.70 69.52, 401.58 70.74, 403.05 70.94 C 404.53 71.13, 405.58 70.56, 406.81 70.23 C 408.03 69.90, 409.23 69.87, 410.41 68.96 C 411.59 68.06, 412.61 66.06, 413.87 64.80 C 415.14 63.54, 416.62 61.40, 418.00 61.40 C 419.38 61.40, 420.86 63.54, 422.13 64.80 C 423.39 66.06, 424.41 68.06, 425.59 68.96 C 426.77 69.87, 427.97 69.90, 429.19 70.23 C 430.42 70.56, 431.47 71.13, 432.95 70.94 C 434.42 70.74, 436.30 69.52, 438.02 69.06 C 439.75 68.60, 442.11 67.49, 443.30 68.18 C 444.49 68.87, 444.71 71.46, 445.18 73.19 C 445.64 74.91, 445.52 77.15, 446.09 78.52 C 446.66 79.90, 447.68 80.53, 448.58 81.42 C 449.47 82.32, 450.10 83.34, 451.48 83.91 C 452.85 84.48, 455.09 84.36, 456.81 84.82 C 458.54 85.29, 461.13 85.51, 461.82 86.70 C 462.51 87.89, 461.40 90.25, 460.94 91.98 C 460.48 93.70, 459.26 95.58, 459.06 97.05 C 458.87 98.53, 459.44 99.58, 459.77 100.81 C 460.10 102.03, 460.13 103.23, 461.04 104.41 C 461.94 105.59, 463.94 106.61, 465.20 107.87 C 466.46 109.14, 468.60 110.62, 468.60 112.00 Z" fill="#241D22" stroke="#FFB1C8" stroke-opacity="0.55" stroke-width="1.4" stroke-dasharray="4 3" />
-      <animateTransform attributeName="transform" type="rotate" from="0 418 112" to="360 418 112" dur="48s" repeatCount="indefinite" />
+      <path d="M 421.10 108.00 C 421.10 109.23, 419.19 110.55, 418.07 111.68 C 416.95 112.81, 415.17 113.71, 414.36 114.76 C 413.55 115.81, 413.52 116.88, 413.23 117.97 C 412.93 119.07, 412.43 120.01, 412.60 121.32 C 412.78 122.63, 413.86 124.31, 414.27 125.85 C 414.68 127.39, 415.67 129.49, 415.06 130.55 C 414.44 131.61, 412.13 131.81, 410.59 132.22 C 409.06 132.64, 407.06 132.53, 405.84 133.04 C 404.61 133.54, 404.05 134.45, 403.25 135.25 C 402.45 136.05, 401.54 136.61, 401.04 137.84 C 400.53 139.06, 400.64 141.06, 400.22 142.59 C 399.81 144.13, 399.61 146.44, 398.55 147.06 C 397.49 147.67, 395.39 146.68, 393.85 146.27 C 392.31 145.86, 390.63 144.78, 389.32 144.60 C 388.01 144.43, 387.07 144.93, 385.97 145.23 C 384.88 145.52, 383.81 145.55, 382.76 146.36 C 381.71 147.17, 380.81 148.95, 379.68 150.07 C 378.55 151.19, 377.23 153.10, 376.00 153.10 C 374.77 153.10, 373.45 151.19, 372.32 150.07 C 371.19 148.95, 370.29 147.17, 369.24 146.36 C 368.19 145.55, 367.12 145.52, 366.03 145.23 C 364.93 144.93, 363.99 144.43, 362.68 144.60 C 361.37 144.78, 359.69 145.86, 358.15 146.27 C 356.61 146.68, 354.51 147.67, 353.45 147.06 C 352.39 146.44, 352.19 144.13, 351.78 142.59 C 351.36 141.06, 351.47 139.06, 350.96 137.84 C 350.46 136.61, 349.55 136.05, 348.75 135.25 C 347.95 134.45, 347.39 133.54, 346.16 133.04 C 344.94 132.53, 342.94 132.64, 341.41 132.22 C 339.87 131.81, 337.56 131.61, 336.94 130.55 C 336.33 129.49, 337.32 127.39, 337.73 125.85 C 338.14 124.31, 339.22 122.63, 339.40 121.32 C 339.57 120.01, 339.07 119.07, 338.77 117.97 C 338.48 116.88, 338.45 115.81, 337.64 114.76 C 336.83 113.71, 335.05 112.81, 333.93 111.68 C 332.81 110.55, 330.90 109.23, 330.90 108.00 C 330.90 106.77, 332.81 105.45, 333.93 104.32 C 335.05 103.19, 336.83 102.29, 337.64 101.24 C 338.45 100.19, 338.48 99.12, 338.77 98.03 C 339.07 96.93, 339.57 95.99, 339.40 94.68 C 339.22 93.37, 338.14 91.69, 337.73 90.15 C 337.32 88.61, 336.33 86.51, 336.94 85.45 C 337.56 84.39, 339.87 84.19, 341.41 83.78 C 342.94 83.36, 344.94 83.47, 346.16 82.96 C 347.39 82.46, 347.95 81.55, 348.75 80.75 C 349.55 79.95, 350.46 79.39, 350.96 78.16 C 351.47 76.94, 351.36 74.94, 351.78 73.41 C 352.19 71.87, 352.39 69.56, 353.45 68.94 C 354.51 68.33, 356.61 69.32, 358.15 69.73 C 359.69 70.14, 361.37 71.22, 362.68 71.40 C 363.99 71.57, 364.93 71.07, 366.03 70.77 C 367.12 70.48, 368.19 70.45, 369.24 69.64 C 370.29 68.83, 371.19 67.05, 372.32 65.93 C 373.45 64.81, 374.77 62.90, 376.00 62.90 C 377.23 62.90, 378.55 64.81, 379.68 65.93 C 380.81 67.05, 381.71 68.83, 382.76 69.64 C 383.81 70.45, 384.88 70.48, 385.97 70.77 C 387.07 71.07, 388.01 71.57, 389.32 71.40 C 390.63 71.22, 392.31 70.14, 393.85 69.73 C 395.39 69.32, 397.49 68.33, 398.55 68.94 C 399.61 69.56, 399.81 71.87, 400.22 73.41 C 400.64 74.94, 400.53 76.94, 401.04 78.16 C 401.54 79.39, 402.45 79.95, 403.25 80.75 C 404.05 81.55, 404.61 82.46, 405.84 82.96 C 407.06 83.47, 409.06 83.36, 410.59 83.78 C 412.13 84.19, 414.44 84.39, 415.06 85.45 C 415.67 86.51, 414.68 88.61, 414.27 90.15 C 413.86 91.69, 412.78 93.37, 412.60 94.68 C 412.43 95.99, 412.93 96.93, 413.23 98.03 C 413.52 99.12, 413.55 100.19, 414.36 101.24 C 415.17 102.29, 416.95 103.19, 418.07 104.32 C 419.19 105.45, 421.10 106.77, 421.10 108.00 Z" fill="#241D22" stroke="#FFB1C8" stroke-opacity="0.55" stroke-width="1.4" stroke-dasharray="4 3" />
+      <animateTransform attributeName="transform" type="rotate" from="0 376 108" to="360 376 108" dur="48s" repeatCount="indefinite" />
     </g>
   <defs>
     <clipPath id="id-card-avatar">
-      <circle cx="418" cy="112" r="36" />
+      <circle cx="376" cy="108" r="32" />
     </clipPath>
   </defs>
-  <image href="data:image/jpeg;base64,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" x="382" y="76" width="72" height="72" preserveAspectRatio="xMidYMid slice" clip-path="url(#id-card-avatar)" />
-  <circle cx="418" cy="112" r="36" fill="none" stroke="#E9C16C" stroke-width="1.6" />
-    <rect x="390" y="154" width="56" height="17" rx="8.5" fill="#462234" stroke="#6E3752" stroke-width="1" />
-    <text x="418" y="165.5" text-anchor="middle" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.5" font-weight="700" fill="#FFB1C8">ID #001</text>
+  <image href="data:image/jpeg;base64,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" x="344" y="76" width="64" height="64" preserveAspectRatio="xMidYMid slice" clip-path="url(#id-card-avatar)" />
+  <circle cx="376" cy="108" r="32" fill="none" stroke="#E9C16C" stroke-width="1.6" />
+    <rect x="350" y="146" width="52" height="17" rx="8.5" fill="#462234" stroke="#6E3752" stroke-width="1" />
+    <text x="376" y="157.5" text-anchor="middle" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.5" font-weight="700" fill="#FFB1C8">ID #001</text>
     <animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="0.2s" fill="freeze" />
   </g>
-  <g transform="translate(46, 446)" opacity="0">
+  <g transform="translate(40, 424)" opacity="0">
     <rect x="0" y="0" width="26" height="14" rx="7" fill="#FFB1C8" />
     <rect x="34" y="0" width="26" height="14" rx="7" fill="#E9C16C" />
     <rect x="68" y="0" width="26" height="14" rx="7" fill="#D0BCFF" />
     <rect x="102" y="0" width="26" height="14" rx="7" fill="#96F2D7" />
     <rect x="136" y="0" width="26" height="14" rx="7" fill="#FFB4AB" />
     <rect x="170" y="0" width="26" height="14" rx="7" fill="#C9B8C0" />
-    <text x="220" y="11" class="hover-show" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" fill="#E9C16C">HCT M3 EXPRESSIVE PALETTE</text>
+    <text x="216" y="11" class="hover-show" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" fill="#E9C16C">HCT M3 EXPRESSIVE</text>
     <animate attributeName="opacity" from="0" to="1" dur="0.45s" begin="0.85s" fill="freeze" />
   </g>
 </svg>
