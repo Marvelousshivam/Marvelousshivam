@@ -85,7 +85,7 @@
     <circle cx="45" cy="427" r="4.5" fill="#FFB1C8" />
     <text x="57" y="431" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#C9B8C0">Kotlin</text>
     <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" stroke="#E9C16C" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(572,420) scale(0.5833)" />
-    <text x="590" y="431" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="700" fill="#E9C16C">74</text>
+    <text x="590" y="431" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="700" fill="#E9C16C">75</text>
     <path d="M6 3a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm6 18a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm6-18a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM6 9v3a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V9" stroke="#A6959E" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(630,420) scale(0.5833)" />
     <text x="648" y="431" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="600" fill="#A6959E">5</text>
     <animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="0.30s" fill="freeze" />

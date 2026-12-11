@@ -1187,13 +1187,14 @@
     <animate attributeName="opacity" from="0" to="1" dur="0.1s" begin="22.920s" fill="freeze" />
     <animate attributeName="fill" from="#946200" to="#F7C6D7" dur="0.1s" begin="22.920s" fill="freeze" />
   </rect>
-  <rect x="667" y="104" width="10" height="10" rx="2" fill="#EE92B2" opacity="0">
+  <rect x="667" y="104" width="10" height="10" rx="2" fill="#D95685" opacity="0">
     <animate attributeName="opacity" from="0" to="1" dur="0.05s" begin="0s" fill="freeze" />
-    <animate attributeName="fill" values="#EE92B2;#D95685;#946200;#EE92B2" dur="0.2s" begin="0.000s" fill="freeze" />
+    <animate attributeName="fill" values="#D95685;#B02A5B;#946200;#D95685" dur="0.2s" begin="0.000s" fill="freeze" />
     <animate attributeName="opacity" from="1" to="0" dur="0.15s" begin="0.180s" fill="freeze" />
     <animate attributeName="opacity" from="0" to="1" dur="0.1s" begin="22.920s" fill="freeze" />
-    <animate attributeName="fill" from="#946200" to="#EE92B2" dur="0.1s" begin="22.920s" fill="freeze" />
+    <animate attributeName="fill" from="#946200" to="#D95685" dur="0.1s" begin="22.920s" fill="freeze" />
   </rect>
+  <rect x="667" y="116" width="10" height="10" rx="2" fill="#EFE4E8" />
   <circle cx="44" cy="92" r="2" fill="#946200" opacity="0">
     <animate attributeName="opacity" values="0;1;0" dur="0.35s" begin="14.560s" fill="freeze" />
     <animate attributeName="cy" from="92" to="82" dur="0.35s" begin="14.560s" fill="freeze" />
@@ -2053,7 +2054,7 @@
     <animate attributeName="y" from="148" to="116" dur="0.2s" begin="0.000s" fill="freeze" />
   </rect>
   <line x1="43" y1="174" x2="677" y2="174" stroke="#E6D0D9" stroke-width="1" />
-  <text x="43" y="194" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="700" fill="#0D7359">SCORE <tspan fill="#946200">00568</tspan></text>
+  <text x="43" y="194" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="700" fill="#0D7359">SCORE <tspan fill="#946200">00570</tspan></text>
   <text x="360" y="194" text-anchor="middle" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#7E6773">STREAK: 2d  •  53 WEEKS</text>
   <text x="677" y="194" text-anchor="end" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="700" fill="#B02A5B">LIVES: III</text>
 </svg>
