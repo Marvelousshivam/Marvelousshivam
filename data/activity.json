@@ -1,18 +1,40 @@
 {
   "username": "Marvelousshivam",
-  "last_updated": "2026-12-11T07:38:09.955Z",
+  "last_updated": "2026-12-12T02:30:15.806Z",
   "latest_track": {
     "type": "Push",
     "repo": "Marvelousshivam/Marvelousshivam",
     "shortRepo": "Marvelousshivam",
     "repoUrl": "https://github.com/Marvelousshivam/Marvelousshivam",
     "branch": "main",
-    "sha": "2b01291",
-    "summary": "chore: update location to Patna, India",
+    "sha": "61b07cd",
+    "summary": "fix: replace external 3D action with native M3 isometric skyline SVG",
     "date": "2026-12-10",
-    "created_at": "2026-12-10T14:42:34Z"
+    "created_at": "2026-12-10T15:04:22Z"
   },
   "recent_events": [
+    {
+      "type": "Push",
+      "repo": "Marvelousshivam/Marvelousshivam",
+      "shortRepo": "Marvelousshivam",
+      "repoUrl": "https://github.com/Marvelousshivam/Marvelousshivam",
+      "branch": "main",
+      "sha": "61b07cd",
+      "summary": "fix: replace external 3D action with native M3 isometric skyline SVG",
+      "date": "2026-12-10",
+      "created_at": "2026-12-10T15:04:22Z"
+    },
+    {
+      "type": "Create",
+      "repo": "Marvelousshivam/Marvelousshivam",
+      "shortRepo": "Marvelousshivam",
+      "repoUrl": "https://github.com/Marvelousshivam/Marvelousshivam",
+      "branch": "main",
+      "sha": "",
+      "summary": "Created branch main",
+      "date": "2026-12-10",
+      "created_at": "2026-12-10T14:39:53Z"
+    },
     {
       "type": "Push",
       "repo": "Marvelousshivam/Marvelousshivam",
@@ -53,7 +75,7 @@
       "repoUrl": "https://github.com/Marvelousshivam/Orion-Website",
       "branch": "main",
       "sha": "7aeebc1",
-      "summary": "Merge pull request #1 from gtxPrime/main",
+      "summary": "Pushed to main",
       "date": "2026-12-04",
       "created_at": "2026-12-04T16:08:15Z"
     },
@@ -78,28 +100,6 @@
       "summary": "Pushed to main",
       "date": "2026-12-05",
       "created_at": "2026-12-05T13:07:07Z"
-    },
-    {
-      "type": "Push",
-      "repo": "Marvelousshivam/Orion-Website",
-      "shortRepo": "Orion-Website",
-      "repoUrl": "https://github.com/Marvelousshivam/Orion-Website",
-      "branch": "main",
-      "sha": "301e527",
-      "summary": "Pushed to main",
-      "date": "2026-12-06",
-      "created_at": "2026-12-06T10:46:34Z"
-    },
-    {
-      "type": "PR",
-      "repo": "gtxPrime/Orion-Website",
-      "shortRepo": "Orion-Website",
-      "repoUrl": "https://github.com/gtxPrime/Orion-Website",
-      "branch": "main",
-      "sha": "#1",
-      "summary": "merged PR #1: PR #1",
-      "date": "2026-12-06",
-      "created_at": "2026-12-06T10:57:52Z"
     }
   ]
 }
