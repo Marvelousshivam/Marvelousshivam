@@ -1,6 +1,6 @@
 {
   "username": "Marvelousshivam",
-  "last_updated": "2026-12-13T07:37:00.582Z",
+  "last_updated": "2026-12-14T00:56:18.333Z",
   "user": {
     "name": "Shivam Raj",
     "followers": 3,
@@ -323,14 +323,14 @@
       "name": "screen-x",
       "owner": "gtxPrime",
       "description": "Just an open source screen recorder",
-      "stars": 75,
+      "stars": 76,
       "forks": 5,
       "language": "Kotlin",
       "html_url": "https://github.com/gtxPrime/screen-x",
       "homepage": "",
       "fork": false,
       "collab": true,
-      "updated_at": "2026-12-10T15:05:20Z"
+      "updated_at": "2026-12-13T19:10:45Z"
     },
     {
       "fullName": "gtxPrime/Mind-Mint",
