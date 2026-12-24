@@ -1,6 +1,6 @@
 {
   "username": "Marvelousshivam",
-  "last_updated": "2026-12-23T18:59:57.597Z",
+  "last_updated": "2026-12-24T01:29:11.190Z",
   "latest_track": {
     "type": "Push",
     "repo": "Marvelousshivam/OurTube",
@@ -13,6 +13,17 @@
     "created_at": "2026-12-21T12:50:16Z"
   },
   "recent_events": [
+    {
+      "type": "Star",
+      "repo": "gtxPrime/arrow-escape",
+      "shortRepo": "arrow-escape",
+      "repoUrl": "https://github.com/gtxPrime/arrow-escape",
+      "branch": "main",
+      "sha": "",
+      "summary": "Starred gtxPrime/arrow-escape",
+      "date": "2026-12-23",
+      "created_at": "2026-12-23T19:29:05Z"
+    },
     {
       "type": "Push",
       "repo": "Marvelousshivam/OurTube",
@@ -89,17 +100,6 @@
       "summary": "Forked hanzalaramz/Wupp",
       "date": "2026-12-07",
       "created_at": "2026-12-07T12:16:17Z"
-    },
-    {
-      "type": "Push",
-      "repo": "Marvelousshivam/Orion-Website",
-      "shortRepo": "Orion-Website",
-      "repoUrl": "https://github.com/Marvelousshivam/Orion-Website",
-      "branch": "main",
-      "sha": "14c9d25",
-      "summary": "Pushed to main",
-      "date": "2026-12-05",
-      "created_at": "2026-12-05T12:32:45Z"
     }
   ]
 }
