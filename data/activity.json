@@ -1,6 +1,6 @@
 {
   "username": "Marvelousshivam",
-  "last_updated": "2026-12-24T01:29:11.190Z",
+  "last_updated": "2026-12-24T10:24:44.723Z",
   "latest_track": {
     "type": "Push",
     "repo": "Marvelousshivam/OurTube",
@@ -13,6 +13,28 @@
     "created_at": "2026-12-21T12:50:16Z"
   },
   "recent_events": [
+    {
+      "type": "Star",
+      "repo": "Marvelousshivam/Oryvi-Native",
+      "shortRepo": "Oryvi-Native",
+      "repoUrl": "https://github.com/Marvelousshivam/Oryvi-Native",
+      "branch": "main",
+      "sha": "",
+      "summary": "Starred Marvelousshivam/Oryvi-Native",
+      "date": "2026-12-24",
+      "created_at": "2026-12-24T06:33:58Z"
+    },
+    {
+      "type": "Release",
+      "repo": "Marvelousshivam/Oryvi-Native",
+      "shortRepo": "Oryvi-Native",
+      "repoUrl": "https://github.com/Marvelousshivam/Oryvi-Native",
+      "branch": "v2.0.0-beta2",
+      "sha": "",
+      "summary": "Published release v2.0.0-beta2",
+      "date": "2026-12-24",
+      "created_at": "2026-12-24T05:11:00Z"
+    },
     {
       "type": "Star",
       "repo": "gtxPrime/arrow-escape",
@@ -78,28 +100,6 @@
       "summary": "Created branch main",
       "date": "2026-12-10",
       "created_at": "2026-12-10T14:39:53Z"
-    },
-    {
-      "type": "Push",
-      "repo": "Marvelousshivam/Marvelousshivam",
-      "shortRepo": "Marvelousshivam",
-      "repoUrl": "https://github.com/Marvelousshivam/Marvelousshivam",
-      "branch": "main",
-      "sha": "2b01291",
-      "summary": "Pushed to main",
-      "date": "2026-12-10",
-      "created_at": "2026-12-10T14:42:34Z"
-    },
-    {
-      "type": "Fork",
-      "repo": "hanzalaramz/Wupp",
-      "shortRepo": "Wupp",
-      "repoUrl": "https://github.com/hanzalaramz/Wupp",
-      "branch": "main",
-      "sha": "",
-      "summary": "Forked hanzalaramz/Wupp",
-      "date": "2026-12-07",
-      "created_at": "2026-12-07T12:16:17Z"
     }
   ]
 }
