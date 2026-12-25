@@ -168,6 +168,7 @@
 
 | Date | Action | Repository | Summary |
 | :--- | :---: | :--- | :--- |
+| `2026-12-25` | `Release` | **[Marvelousshivam/Oryvi-Native](https://github.com/Marvelousshivam/Oryvi-Native)** | Published release v2.0.0-beta3 |
 | `2026-12-24` | `Star` | **[Marvelousshivam/Oryvi-Native](https://github.com/Marvelousshivam/Oryvi-Native)** | Starred Marvelousshivam/Oryvi-Native |
 | `2026-12-24` | `Release` | **[Marvelousshivam/Oryvi-Native](https://github.com/Marvelousshivam/Oryvi-Native)** | Published release v2.0.0-beta2 |
 | `2026-12-23` | `Star` | **[gtxPrime/arrow-escape](https://github.com/gtxPrime/arrow-escape)** | Starred gtxPrime/arrow-escape |
@@ -175,7 +176,6 @@
 | `2026-12-21` | `Push` | **[Marvelousshivam/OurTube](https://github.com/Marvelousshivam/OurTube)** | fix(playback,lossless): improve Rukia HiFi addon support, link expiry, a (`46c877f`) |
 | `2026-12-21` | `Push` | **[Marvelousshivam/OurTube](https://github.com/Marvelousshivam/OurTube)** | feat(desktop): add Album page, Vinyl/Spectrum players, DSP/EQ sound shee (`82bb8e4`) |
 | `2026-12-10` | `Push` | **[Marvelousshivam/Marvelousshivam](https://github.com/Marvelousshivam/Marvelousshivam)** | Pushed to main (`61b07cd`) |
-| `2026-12-10` | `Create` | **[Marvelousshivam/Marvelousshivam](https://github.com/Marvelousshivam/Marvelousshivam)** | Created branch main |
 
 <!--END_SECTION:activity-->
 
