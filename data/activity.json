@@ -1,18 +1,40 @@
 {
   "username": "Marvelousshivam",
-  "last_updated": "2026-12-25T10:34:18.979Z",
+  "last_updated": "2026-12-25T18:44:09.478Z",
   "latest_track": {
     "type": "Push",
-    "repo": "Marvelousshivam/OurTube",
-    "shortRepo": "OurTube",
-    "repoUrl": "https://github.com/Marvelousshivam/OurTube",
-    "branch": "desktop",
-    "sha": "8440e54",
-    "summary": "feat(theme,player): add Theme Studio, Expressive/Stage/Compact player styles, spectrum & Mica support",
-    "date": "2026-12-21",
-    "created_at": "2026-12-21T12:50:16Z"
+    "repo": "Marvelousshivam/Oryvi-Native",
+    "shortRepo": "Oryvi-Native",
+    "repoUrl": "https://github.com/Marvelousshivam/Oryvi-Native",
+    "branch": "main",
+    "sha": "9002472",
+    "summary": "New README",
+    "date": "2026-12-24",
+    "created_at": "2026-12-24T05:38:58Z"
   },
   "recent_events": [
+    {
+      "type": "Push",
+      "repo": "Marvelousshivam/Oryvi-Native",
+      "shortRepo": "Oryvi-Native",
+      "repoUrl": "https://github.com/Marvelousshivam/Oryvi-Native",
+      "branch": "main",
+      "sha": "9002472",
+      "summary": "New README",
+      "date": "2026-12-24",
+      "created_at": "2026-12-24T05:38:58Z"
+    },
+    {
+      "type": "Release",
+      "repo": "Marvelousshivam/Oryvi-Native",
+      "shortRepo": "Oryvi-Native",
+      "repoUrl": "https://github.com/Marvelousshivam/Oryvi-Native",
+      "branch": "v2.0.0-beta5",
+      "sha": "",
+      "summary": "Published release v2.0.0-beta5",
+      "date": "2026-12-25",
+      "created_at": "2026-12-25T12:09:28Z"
+    },
     {
       "type": "Release",
       "repo": "Marvelousshivam/Oryvi-Native",
@@ -78,28 +100,6 @@
       "summary": "fix(playback,lossless): improve Rukia HiFi addon support, link expiry, and playback/DAC sync",
       "date": "2026-12-21",
       "created_at": "2026-12-21T09:17:56Z"
-    },
-    {
-      "type": "Push",
-      "repo": "Marvelousshivam/OurTube",
-      "shortRepo": "OurTube",
-      "repoUrl": "https://github.com/Marvelousshivam/OurTube",
-      "branch": "desktop",
-      "sha": "82bb8e4",
-      "summary": "feat(desktop): add Album page, Vinyl/Spectrum players, DSP/EQ sound sheet, and scrobbling",
-      "date": "2026-12-21",
-      "created_at": "2026-12-21T14:08:45Z"
-    },
-    {
-      "type": "Push",
-      "repo": "Marvelousshivam/Marvelousshivam",
-      "shortRepo": "Marvelousshivam",
-      "repoUrl": "https://github.com/Marvelousshivam/Marvelousshivam",
-      "branch": "main",
-      "sha": "61b07cd",
-      "summary": "Pushed to main",
-      "date": "2026-12-10",
-      "created_at": "2026-12-10T15:04:22Z"
     }
   ]
 }
