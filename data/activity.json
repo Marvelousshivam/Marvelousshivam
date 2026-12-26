@@ -1,18 +1,29 @@
 {
   "username": "Marvelousshivam",
-  "last_updated": "2026-12-25T18:44:09.478Z",
+  "last_updated": "2026-12-26T01:12:04.223Z",
   "latest_track": {
     "type": "Push",
     "repo": "Marvelousshivam/Oryvi-Native",
     "shortRepo": "Oryvi-Native",
     "repoUrl": "https://github.com/Marvelousshivam/Oryvi-Native",
     "branch": "main",
-    "sha": "9002472",
-    "summary": "New README",
-    "date": "2026-12-24",
-    "created_at": "2026-12-24T05:38:58Z"
+    "sha": "6a2f12d",
+    "summary": "Update website with SEO tags, sitemap, and changelog",
+    "date": "2026-12-25",
+    "created_at": "2026-12-25T12:50:24Z"
   },
   "recent_events": [
+    {
+      "type": "Push",
+      "repo": "Marvelousshivam/Oryvi-Native",
+      "shortRepo": "Oryvi-Native",
+      "repoUrl": "https://github.com/Marvelousshivam/Oryvi-Native",
+      "branch": "main",
+      "sha": "6a2f12d",
+      "summary": "Update website with SEO tags, sitemap, and changelog",
+      "date": "2026-12-25",
+      "created_at": "2026-12-25T12:50:24Z"
+    },
     {
       "type": "Push",
       "repo": "Marvelousshivam/Oryvi-Native",
@@ -89,17 +100,6 @@
       "summary": "feat(theme,player): add Theme Studio, Expressive/Stage/Compact player styles, spectrum & Mica support",
       "date": "2026-12-21",
       "created_at": "2026-12-21T12:50:16Z"
-    },
-    {
-      "type": "Push",
-      "repo": "Marvelousshivam/OurTube",
-      "shortRepo": "OurTube",
-      "repoUrl": "https://github.com/Marvelousshivam/OurTube",
-      "branch": "desktop",
-      "sha": "46c877f",
-      "summary": "fix(playback,lossless): improve Rukia HiFi addon support, link expiry, and playback/DAC sync",
-      "date": "2026-12-21",
-      "created_at": "2026-12-21T09:17:56Z"
     }
   ]
 }
