@@ -1,7 +1,7 @@
 {
   "username": "Marvelousshivam",
-  "last_updated": "2026-12-26T21:50:48.598Z",
-  "total_contributions": 642,
+  "last_updated": "2026-12-27T05:46:16.136Z",
+  "total_contributions": 633,
   "current_streak": 18,
   "longest_streak": 18,
   "best_day": {
@@ -9,41 +9,6 @@
     "count": 31
   },
   "contributions": [
-    {
-      "date": "2025-12-21",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-22",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-23",
-      "count": 2,
-      "level": 1
-    },
-    {
-      "date": "2025-12-24",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-25",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-26",
-      "count": 4,
-      "level": 1
-    },
-    {
-      "date": "2025-12-27",
-      "count": 4,
-      "level": 1
-    },
     {
       "date": "2025-12-28",
       "count": 13,
@@ -1861,8 +1826,13 @@
     },
     {
       "date": "2026-12-26",
-      "count": 3,
+      "count": 4,
       "level": 1
+    },
+    {
+      "date": "2026-12-27",
+      "count": 0,
+      "level": 0
     }
   ]
 }
