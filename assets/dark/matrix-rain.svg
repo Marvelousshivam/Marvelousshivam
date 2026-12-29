@@ -1800,14 +1800,14 @@
   <text x="561" y="40" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#E9C16C" font-weight="700" xml:space="preserve">
     <tspan x="561" dy="14">O</tspan>
     <tspan x="561" dy="14">R</tspan>
+    <tspan x="561" dy="14">Y</tspan>
+    <tspan x="561" dy="14">V</tspan>
     <tspan x="561" dy="14">I</tspan>
-    <tspan x="561" dy="14">O</tspan>
-    <tspan x="561" dy="14">N</tspan>
     <tspan x="561" dy="14">-</tspan>
-    <tspan x="561" dy="14">W</tspan>
-    <tspan x="561" dy="14">E</tspan>
-    <tspan x="561" dy="14">B</tspan>
-    <tspan x="561" dy="14">S</tspan>
+    <tspan x="561" dy="14">N</tspan>
+    <tspan x="561" dy="14">A</tspan>
+    <tspan x="561" dy="14">T</tspan>
+    <tspan x="561" dy="14">I</tspan>
   </text>
   <text x="571" y="0" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#3C202E" dominant-baseline="hanging" xml:space="preserve">
     <tspan x="571" dy="14">-</tspan>
@@ -2020,16 +2020,16 @@
     <animate attributeName="y" from="-14" to="234" dur="2.92s" begin="0.08s" repeatCount="indefinite" />
   </text>
   <text x="631" y="40" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#E9C16C" font-weight="700" xml:space="preserve">
-    <tspan x="631" dy="14">G</tspan>
-    <tspan x="631" dy="14">A</tspan>
+    <tspan x="631" dy="14">O</tspan>
+    <tspan x="631" dy="14">R</tspan>
+    <tspan x="631" dy="14">I</tspan>
+    <tspan x="631" dy="14">O</tspan>
     <tspan x="631" dy="14">N</tspan>
-    <tspan x="631" dy="14">D</tspan>
-    <tspan x="631" dy="14">A</tspan>
-    <tspan x="631" dy="14">L</tspan>
-    <tspan x="631" dy="14">F</tspan>
     <tspan x="631" dy="14">-</tspan>
-    <tspan x="631" dy="14">T</tspan>
-    <tspan x="631" dy="14">H</tspan>
+    <tspan x="631" dy="14">W</tspan>
+    <tspan x="631" dy="14">E</tspan>
+    <tspan x="631" dy="14">B</tspan>
+    <tspan x="631" dy="14">S</tspan>
   </text>
   <text x="641" y="0" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#3C202E" dominant-baseline="hanging" xml:space="preserve">
     <tspan x="641" dy="14">(</tspan>

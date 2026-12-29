@@ -1,6 +1,6 @@
 {
   "username": "Marvelousshivam",
-  "last_updated": "2026-12-28T22:29:07.553Z",
+  "last_updated": "2026-12-29T07:09:05.506Z",
   "user": {
     "name": "Shivam Raj",
     "followers": 3,
@@ -51,6 +51,20 @@
       "updated_at": "2026-12-02T17:42:53Z"
     },
     {
+      "fullName": "Marvelousshivam/Oryvi-Native",
+      "name": "Oryvi-Native",
+      "owner": "Marvelousshivam",
+      "description": "A period tracker for Android that tells you how sure it is, and keeps everything on your phone.",
+      "stars": 2,
+      "forks": 0,
+      "language": "Kotlin",
+      "html_url": "https://github.com/Marvelousshivam/Oryvi-Native",
+      "homepage": "",
+      "fork": false,
+      "collab": false,
+      "updated_at": "2026-12-29T04:02:43Z"
+    },
+    {
       "fullName": "Marvelousshivam/Orion-Website",
       "name": "Orion-Website",
       "owner": "Marvelousshivam",
@@ -77,20 +91,6 @@
       "fork": false,
       "collab": false,
       "updated_at": "2026-10-17T08:26:06Z"
-    },
-    {
-      "fullName": "Marvelousshivam/Oryvi-Native",
-      "name": "Oryvi-Native",
-      "owner": "Marvelousshivam",
-      "description": "A period tracker for Android that tells you how sure it is, and keeps everything on your phone.",
-      "stars": 1,
-      "forks": 0,
-      "language": "Kotlin",
-      "html_url": "https://github.com/Marvelousshivam/Oryvi-Native",
-      "homepage": "",
-      "fork": false,
-      "collab": false,
-      "updated_at": "2026-12-24T06:33:59Z"
     },
     {
       "fullName": "Marvelousshivam/Onboard",
@@ -365,14 +365,14 @@
       "name": "Mind-Mint",
       "owner": "gtxPrime",
       "description": "🧠 An Android productivity app that helps you break free from doomscrolling. Features immersive focus sessions with gamified crystal rewards, intelligent app blocking, habit heatmaps, deep usage analytics, and an integrated task manager. Built with MVVM, Room, Jetpack Compose & Firebase.",
-      "stars": 71,
+      "stars": 72,
       "forks": 13,
       "language": "Java",
       "html_url": "https://github.com/gtxPrime/Mind-Mint",
       "homepage": "",
       "fork": false,
       "collab": true,
-      "updated_at": "2026-11-13T16:18:54Z"
+      "updated_at": "2026-12-29T05:21:43Z"
     },
     {
       "fullName": "gtxPrime/whats-wrap",
