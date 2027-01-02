@@ -43,10 +43,10 @@
   <text x="42" y="136.0" text-anchor="end" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#A6959E">61</text>
   <line x1="52" y1="70.0" x2="692" y2="70.0" stroke="#3D2E37" stroke-dasharray="4 4" stroke-width="1" />
   <text x="42" y="74.0" text-anchor="end" font-family="'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#A6959E">122</text>
-  <path d="M 52.00 194.00 C 61.70 179.60, 90.79 110.32, 110.18 107.61 C 129.58 104.90, 148.97 173.67, 168.36 177.74 C 187.76 181.80, 207.15 145.55, 226.55 132.00 C 245.94 118.45, 265.33 93.04, 284.73 96.43 C 304.12 99.81, 323.52 149.28, 342.91 152.33 C 362.30 155.38, 381.70 112.18, 401.09 114.72 C 420.48 117.26, 439.88 165.71, 459.27 167.57 C 478.67 169.44, 498.06 126.41, 517.45 125.90 C 536.85 125.39, 556.24 173.84, 575.64 164.52 C 595.03 155.21, 614.42 70.00, 633.82 70.00 C 653.21 74.40, 682.30 170.79, 692.00 190.95 L 692.00 194 L 52.00 194 Z" fill="url(#vel-area)" opacity="0">
+  <path d="M 52.00 194.00 C 61.70 179.60, 90.79 110.32, 110.18 107.61 C 129.58 104.90, 148.97 173.67, 168.36 177.74 C 187.76 181.80, 207.15 145.55, 226.55 132.00 C 245.94 118.45, 265.33 93.04, 284.73 96.43 C 304.12 99.81, 323.52 149.28, 342.91 152.33 C 362.30 155.38, 381.70 112.18, 401.09 114.72 C 420.48 117.26, 439.88 165.71, 459.27 167.57 C 478.67 169.44, 498.06 126.41, 517.45 125.90 C 536.85 125.39, 556.24 173.84, 575.64 164.52 C 595.03 155.21, 614.42 70.00, 633.82 70.00 C 653.21 74.23, 682.30 169.95, 692.00 189.93 L 692.00 194 L 52.00 194 Z" fill="url(#vel-area)" opacity="0">
     <animate attributeName="opacity" from="0" to="1" dur="0.7s" begin="0.2s" fill="freeze" />
   </path>
-  <path d="M 52.00 194.00 C 61.70 179.60, 90.79 110.32, 110.18 107.61 C 129.58 104.90, 148.97 173.67, 168.36 177.74 C 187.76 181.80, 207.15 145.55, 226.55 132.00 C 245.94 118.45, 265.33 93.04, 284.73 96.43 C 304.12 99.81, 323.52 149.28, 342.91 152.33 C 362.30 155.38, 381.70 112.18, 401.09 114.72 C 420.48 117.26, 439.88 165.71, 459.27 167.57 C 478.67 169.44, 498.06 126.41, 517.45 125.90 C 536.85 125.39, 556.24 173.84, 575.64 164.52 C 595.03 155.21, 614.42 70.00, 633.82 70.00 C 653.21 74.40, 682.30 170.79, 692.00 190.95" fill="none" stroke="url(#vel-stroke)" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="1400" stroke-dashoffset="1400">
+  <path d="M 52.00 194.00 C 61.70 179.60, 90.79 110.32, 110.18 107.61 C 129.58 104.90, 148.97 173.67, 168.36 177.74 C 187.76 181.80, 207.15 145.55, 226.55 132.00 C 245.94 118.45, 265.33 93.04, 284.73 96.43 C 304.12 99.81, 323.52 149.28, 342.91 152.33 C 362.30 155.38, 381.70 112.18, 401.09 114.72 C 420.48 117.26, 439.88 165.71, 459.27 167.57 C 478.67 169.44, 498.06 126.41, 517.45 125.90 C 536.85 125.39, 556.24 173.84, 575.64 164.52 C 595.03 155.21, 614.42 70.00, 633.82 70.00 C 653.21 74.23, 682.30 169.95, 692.00 189.93" fill="none" stroke="url(#vel-stroke)" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="1400" stroke-dashoffset="1400">
     <animate attributeName="stroke-dashoffset" from="1400" to="0" dur="1.2s" begin="0.1s" fill="freeze" calcMode="spline" keySplines="0.16 1 0.3 1" keyTimes="0;1" />
   </path>
   <circle cx="52.0" cy="194.0" r="4" fill="#FFB1C8" stroke="#21181E" stroke-width="1.5" opacity="0">
@@ -107,8 +107,8 @@
     <animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="0.85s" fill="freeze" />
   </text>
   <text x="633.8" y="214" text-anchor="middle" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#F9EEF2">Dec</text>
-  <circle cx="692.0" cy="191.0" r="4" fill="#FFB1C8" stroke="#21181E" stroke-width="1.5" opacity="0">
-    <title>Jan: 3 contributions</title>
+  <circle cx="692.0" cy="189.9" r="4" fill="#FFB1C8" stroke="#21181E" stroke-width="1.5" opacity="0">
+    <title>Jan: 4 contributions</title>
     <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.91s" fill="freeze" />
   </circle>
   <text x="692.0" y="214" text-anchor="middle" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#A6959E">Jan</text>
